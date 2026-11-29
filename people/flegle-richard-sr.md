@@ -1,7 +1,7 @@
 ---
 name: Richard A. Flegle Sr.
 sort: Flegle, Richard A. Sr.
-initials: RS
+initials: RF
 roles: [Educator, Technician]
 country: USA
 service:

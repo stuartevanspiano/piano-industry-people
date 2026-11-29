@@ -1,7 +1,7 @@
 ---
 name: Jim Coleman Jr.
 sort: Coleman, Jim Jr.
-initials: JJ
+initials: JC
 roles: [Manufacturer, Technician]
 country: USA
 honors:

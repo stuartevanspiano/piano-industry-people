@@ -1,7 +1,7 @@
 ---
 name: Richard “Dick” Frederick
 sort: Frederick, Richard “Dick”
-initials: RF
+initials: DF
 born: 1931
 died: 2015
 died_on: {date: '2015-10-15', source: ptj-2016-01}

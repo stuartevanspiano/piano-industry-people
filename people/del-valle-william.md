@@ -1,7 +1,7 @@
 ---
 name: William Santaella Del Valle
 sort: Del Valle, William Santaella
-initials: WV
+initials: WD
 died: 2018
 died_on: {date: '2018-03-20', source: ptj-2018-06}
 roles: [Concert Technician, Technician]

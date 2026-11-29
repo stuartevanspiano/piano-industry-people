@@ -1,7 +1,7 @@
 ---
 name: French Forbes II
 sort: Forbes, French II
-initials: FI
+initials: FF
 roles: [Sales / Executive]
 country: USA
 links:

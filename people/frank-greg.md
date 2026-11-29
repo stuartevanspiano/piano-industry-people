@@ -3,10 +3,16 @@ name: Greg Frank
 sort: Frank, Greg
 initials: GF
 roles: []
+links:
+- {link: worked for, to: yamaha, as: Piano Product Specialist, when: 1985 to 2020, note: End year has a question mark in the source, source: notion-frank-greg}
 editor_notes:
-- No bio or roles in Notion; the only affiliation is Yamaha (no source).
+- The only bio is one unlabelled line on the Notion page.
 ---
 
 ## Bios
+
+### Notion note
+
+1985-2020? Yamaha Piano Product Specialist
 
 ## Links
