@@ -10,6 +10,8 @@ timeline:
 - {year: 2006, text: Takes over the rebuilding business, source: serc-2027}
 editor_notes:
 - 'His father is not named; the business has no name in the bio.'
+photos:
+  portrait: {file: media/butler-john/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

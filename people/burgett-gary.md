@@ -16,6 +16,11 @@ timeline:
 editor_notes:
 - 'NAMM says the brothers set up PianoDisc in the late 1970s out of their store; Mark Burgett''s WESTPAC 2014 bio says PianoDisc was established in 1988. PianoDisc dated 1988 (Mark''s bio; outside sources agree: store 1979, PianoDisc 1988).'
 - 'Died at home in Sacramento (July 2015 obituary; no date).'
+photos:
+  portrait: {file: media/burgett-gary/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/burgett-gary/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/burgett-gary/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

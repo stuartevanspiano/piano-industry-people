@@ -10,6 +10,10 @@ links:
 - {link: member of, to: ptg, source: ptj-2018-10}
 editor_notes:
 - 'Runs a tuning and service business in Chicago (not named). DePaul University (oboe performance) is a general school: no link.'
+photos:
+  portrait: {file: media/byrley-anika/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/byrley-anika/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

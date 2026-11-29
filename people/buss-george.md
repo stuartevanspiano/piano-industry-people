@@ -5,6 +5,10 @@ initials: GB
 roles: [Educator]
 links:
 - {link: worked for, to: gazelle-network, when: from 2019, note: Helped launch the Gazelle School of Business; business coach to piano technicians, source: scrc-2023}
+photos:
+  portrait: {file: media/buss-george/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/buss-george/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

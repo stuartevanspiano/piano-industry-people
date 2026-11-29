@@ -18,6 +18,8 @@ links:
 editor_notes:
 - 'Learned tuning from his father in Cody, Wyoming, where he was born. Taught mathematics and manual arts, was a school principal and band and choir leader, and built destroyers in World War II: not piano work.'
 - 'Brother of James H. Burton (see his notes).'
+photos:
+  portrait: {file: media/burton-robert/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

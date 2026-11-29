@@ -13,6 +13,8 @@ timeline:
 - {year: 1981, text: Starts in the piano business with his brothers Gary and Kirk, source: westpac-2014}
 editor_notes:
 - 'Paul Magee is a stub.'
+photos:
+  portrait: {file: media/burgett-mark/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios
