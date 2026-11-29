@@ -24,7 +24,7 @@
 - {id: ptj-2021-08, title: "Piano Technicians Journal, August 2021", note: "Jim Anderson"}
 - {id: ptj-2021-10, title: "Piano Technicians Journal, October 2021", note: "Obituary of David Andersen, by the family"}
 - {id: ptj-2022-02, title: "Piano Technicians Journal, February 2022", note: "Anne Acker"}
-- {id: scrc-2006, title: "SCRC 2006 biography", note: "James Arledge; Wally Brooks; David Campbell"}
+- {id: scrc-2006, title: "SCRC 2006 biography", note: "James Arledge; Wally Brooks; David Campbell; Delwin D. “Del” Fandrich"}
 - {id: scrc-2010, title: "SCRC 2010 biography", note: "Paul Adams; Charles Ball; Keith Bowman; Chris Brown; Walt Connell; Dave Conte; Gerry Cousins"}
 - {id: mrco-2026, title: "MRCO 2026 biography", note: "Scott Andrews; Seymour Apregilio; Christian Bolduc; Ben Cross; Josi Davis"}
 - {id: steinway-auriti, title: "Steinway & Sons article", note: "I Build the World's Best Piano: Santé Auriti (steinway.com)"}
@@ -46,11 +46,11 @@
 - {id: ptj-2023-02, title: "Piano Technicians Journal, February 2023", note: "Obituary of David Betts, from North Bennet Street School"}
 - {id: nbss-2023, title: "North Bennet Street School website, 2023", note: "Obituary of David Charles Betts"}
 - {id: scrc-2016, title: "SCRC 2016 biography", note: "Timothy Barnes; David Brown; Gary Bruce"}
-- {id: europiano-2027, title: "Europiano 2027 biography", note: "Jaume Barmona; Leonard Colom; Paul Corbin"}
+- {id: europiano-2027, title: "Europiano 2027 biography", note: "Jaume Barmona; Leonard Colom; Paul Corbin; Wim Feldhaus"}
 - {id: editor-2026-11-28, title: "Editor (Sean), November 28, 2026", note: "Birmingham Steinway purchase 1985; Baldassin Burton Award 2007"}
 - {id: scrc-2025, title: "SCRC 2025 biography", note: "Wim Blees; Kenny Brown"}
 - {id: scrc-2022, title: "SCRC 2022 biography", note: "Melanie Brooks"}
-- {id: westpac-2012, title: "WESTPAC 2012 biography", note: "André Bolduc; Bill Brandom; Jim Busby; Alan Eder"}
+- {id: westpac-2012, title: "WESTPAC 2012 biography", note: "André Bolduc; Bill Brandom; Jim Busby; Alan Eder; Rick Florence"}
 - {id: westpac-2013, title: "WESTPAC 2013 biography", note: "Bill Brandom; Wally Brooks; Jim Coleman Sr.; David P. Durben"}
 - {id: ptj-1985-03, title: "Piano Technicians Journal, March 1985", note: "Bill Brandom Named Yamaha Service Manager"}
 - {id: ptj-1990-05, title: "Piano Technicians Journal, May 1990", note: "Meet Your Board Members: Steve Brady"}
@@ -72,7 +72,7 @@
 - {id: namm-brooks-wally, title: "NAMM Oral History Interview, July 16, 2011", note: "Wally Brooks (namm.org)"}
 - {id: scrc-2023, title: "SCRC 2023 biography", note: "George Buss; Luke Ehresman"}
 - {id: ptj-1985-06, title: "Piano Technicians Journal, June 1985", note: "Charles E. Burbach, by Jess C. Cunningham"}
-- {id: ptj-1986-08, title: "Piano Technicians Journal, August 1986", note: "Hall of Fame: Charles E. Burbach"}
+- {id: ptj-1986-08, title: "Piano Technicians Journal, August 1986", note: "Hall of Fame: Charles E. Burbach; Emil Fries"}
 - {id: ptj-1987-05, title: "Piano Technicians Journal, May 1987", note: "Obituary of Robert A. Burton"}
 - {id: ptj-1987-06, title: "Piano Technicians Journal, June 1987", note: "Robert A. Burton, more from Paul Graeber"}
 - {id: ptj-1989-03, title: "Piano Technicians Journal, March 1989", note: "Obituary of Edward J. Buck, by Patrick Draine"}
@@ -94,10 +94,10 @@
 - {id: ptj-2022-09, title: "Piano Technicians Journal, September 2022", note: "Gay Chastain"}
 - {id: ptj-2012-01, title: "Piano Technicians Journal, January 2012", note: "Thomas Cobble"}
 - {id: ptj-2024-01, title: "Piano Technicians Journal, January 2024", note: "Steve Cohen"}
-- {id: ptj-2023-10, title: "Piano Technicians Journal, October 2023", note: "Steve Cohen"}
+- {id: ptj-2023-10, title: "Piano Technicians Journal, October 2023", note: "Steve Cohen; Delwin D. “Del” Fandrich; Larry Fine"}
 - {id: ptj-1992-02, title: "Piano Technicians Journal, February 1992", note: "Jim Coleman Jr."}
 - {id: ptj-1999-10, title: "Piano Technicians Journal, October 1999", note: "Ron Coners; F. Kelso Davis"}
-- {id: ptj-2005-05, title: "Piano Technicians Journal, May 2005 (as labelled)", note: "Errol Crowl; the issue label is kept as given: the piece is an obituary for a man who died in 1990"}
+- {id: ptj-2005-05, title: "Piano Technicians Journal, May 2005", note: "Errol Crowl (as labelled); the issue label is kept as given: the piece is an obituary for a man who died in 1990; Klaus Fenner"}
 - {id: namm-caffey-dw, title: "NAMM Oral History Interview, October 10, 2012", note: "Caffey, D.W. (namm.org)"}
 - {id: namm-campbell-david, title: "NAMM Oral History Interview, January 13, 2009", note: "David Campbell (namm.org)"}
 - {id: namm-cantrell-norman, title: "NAMM Oral History Interview, August 6, 2022", note: "Norman Cantrell (namm.org)"}
@@ -145,3 +145,24 @@
 - {id: namm-ethridge-rodney, title: "NAMM Oral History Interview, June 22, 2010", note: "Rodney Ethridge (namm.org)"}
 - {id: ptj-1982-02, title: "Piano Technicians Journal, February 1982", note: "Dan Evans"}
 - {id: ptj-2006-06, title: "Piano Technicians Journal, June 2006 (as labelled)", note: "Dan Evans; obituary for a man who died April 13, 2000"}
+- {id: ptj-1978-02, title: "Piano Technicians Journal, February 1978", note: "Robert Fairchild"}
+- {id: ptj-2006-07, title: "Piano Technicians Journal, July 2006", note: "Stephen Fairchild Sr."}
+- {id: namm-fandrich-del, title: "NAMM Oral History Interview, ?", note: "Darrell Fandrich (namm.org); Delwin D. “Del” Fandrich"}
+- {id: ptj-2019-11, title: "Piano Technicians Journal, November 2019", note: "Darrell Fandrich"}
+- {id: namm-faust-sara, title: "NAMM Oral History Interview, March 17, 2016", note: "Sara Faust (namm.org)"}
+- {id: namm-fazioli-paolo, title: "NAMM Oral History Interview, January 20, 2007", note: "Paolo Fazioli (namm.org)"}
+- {id: ptj-2023-12, title: "Piano Technicians Journal, December 2023", note: "Ann Fell"}
+- {id: ptj-1982-04, title: "Piano Technicians Journal, April 1982", note: "Richard A. Flegle Sr."}
+- {id: ptj-1993-12, title: "Piano Technicians Journal, December 1993", note: "Donn G. Foli"}
+- {id: ptj-2001-02, title: "Piano Technicians Journal, February 2001", note: "Allen Foote"}
+- {id: namm-forbes-french-ii, title: "NAMM Oral History Interview, March 26, 2003", note: "French Forbes II (namm.org)"}
+- {id: namm-forbes-french-iii, title: "NAMM Oral History Interview, October 2, 2023", note: "French Forbes III (namm.org)"}
+- {id: ptj-1975-06, title: "Piano Technicians Journal, June 1975", note: "Warren Forgey"}
+- {id: namm-forrest-kayoko, title: "NAMM Oral History Interview, August 6, 2022", note: "Kayoko Forrest (namm.org)"}
+- {id: ptj-2004-05, title: "Piano Technicians Journal, May 2004", note: "Dan Franklin"}
+- {id: ptj-2016-01, title: "Piano Technicians Journal, January 2016", note: "Richard “Dick” Frederick"}
+- {id: ptj-1959-04, title: "Piano Technicians Journal, April 1959", note: "Francis X. Friedel"}
+- {id: ptj-1997-07, title: "Piano Technicians Journal, July 1997", note: "Emil Fries"}
+- {id: ptj-1997-10, title: "Piano Technicians Journal, October 1997", note: "Emil Fries"}
+- {id: namm-fukutome-hitoshi, title: "NAMM Oral History Interview, November 7, 2013", note: "Hitoshi Fukutome (namm.org)"}
+- {id: namm-forster-wolfgang, title: "NAMM Oral History Interview, April 2, 2004", note: "Wolfgang Förster (namm.org)"}
