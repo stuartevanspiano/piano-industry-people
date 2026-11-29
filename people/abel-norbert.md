@@ -14,7 +14,7 @@ editor_notes:
 photos:
   portrait: {file: media/abel-norbert/portrait.jpg, focus: [50, 35]}
   gallery:
-  - {file: media/abel-norbert/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/abel-norbert/gallery-01.jpg, focus: [61, 50]}
 ---
 
 ## Bios
