@@ -1,0 +1,4 @@
+---
+name: Steinway
+kind: Company
+---

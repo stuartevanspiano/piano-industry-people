@@ -1,0 +1,20 @@
+# Award and service types. Keep in step with the rules in CONTRIBUTING.md.
+# honors:  things a person received.
+# service: offices and roles a person held.
+# either:  types that can appear in either list; the row's title decides.
+honors:
+  - Member of Note
+  - Hall of Fame
+  - Golden Hammer
+  - Examiner of the Year
+  - Presidential Citation
+  - Jack Greenfield
+service:
+  - PTG President
+  - PTG Board
+  - Institute Director
+  - Pre-PTG
+either:
+  - PTG Foundation
+  - PTG Auxiliary
+  - Other

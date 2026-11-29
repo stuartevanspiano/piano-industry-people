@@ -1,0 +1,84 @@
+# Source documents. Every fact points to one of these ids. Sources get no page of their own.
+- {id: ptj-1981-10, title: "Piano Technicians Journal, October 1981", note: "Know Your Officers: Sid Stone, President"}
+- {id: ptj-1998-02, title: "Piano Technicians Journal, February 1998", note: "Obituary of Jess Cunningham, by Gary A. Neie"}
+- {id: ptj-2002-09, title: "Piano Technicians Journal, September 2002", note: "Sid Stone, Hall of Fame remarks"}
+- {id: ptj-2009-06, title: "Piano Technicians Journal, June 2009", note: "Obituary of Willis Snyder, by Chris Solliday; obituary of Walter L. Boshart, by Richard Boshart and George Ray"}
+- {id: ptj-2014-11, title: "Piano Technicians Journal, November 2014", note: "Obituary of Sidney Stone"}
+- {id: ptj-2017-10, title: "Piano Technicians Journal, October 2017", note: "Golden Hammer remarks for Larry Crabb, by Rick Baldassin"}
+- {id: ptj-2019-10, title: "Piano Technicians Journal, October 2019", note: "Golden Hammer remarks for Nick Gravagne, by Rick Baldassin"}
+- {id: ptj-2019, title: "Piano Technicians Journal, 2019", note: "Biography of Nick Gravagne"}
+- {id: ptj-2024-10, title: "Piano Technicians Journal, October 2024", note: "Golden Hammer speech for Jack Stebbins, by Rick Baldassin"}
+- {id: ptj-2026-06, title: "Piano Technicians Journal, June 2026", note: "Obituary of Nick Gravagne, by Michael Spreeman"}
+- {id: scrc-2019, title: "SCRC 2019 biography", note: "Jack Stebbins; Wim Blees"}
+- {id: serc-2027, title: "SERC 2027 biography", note: "Jack Stebbins; George Buss; John Butler"}
+- {id: westpac-2011, title: "WESTPAC 2011 biography", note: "Nick Gravagne; Rick Baldassin; Timothy Barnes; Christian Bolduc; Keith Bowman; Steve Brady; Jack Brand; Melanie Brooks; Chris Brown"}
+- {id: award-lines, title: "Award lines in the Notion register", note: "Plain award lines and photo captions from the original Notable People page"}
+- {id: westpac-2014, title: "WESTPAC 2014 biography", note: "Alexander Abel; Norbert Abel; Wim Blees; Mark Burgett"}
+- {id: westpac-2015, title: "WESTPAC 2015 biography", note: "David Andersen; Sue Babcock"}
+- {id: namm-abel-norbert, title: "NAMM Oral History Interview, July 17, 2015", note: "Norbert Abel (namm.org)"}
+- {id: namm-adams-paul, title: "NAMM Oral History Interview, July 17, 2015", note: "Paul Adams (namm.org)"}
+- {id: namm-anderson-scott, title: "NAMM Oral History Interview, August 9, 2003", note: "Scott Anderson (namm.org)"}
+- {id: ptj-2005-12, title: "Piano Technicians Journal, December 2005", note: "James Arledge"}
+- {id: ptj-2009-05, title: "Piano Technicians Journal, May 2009", note: "Obituary of Durrell Armstrong"}
+- {id: ptj-2020-04, title: "Piano Technicians Journal, April 2020", note: "Obituary of Kenneth J. Amend, by Matt Hirschfelder"}
+- {id: ptj-2021-08, title: "Piano Technicians Journal, August 2021", note: "Jim Anderson"}
+- {id: ptj-2021-10, title: "Piano Technicians Journal, October 2021", note: "Obituary of David Andersen, by the family"}
+- {id: ptj-2022-02, title: "Piano Technicians Journal, February 2022", note: "Anne Acker"}
+- {id: scrc-2006, title: "SCRC 2006 biography", note: "James Arledge; Wally Brooks"}
+- {id: scrc-2010, title: "SCRC 2010 biography", note: "Paul Adams; Charles Ball; Keith Bowman; Chris Brown"}
+- {id: mrco-2026, title: "MRCO 2026 biography", note: "Scott Andrews; Seymour Apregilio; Christian Bolduc"}
+- {id: steinway-auriti, title: "Steinway & Sons article", note: "I Build the World's Best Piano: Santé Auriti (steinway.com)"}
+- {id: arledge-website, title: "Arledge Music Wire website (pianostrings.com)", note: "About Arledge Music Wire; read 2026-11-25"}
+- {id: namm-baldassin-rick, title: "NAMM Oral History Interview, July 17, 2015", note: "Rick Baldassin (namm.org)"}
+- {id: namm-baxter-frank, title: "NAMM Oral History Interview, March 17, 2018", note: "Frank Baxter (namm.org)"}
+- {id: namm-bennett-richard, title: "NAMM Oral History Interview, August 10, 2003", note: "Richard Bennett (namm.org)"}
+- {id: namm-benson-george, title: "NAMM Oral History Interview, April 21, 2012", note: "George Benson (namm.org)"}
+- {id: namm-birmingham-robert, title: "NAMM Oral History Interview, February 11, 2014", note: "Robert Birmingham (namm.org)"}
+- {id: ptj-1981-11, title: "Piano Technicians Journal, November 1981", note: "Obituary of Ben Berman, by Arthur Berson"}
+- {id: ptj-1987-10, title: "Piano Technicians Journal, October 1987", note: "Graham, Baldassin Named To Journal Posts"}
+- {id: ptj-1988-08, title: "Piano Technicians Journal, August 1988", note: "Ronald L. Berry, new President: An Introduction"}
+- {id: ptj-1989-05, title: "Piano Technicians Journal, May 1989 (as labelled)", note: "Obituary of H. Roach Beesley, by Ralph Barrus and Lucian Brown"}
+- {id: ptj-1991-03, title: "Piano Technicians Journal, March 1991", note: "Meet Your Board Members: CERVP Richard Bittner, by Lisa Gray; eulogy for James H. Burton, by Jack Caskey"}
+- {id: ptj-2010-02, title: "Piano Technicians Journal, February 2010", note: "Obituary of Richard Bittinger"}
+- {id: ptj-2014-10, title: "Piano Technicians Journal, October 2014", note: "Golden Hammer remarks for Rick Baldassin, by Kent Swafford"}
+- {id: ptj-2017-01, title: "Piano Technicians Journal, January 2017", note: "Timothy Barnes"}
+- {id: ptj-2020-10, title: "Piano Technicians Journal, October 2020", note: "Longtime PTG Member Recognized: David Betts"}
+- {id: ptj-2023-02, title: "Piano Technicians Journal, February 2023", note: "Obituary of David Betts, from North Bennet Street School"}
+- {id: nbss-2023, title: "North Bennet Street School website, 2023", note: "Obituary of David Charles Betts"}
+- {id: scrc-2016, title: "SCRC 2016 biography", note: "Timothy Barnes; David Brown; Gary Bruce"}
+- {id: europiano-2027, title: "Europiano 2027 biography", note: "Jaume Barmona"}
+- {id: editor-2026-11-28, title: "Editor (Sean), November 28, 2026", note: "Birmingham Steinway purchase 1985; Baldassin Burton Award 2007"}
+- {id: scrc-2025, title: "SCRC 2025 biography", note: "Wim Blees; Kenny Brown"}
+- {id: scrc-2022, title: "SCRC 2022 biography", note: "Melanie Brooks"}
+- {id: westpac-2012, title: "WESTPAC 2012 biography", note: "André Bolduc; Bill Brandom; Jim Busby"}
+- {id: westpac-2013, title: "WESTPAC 2013 biography", note: "Bill Brandom; Wally Brooks"}
+- {id: ptj-1985-03, title: "Piano Technicians Journal, March 1985", note: "Bill Brandom Named Yamaha Service Manager"}
+- {id: ptj-1990-05, title: "Piano Technicians Journal, May 1990", note: "Meet Your Board Members: Steve Brady"}
+- {id: ptj-1990-06, title: "Piano Technicians Journal, June 1990", note: "Meet Your Board Members: Danny Boone"}
+- {id: ptj-1994-12, title: "Piano Technicians Journal, December 1994", note: "Obituary of Danny Boone, by Randy Potter"}
+- {id: ptj-2006-09, title: "Piano Technicians Journal, September 2006", note: "Upon Receiving the Golden Hammer: Vivian and Wally Brooks"}
+- {id: ptj-2007-08, title: "Piano Technicians Journal, August 2007", note: "Brandom Named Disklavier Marketing Manager"}
+- {id: ptj-2016-10, title: "Piano Technicians Journal, October 2016", note: "Golden Hammer speech for Steve Brady, by Rick Baldassin"}
+- {id: ptj-2022-08, title: "Piano Technicians Journal, August 2022", note: "Wim Blees"}
+- {id: ptj-2023-06, title: "Piano Technicians Journal, June 2023", note: "Gina Bonfietti"}
+- {id: ptj-2024-04, title: "Piano Technicians Journal, April 2024", note: "Author note: Norman Brickman"}
+- {id: steinway-boot, title: "Steinway & Sons article: I Build the World’s Best Piano", note: "Wally Boot"}
+- {id: namm-bluthner-ingbert, title: "NAMM Oral History Interview, March 31, 2004", note: "Ingbert Blüthner (namm.org)"}
+- {id: namm-boot-wally, title: "NAMM Oral History Interview, June 21, 2017", note: "Wally Boot (namm.org)"}
+- {id: namm-bradshaw-barry, title: "NAMM Oral History Interview, March 4, 2024", note: "Barry Bradshaw (namm.org)"}
+- {id: namm-brandom-bill, title: "NAMM Oral History Interview, December 10, 2012", note: "Bill Brandom (namm.org); no text in Notion"}
+- {id: namm-broman-don, title: "NAMM Oral History Interview, December 14, 2004", note: "Don Broman (namm.org)"}
+- {id: namm-brooks-melanie, title: "NAMM Oral History Interview, August 6, 2022", note: "Melanie Brooks (namm.org)"}
+- {id: namm-brooks-wally, title: "NAMM Oral History Interview, July 16, 2011", note: "Wally Brooks (namm.org)"}
+- {id: scrc-2023, title: "SCRC 2023 biography", note: "George Buss"}
+- {id: ptj-1985-06, title: "Piano Technicians Journal, June 1985", note: "Charles E. Burbach, by Jess C. Cunningham"}
+- {id: ptj-1986-08, title: "Piano Technicians Journal, August 1986", note: "Hall of Fame: Charles E. Burbach"}
+- {id: ptj-1987-05, title: "Piano Technicians Journal, May 1987", note: "Obituary of Robert A. Burton"}
+- {id: ptj-1987-06, title: "Piano Technicians Journal, June 1987", note: "Robert A. Burton, more from Paul Graeber"}
+- {id: ptj-1989-03, title: "Piano Technicians Journal, March 1989", note: "Obituary of Edward J. Buck, by Patrick Draine"}
+- {id: ptj-2009-09, title: "Piano Technicians Journal, September 2009", note: "Longtime PD Technical Liaison Transitions to WNG Sales (Nina Butler)"}
+- {id: ptj-2015-07, title: "Piano Technicians Journal, July 2015", note: "Obituary of Gary Burgett"}
+- {id: ptj-2018-10, title: "Piano Technicians Journal, October 2018", note: "New RPT: Anika Byrley"}
+- {id: namm-bruce-shawn, title: "NAMM Oral History Interview, August 5, 2022", note: "Shawn Bruce (namm.org)"}
+- {id: namm-bull-robert, title: "NAMM Oral History Interview, February 9, 2004", note: "Robert Bull (namm.org)"}
+- {id: namm-burgett-gary, title: "NAMM Oral History Interview, August 1, 2010", note: "Gary Burgett (namm.org)"}
