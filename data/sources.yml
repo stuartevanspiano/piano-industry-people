@@ -1,7 +1,7 @@
 # Source documents. Every fact points to one of these ids. Sources get no page of their own.
 - {id: ptj-1981-10, title: "Piano Technicians Journal, October 1981", note: "Know Your Officers: Sid Stone, President"}
 - {id: ptj-1998-02, title: "Piano Technicians Journal, February 1998", note: "Obituary of Jess Cunningham, by Gary A. Neie"}
-- {id: ptj-2002-09, title: "Piano Technicians Journal, September 2002", note: "Sid Stone, Hall of Fame remarks"}
+- {id: ptj-2002-09, title: "Piano Technicians Journal, September 2002", note: "Sid Stone, Hall of Fame remarks; Barbara Cassaday"}
 - {id: ptj-2009-06, title: "Piano Technicians Journal, June 2009", note: "Obituary of Willis Snyder, by Chris Solliday; obituary of Walter L. Boshart, by Richard Boshart and George Ray"}
 - {id: ptj-2014-11, title: "Piano Technicians Journal, November 2014", note: "Obituary of Sidney Stone"}
 - {id: ptj-2017-10, title: "Piano Technicians Journal, October 2017", note: "Golden Hammer remarks for Larry Crabb, by Rick Baldassin"}
@@ -10,10 +10,10 @@
 - {id: ptj-2024-10, title: "Piano Technicians Journal, October 2024", note: "Golden Hammer speech for Jack Stebbins, by Rick Baldassin"}
 - {id: ptj-2026-06, title: "Piano Technicians Journal, June 2026", note: "Obituary of Nick Gravagne, by Michael Spreeman"}
 - {id: scrc-2019, title: "SCRC 2019 biography", note: "Jack Stebbins; Wim Blees"}
-- {id: serc-2027, title: "SERC 2027 biography", note: "Jack Stebbins; George Buss; John Butler"}
-- {id: westpac-2011, title: "WESTPAC 2011 biography", note: "Nick Gravagne; Rick Baldassin; Timothy Barnes; Christian Bolduc; Keith Bowman; Steve Brady; Jack Brand; Melanie Brooks; Chris Brown"}
+- {id: serc-2027, title: "SERC 2027 biography", note: "Jack Stebbins; George Buss; John Butler; Barbara Campbell; Dave Conte; Chuck Cook"}
+- {id: westpac-2011, title: "WESTPAC 2011 biography", note: "Nick Gravagne; Rick Baldassin; Timothy Barnes; Christian Bolduc; Keith Bowman; Steve Brady; Jack Brand; Melanie Brooks; Chris Brown; Dave Carpenter; Michael Carraher; Jim Coleman Jr.; Debbie Cyr"}
 - {id: award-lines, title: "Award lines in the Notion register", note: "Plain award lines and photo captions from the original Notable People page"}
-- {id: westpac-2014, title: "WESTPAC 2014 biography", note: "Alexander Abel; Norbert Abel; Wim Blees; Mark Burgett"}
+- {id: westpac-2014, title: "WESTPAC 2014 biography", note: "Alexander Abel; Norbert Abel; Wim Blees; Mark Burgett; Bruce Clark"}
 - {id: westpac-2015, title: "WESTPAC 2015 biography", note: "David Andersen; Sue Babcock"}
 - {id: namm-abel-norbert, title: "NAMM Oral History Interview, July 17, 2015", note: "Norbert Abel (namm.org)"}
 - {id: namm-adams-paul, title: "NAMM Oral History Interview, July 17, 2015", note: "Paul Adams (namm.org)"}
@@ -24,9 +24,9 @@
 - {id: ptj-2021-08, title: "Piano Technicians Journal, August 2021", note: "Jim Anderson"}
 - {id: ptj-2021-10, title: "Piano Technicians Journal, October 2021", note: "Obituary of David Andersen, by the family"}
 - {id: ptj-2022-02, title: "Piano Technicians Journal, February 2022", note: "Anne Acker"}
-- {id: scrc-2006, title: "SCRC 2006 biography", note: "James Arledge; Wally Brooks"}
-- {id: scrc-2010, title: "SCRC 2010 biography", note: "Paul Adams; Charles Ball; Keith Bowman; Chris Brown"}
-- {id: mrco-2026, title: "MRCO 2026 biography", note: "Scott Andrews; Seymour Apregilio; Christian Bolduc"}
+- {id: scrc-2006, title: "SCRC 2006 biography", note: "James Arledge; Wally Brooks; David Campbell"}
+- {id: scrc-2010, title: "SCRC 2010 biography", note: "Paul Adams; Charles Ball; Keith Bowman; Chris Brown; Walt Connell; Dave Conte; Gerry Cousins"}
+- {id: mrco-2026, title: "MRCO 2026 biography", note: "Scott Andrews; Seymour Apregilio; Christian Bolduc; Ben Cross"}
 - {id: steinway-auriti, title: "Steinway & Sons article", note: "I Build the World's Best Piano: Santé Auriti (steinway.com)"}
 - {id: arledge-website, title: "Arledge Music Wire website (pianostrings.com)", note: "About Arledge Music Wire; read 2026-11-25"}
 - {id: namm-baldassin-rick, title: "NAMM Oral History Interview, July 17, 2015", note: "Rick Baldassin (namm.org)"}
@@ -46,12 +46,12 @@
 - {id: ptj-2023-02, title: "Piano Technicians Journal, February 2023", note: "Obituary of David Betts, from North Bennet Street School"}
 - {id: nbss-2023, title: "North Bennet Street School website, 2023", note: "Obituary of David Charles Betts"}
 - {id: scrc-2016, title: "SCRC 2016 biography", note: "Timothy Barnes; David Brown; Gary Bruce"}
-- {id: europiano-2027, title: "Europiano 2027 biography", note: "Jaume Barmona"}
+- {id: europiano-2027, title: "Europiano 2027 biography", note: "Jaume Barmona; Leonard Colom; Paul Corbin"}
 - {id: editor-2026-11-28, title: "Editor (Sean), November 28, 2026", note: "Birmingham Steinway purchase 1985; Baldassin Burton Award 2007"}
 - {id: scrc-2025, title: "SCRC 2025 biography", note: "Wim Blees; Kenny Brown"}
 - {id: scrc-2022, title: "SCRC 2022 biography", note: "Melanie Brooks"}
 - {id: westpac-2012, title: "WESTPAC 2012 biography", note: "André Bolduc; Bill Brandom; Jim Busby"}
-- {id: westpac-2013, title: "WESTPAC 2013 biography", note: "Bill Brandom; Wally Brooks"}
+- {id: westpac-2013, title: "WESTPAC 2013 biography", note: "Bill Brandom; Wally Brooks; Jim Coleman Sr."}
 - {id: ptj-1985-03, title: "Piano Technicians Journal, March 1985", note: "Bill Brandom Named Yamaha Service Manager"}
 - {id: ptj-1990-05, title: "Piano Technicians Journal, May 1990", note: "Meet Your Board Members: Steve Brady"}
 - {id: ptj-1990-06, title: "Piano Technicians Journal, June 1990", note: "Meet Your Board Members: Danny Boone"}
@@ -82,3 +82,34 @@
 - {id: namm-bruce-shawn, title: "NAMM Oral History Interview, August 5, 2022", note: "Shawn Bruce (namm.org)"}
 - {id: namm-bull-robert, title: "NAMM Oral History Interview, February 9, 2004", note: "Robert Bull (namm.org)"}
 - {id: namm-burgett-gary, title: "NAMM Oral History Interview, August 1, 2010", note: "Gary Burgett (namm.org)"}
+- {id: ptj-1964-02, title: "Piano Technicians Journal, February 1964", note: "Hobart Cable"}
+- {id: ptj-2024-08, title: "Piano Technicians Journal, August 2024", note: "David Campbell"}
+- {id: ptj-2006-04, title: "Piano Technicians Journal, April 2006", note: "David Campbell"}
+- {id: ptj-2007-03, title: "Piano Technicians Journal, March 2007", note: "Patrick Campbell"}
+- {id: ptj-2004-04, title: "Piano Technicians Journal, April 2004", note: "Gina Carter"}
+- {id: ptj-2011-02, title: "Piano Technicians Journal, February 2011", note: "Jack Caskey"}
+- {id: ptj-2025-08, title: "Piano Technicians Journal, August 2025", note: "Jason Cassel"}
+- {id: ptj-1993-08, title: "Piano Technicians Journal, August 1993", note: "Ray Chandler"}
+- {id: ptj-1984-07, title: "Piano Technicians Journal, July 1984", note: "Ray Chandler"}
+- {id: ptj-2022-09, title: "Piano Technicians Journal, September 2022", note: "Gay Chastain"}
+- {id: ptj-2012-01, title: "Piano Technicians Journal, January 2012", note: "Thomas Cobble"}
+- {id: ptj-2024-01, title: "Piano Technicians Journal, January 2024", note: "Steve Cohen"}
+- {id: ptj-2023-10, title: "Piano Technicians Journal, October 2023", note: "Steve Cohen"}
+- {id: ptj-1992-02, title: "Piano Technicians Journal, February 1992", note: "Jim Coleman Jr."}
+- {id: ptj-1999-10, title: "Piano Technicians Journal, October 1999", note: "Ron Coners"}
+- {id: ptj-2005-05, title: "Piano Technicians Journal, May 2005 (as labelled)", note: "Errol Crowl; the issue label is kept as given: the piece is an obituary for a man who died in 1990"}
+- {id: namm-caffey-dw, title: "NAMM Oral History Interview, October 10, 2012", note: "Caffey, D.W. (namm.org)"}
+- {id: namm-campbell-david, title: "NAMM Oral History Interview, January 13, 2009", note: "David Campbell (namm.org)"}
+- {id: namm-cantrell-norman, title: "NAMM Oral History Interview, August 6, 2022", note: "Norman Cantrell (namm.org)"}
+- {id: namm-carlson-richard, title: "NAMM Oral History Interview, August 9, 2003", note: "Richard Carlson (namm.org)"}
+- {id: namm-chapin-ted, title: "NAMM Oral History Interview, June 3, 2010", note: "Ted Chapin (namm.org)"}
+- {id: namm-christian-dick, title: "NAMM Oral History Interview, June 18, 2010", note: "Dick Christian (namm.org)"}
+- {id: namm-chung-brian, title: "NAMM Oral History Interview, October 8, 2009", note: "Brian Chung (namm.org); includes the introduction paragraph on the NAMM page"}
+- {id: namm-clark-bruce, title: "NAMM Oral History Interview, July 17, 2015", note: "Bruce Clark (namm.org)"}
+- {id: namm-cohen-steve, title: "NAMM Oral History Interview, January 20, 2007", note: "Steve Cohen (namm.org)"}
+- {id: namm-coleman-jim-jr, title: "NAMM Oral History Interview, July 17, 2015", note: "Jim Coleman Jr. (namm.org)"}
+- {id: namm-coleman-jim-sr, title: "NAMM Oral History Interview, October 7, 2006", note: "Jim Coleman Sr. (namm.org)"}
+- {id: namm-cosgrove-robert, title: "NAMM Oral History Interview, September 30, 2004", note: "Robert Cosgrove (namm.org)"}
+- {id: scrc-2004, title: "SCRC 2004 biography", note: "Norman Cantrell; Alan Crane"}
+- {id: cyr-website, title: "Website bio", note: "Debbie Cyr (site not named in Notion)"}
+- {id: other-corey-bud, title: "Biography labelled \"Other\" in Notion", note: "Bud Corey"}
