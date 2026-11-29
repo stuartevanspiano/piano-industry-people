@@ -8,6 +8,10 @@ links:
 - {link: worked for, to: wessell-nickel-gross, when: from 2009, as: Sales, source: ptj-2009-09}
 editor_notes:
 - 'PianoDisc start year worked out from "after 14 years" in September 2009, so marked approximate.'
+photos:
+  portrait: {file: media/butler-nina/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/butler-nina/gallery-01.jpg, caption: "2000 Convention", focus: [50, 50]}
 ---
 
 ## Bios

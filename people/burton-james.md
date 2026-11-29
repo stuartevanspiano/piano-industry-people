@@ -22,6 +22,8 @@ editor_notes:
 - 'Organized one of the first independent chapter seminars, the Seattle Chapter Seminar (later the Northwest Conference); no year.'
 - 'Brother "Bob": the eulogy names Bob as his rebuilding partner, and Robert A. Burton''s 1987 obituary lists a brother James Burton of Cle Elum, WA. Linked as brothers; please confirm they are the same people.'
 - 'Not linked to the Seattle Chapter: the eulogy only says he organized its seminar.'
+photos:
+  portrait: {file: media/burton-james/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios
