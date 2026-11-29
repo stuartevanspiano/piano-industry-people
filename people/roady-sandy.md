@@ -1,0 +1,32 @@
+---
+name: Sandy Roady
+sort: Roady, Sandy
+initials: SR
+roles: []
+honors:
+- {year: 2021, type: Other, title: SAM Award, award: sam-award, note: The one and only; presented by the Awards Committee with board approval, source: ptj-2021-10}
+links:
+- {link: worked with, to: baldassin-rick, note: Presented the award for the Awards Committee, source: ptj-2021-10}
+editor_notes:
+- Named Sandy Essary-Roady in the presentation; a non-member recognized for more than three decades of service to PTG members.
+---
+
+## Bios
+
+### PTJ October 2021
+
+Normally, all the awards would have been presented at the opening ceremony on Tuesday night, but this is not a normal award, nor is it being presented under normal circumstances.
+
+During the past nomination cycle, an individual was nominated for one of our standing awards. The nominee met all the qualifications, except one — PTG membership. The nomination was accompanied by enthusiastic letters of support from several PTG members, expressing a desire to see this individual recognized.
+
+Governed by bylaws and regulations, the awards committee sought a way to present an award to this individual in compliance with these regulations. There was a way prescribed, but it would not be easy, and would require board approval. Tonight, we honor a special person with a special award that bears such approval, and the awards committee wishes to thank the board of directors for acknowledging and responding to the voice of the membership, which ultimately made the presentation of this award possible.
+
+To my knowledge, in the 40+ years that I have been a member of the Piano Technicians Guild, nearly ten of which have been serving on the awards committee, this is the first time such an award has been presented. It stands to reason that this special award must be for a very special person, and this is most certainly the case.
+
+The award is called the SAM Award. SAM is an acronym that stands for Superlative Character, Administrative Excellence, and Meritorious Service, which represent the essence of its recipient.
+
+The Piano Technicians Guild presents this one and only SAM Award to the one and only Sandy Essary-Roady, in recognition of unwavering dedication to each member of the Piano Technicians Guild for more than three decades.
+
+*Rick Baldassin for the PTG Awards Committee.*
+
+## Links

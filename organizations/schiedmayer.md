@@ -1,0 +1,4 @@
+---
+name: Schiedmayer
+kind: Manufacturer
+---

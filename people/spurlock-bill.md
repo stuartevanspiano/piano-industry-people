@@ -1,6 +1,15 @@
 ---
-name: Bill Spurlock
-sort: Spurlock, Bill
+name: Bill A. Spurlock
+sort: Spurlock, Bill A.
 initials: BS
-stub: true
+roles: []
+honors:
+- {year: 1994, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
+editor_notes:
+- 'No bio or roles in Notion: kept for the award line.'
+- Ryan Sowers's bio names his tools and keybushing method.
 ---
+
+## Bios
+
+## Links

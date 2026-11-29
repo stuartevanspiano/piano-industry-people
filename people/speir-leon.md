@@ -1,0 +1,25 @@
+---
+name: Leon J. Speir
+sort: Speir, Leon J.
+initials: LS
+roles: [Technician]
+country: USA
+honors:
+- {year: 2003, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
+- {year: 2006, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
+service:
+- {year: 1994, type: PTG President, title: 'PTG President, 1994 to 1996', position: ptg-president, when: 1994 to 1996, source: award-lines}
+links:
+- {link: member of, to: texas-state-association, source: scrc-2004}
+- {link: member of, to: ptg, source: scrc-2004}
+editor_notes:
+- Operated a Dallas tuning and rebuilding business for 40 years (not named).
+---
+
+## Bios
+
+### SCRC 2004
+
+Leon started tuning and servicing pianos in central Oklahoma at the age of 18. Shortly after graduating from High School, he moved to Dallas and has operated a tuning and rebuilding business for the past 40 years. He has served in various capacities in the Piano Technicians Guild and the Texas State Association.
+
+## Links

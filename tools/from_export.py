@@ -67,7 +67,7 @@ def initials(name, sort=None):
     """First letter of the called name (a nickname in quotes, else the first word that is not an initial) + the surname's first letter."""
     m = re.search(r'[“"](.+?)[”"]', name)
     words = [w for w in name.split() if w.rstrip('.') not in ('Dr', 'Rev', 'Mr', 'Mrs')]
-    non = [w for w in words if not re.fullmatch(r'[A-Z]\.?', w)]
+    non = [w for w in words[:-1] if not re.fullmatch(r'[A-Z]\.?', w)]
     first = m.group(1) if m else (non[0] if non else words[0])
     last = sort.split(',')[0].strip() if sort else [w for w in words if w.rstrip('.') not in ('Jr', 'Sr', 'II', 'III')][-1]
     return (first[0] + last[0]).upper()

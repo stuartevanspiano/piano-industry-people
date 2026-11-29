@@ -8,8 +8,9 @@ roles: [Technician, Educator]
 country: USA
 active: [1956, 2009]
 honors:
-- {type: Golden Hammer, title: Golden Hammer, award: golden-hammer, source: ptj-2009-06}
-- {type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: ptj-2009-06}
+- {year: 1980, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
+- {year: 1986, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
+- {year: 1992, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {type: Other, title: Outstanding National Instructor, award: outstanding-national-instructor, source: ptj-2009-06}
 service:
 - {type: PTG Board, title: PTG Vice President, position: ptg-vice-president, source: ptj-2009-06}
@@ -25,8 +26,7 @@ quote:
 timeline:
 - {year: 1956, text: 'Begins his career in piano service; runs his tuning and repair business in Robesonia, Pennsylvania, for 50 years', source: ptj-2009-06}
 editor_notes:
-- The obituary names four honors but gives no years, so none can be placed on the timeline yet.
-- No years for any honor or office.
+- The obituary names the honors but gives no years; the years for Member of Note (1980), Golden Hammer (1986) and Hall of Fame (1992) come from the award line. Outstanding National Instructor and Vice President have no year.
 photos:
   portrait: {file: media/snyder/portrait.jpg, caption: 1999 Convention, focus: [45, 29]}
   gallery: []
