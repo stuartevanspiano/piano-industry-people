@@ -1,0 +1,41 @@
+# People named in bios who do not have their own file yet, plus map positions for the Connections tab.
+external:
+- id: baldassin
+  name: Rick Baldassin
+  initials: RB
+  x: 180
+  y: 62
+- id: willis
+  name: Aubrey Willis
+  initials: AW
+  x: 62
+  y: 398
+- id: neie
+  name: Gary Neie
+  initials: GN
+  x: 298
+  y: 398
+- id: travis
+  name: Michael Travis
+  initials: MT
+  x: 306
+  y: 300
+layout:
+  crabb:
+  - 62
+  - 170
+  gravagne:
+  - 180
+  - 190
+  stebbins:
+  - 298
+  - 170
+  stone:
+  - 88
+  - 300
+  cunningham:
+  - 180
+  - 370
+  snyder:
+  - 316
+  - 62

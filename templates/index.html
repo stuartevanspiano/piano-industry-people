@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piano Industry People: Notion-style preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="notion.css">
+</head>
+<body class="pg-index">
+<header class="top">
+  <div class="wrap">
+    <div class="eyebrow">Piano Technicians Guild register &middot; sample of six entries</div>
+    <h1>Notable People in the Piano Industry</h1>
+    <ul class="stats" id="stats"></ul>
+    <svg class="keys" id="keys" viewBox="0 0 520 34" preserveAspectRatio="none" aria-hidden="true" focusable="false"></svg>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button role="tab" id="tab-people" aria-selected="true" aria-controls="v-people" data-tab="people">People</button>
+    <button role="tab" id="tab-timeline" aria-selected="false" aria-controls="v-timeline" data-tab="timeline">Timeline</button>
+    <button role="tab" id="tab-net" aria-selected="false" aria-controls="v-net" data-tab="net">Connections</button>
+  </div>
+
+  <main>
+    <section id="v-people" role="tabpanel" aria-labelledby="tab-people">
+      <div id="listView">
+        
+        <div class="tools">
+          <input id="q" type="search" placeholder="Search names, chapters, schools, honors" aria-label="Search people">
+          <div class="seg" role="group" aria-label="View">
+            <button class="chip" data-view="cards" aria-pressed="true">Cards</button>
+            <button class="chip" data-view="table" aria-pressed="false">Table</button>
+          </div>
+        </div>
+        <div class="chips" id="views" role="group" aria-label="Saved views" style="margin-bottom:12px"></div>
+        <div class="ctl">
+          <label>Sort by <select id="sortKey"></select></label>
+          <button class="btn" id="sortDir" type="button"></button>
+          <label>Status <select id="fStatus"></select></label>
+          <label>Category <select id="fHonor"></select></label>
+          <details class="colpick" id="showMenu"><summary class="btn" id="showSum">Show / hide</summary><div class="pop" id="showList"></div></details>
+        </div>
+        <div class="chips" id="roleChips" role="group" aria-label="Filter by role" style="margin-bottom:10px"></div>
+        <div class="count" id="count" aria-live="polite"></div>
+        <div class="grid" id="grid"></div>
+        <div class="twrap" id="tableWrap" hidden></div>
+      </div>
+      <div id="detailView" hidden></div>
+    </section>
+
+    <section id="v-timeline" role="tabpanel" aria-labelledby="tab-timeline" hidden>
+      <h2>Careers on one line</h2>
+      <p class="lede">Each bar runs from the first year a bio places someone in piano work or the Guild to their last. Tap a marker to read the honor. Scroll sideways on a phone.</p>
+      <div class="legend" id="legend"></div>
+      <div class="lscroll"><div class="lwrap" id="lwrap"></div></div>
+      <div class="readout" id="readout" aria-live="polite">Tap any marker on the timeline.</div>
+    </section>
+
+    <section id="v-net" role="tabpanel" aria-labelledby="tab-net" hidden>
+      <h2>Who shows up in whose story</h2>
+      <p class="lede">Names that appear inside the bios become links. Tap a line to see why two people are connected, or a dark circle to open that person.</p>
+      <svg class="net" id="net" viewBox="0 0 360 450" role="img" aria-label="Connection map of the six sample entries and the people named in their bios"></svg>
+      <div class="key2">
+        <span>Dark: sample entry</span><span>Outlined: already in your database</span><span>Dashed: nothing extracted yet</span>
+      </div>
+      <div class="readout" id="netOut" aria-live="polite">Tap a line to see the connection.</div>
+    </section>
+
+    <div class="about">
+      <div class="sec">Pulled out of the bios for this view</div>
+      <ul>
+        <li><b>Career span</b>Not a field in Notion today. Read from phrases like "joined PTG in 1964" and "active since 1973".</li>
+        <li><b>Connections</b>Presenters, namesakes, co-founders and obituary authors, found by reading each bio.</li>
+        <li><b>Review notes</b>Conflicts between a bio and an award line, and honors with no year, flagged on the person.</li>
+      </ul>
+      <p class="foot">Six real entries from your People table. Photos come from each person&rsquo;s page; Jess Cunningham has none yet, so he keeps his initials. Award years come from the bios and your award lines, and not every award row is shown.</p>
+    </div>
+  </main>
+</div>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo"><figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption><button class="btn" id="lbClose">Close</button></figure></div>
+<script src="data.js"></script>
+<script>
+function rc(r){var h=0;for(var i=0;i<r.length;i++)h=(h*31+r.charCodeAt(i))>>>0;return h%9;}
+/* Set to false to hide every bio (the Journal text) until permission is in. */
+var SHOW_BIOS=true;
+/* PEOPLE now loads from people-data.js */
+
+var TYPES = {
+  gh:{label:'Golden Hammer'}, hof:{label:'Hall of Fame'}, mon:{label:'Member of Note'},
+  office:{label:'PTG office'}, exam:{label:'Examiner of the Year'}, inst:{label:'Institute Director'}, other:{label:'Other honor'}
+};
+
+
+
+function byId(id){ for (var i=0;i<PEOPLE.length;i++) if (PEOPLE[i].id===id) return PEOPLE[i]; return null; }
+function ext(id){ for (var i=0;i<EXTERNAL.length;i++) if (EXTERNAL[i].id===id) return EXTERNAL[i]; return null; }
+function nameOf(id){ var p=byId(id); if (p) return p.name.replace(/ “[^”]+”/,'').replace(/^J\. C\. /,'Jess '); var e=ext(id); return e?e.name:id; }
+
+function icon(type,size){
+  var s=size||14, c='currentColor', m={
+    gh:'<polygon points="7,0.5 13.5,7 7,13.5 0.5,7" fill="'+c+'"/>',
+    hof:'<circle cx="7" cy="7" r="6" fill="'+c+'"/>',
+    mon:'<circle cx="7" cy="7" r="5.1" fill="none" stroke="'+c+'" stroke-width="2.2"/>',
+    office:'<rect x="1.5" y="1.5" width="11" height="11" fill="'+c+'"/>',
+    exam:'<polygon points="7,1 13,12.5 1,12.5" fill="'+c+'"/>',
+    inst:'<polygon points="3.5,1.5 10.5,1.5 13.5,7 10.5,12.5 3.5,12.5 0.5,7" fill="none" stroke="'+c+'" stroke-width="1.8"/>',
+    other:'<circle cx="7" cy="7" r="3.2" fill="'+c+'"/>' };
+  return '<svg class="ic t-'+type+'" viewBox="0 0 14 14" width="'+s+'" height="'+s+'" aria-hidden="true" focusable="false">'+m[type]+'</svg>';
+}
+function life(p){
+  if (p.born && p.died) return p.born+' to '+p.died;
+  if (p.died) return 'Died '+p.died;
+  if (p.born) return 'Born '+p.born;
+  return p.status==='Living' ? 'Living' : 'Dates not recorded';
+}
+function span(p){ return p.active[0]+' to '+(p.active[1]===null?'present':p.active[1]); }
+function isSvc(t,l){ if(t==='office'||t==='inst') return true; if(t&&t!=='other') return false; l=String(l||''); if(/award|citation|medal|honou?r|recognition|lifetime|outstanding|prize|member of note|hall of fame|golden hammer|man of the year/i.test(l)) return false; return /president|secretary|treasurer|board|director|chair|trustee|officer|founder|editor|committee|vice/i.test(l); }
+
+/* header keyboard: 52 white keys from A0, black keys between them */
+(function(){
+  var svg=document.getElementById('keys'), w=520/52, out='', i, pat=[1,0,1,1,0,1,1]; // after A,B,C,D,E,F,G: black?
+  for (i=0;i<52;i++) out+='<rect x="'+(i*w).toFixed(2)+'" y="0" width="'+(w-0.8).toFixed(2)+'" height="34" fill="#f1efe8"/>';
+  for (i=0;i<51;i++){ if (pat[i%7]) out+='<rect x="'+((i+1)*w-w*0.3).toFixed(2)+'" y="0" width="'+(w*0.6).toFixed(2)+'" height="21" fill="#0c1014"/>'; }
+  svg.innerHTML=out;
+})();
+
+/* stats */
+(function(){
+  var honors=0; PEOPLE.forEach(function(p){ honors+=p.honors.length; });
+  document.getElementById('stats').innerHTML =
+    '<li><b>'+PEOPLE.length+'</b>entries</li>';
+})();
+
+/* did you know */
+var FACTS = [
+  {k:'22 days', t:'Between Jess Cunningham joining PTG in Chicago and forming the first Louisiana chapter with 17 recruits.', who:'J. C. “Jess” Cunningham', id:'cunningham'},
+  {k:'12 countries', t:'Where Larry Crabb has been a guest lecturer, according to his Golden Hammer remarks.', who:'Larry Crabb', id:'crabb'},
+  {k:'25 years', t:'From Nick Gravagne\'s Member of Note in 1994 to his Golden Hammer in 2019.', who:'Nick Gravagne', id:'gravagne'},
+  {k:'1,800+', t:'PTG members by the end of 1968, up from 900, during Jess Cunningham\'s membership drive.', who:'J. C. “Jess” Cunningham', id:'cunningham'},
+  {k:'400+', t:'Students taught by Jack Stebbins in 29 years at North Bennet Street School.', who:'Jack Stebbins', id:'stebbins'},
+  {k:'1 perfect game', t:'Bowled by Willis Snyder in 1995, in the Reading Bowling Association.', who:'Willis Snyder', id:'snyder'}
+];
+var fi=0;
+function showFact(){
+  var f=FACTS[fi%FACTS.length];
+  document.getElementById('fact').innerHTML =
+    '<div><div class="k">'+f.k+'</div><p>'+f.t+'</p><small>'+f.who+'</small></div><button class="btn" id="nextFact">Another</button>';
+  document.getElementById('nextFact').onclick=function(){ fi++; showFact(); document.getElementById('nextFact').focus(); };
+}
+
+
+/* people list: search, filter, sort, show/hide, cards and table */
+var DEFAULT={q:'',role:'All',status:'All',honor:'All',yFrom:'',yTo:'',sort:'name',dir:1,view:'cards'};
+var state=JSON.parse(JSON.stringify(DEFAULT));
+var ROLES=['All','Educator','PTG Leader','Author','Technician'];
+var cardShow={dates:true,roles:true,blurb:true,honors:true};
+var CARD_PARTS=[['dates','Dates'],['roles','Role tags'],['blurb','First fact'],['honors','Honor icons']];
+function hy(p,t){ var y=null; p.honors.forEach(function(h){ if (h.t===t && (y===null||h.y<y)) y=h.y; }); return y; }
+function lc(t){ return String(t||'').toLowerCase(); }
+var COLS=[
+  {k:'name',   l:'Name',          on:true,  sort:function(p){return lc(p.sort);},   get:function(p){return p.name;}},
+  {k:'born',   l:'Born',          on:true,  sort:function(p){return p.born;},       get:function(p){return p.born||'';}, num:true},
+  {k:'died',   l:'Died',          on:true,  sort:function(p){return p.died;},       get:function(p){return p.died||'';}, num:true},
+  {k:'status', l:'Status',        on:false, sort:function(p){return p.status||'';},  get:function(p){return p.status||'Not recorded';}},
+  {k:'roles',  l:'Roles',         on:true,  sort:function(p){return lc(p.roles.join(', '));}, get:function(p){return p.roles.join(', ');}},
+  {k:'cat',    l:'Category',      on:true,  sort:function(p){return lc(catsOf(p).join(', '));}, get:function(p){return catsOf(p).join(', ');}},
+  {k:'affil',  l:'Affiliations',  on:true,  sort:function(p){return lc(p.affil);},  get:function(p){return p.affil;}},
+  {k:'active', l:'Years active',  on:false, sort:function(p){return p.active[0];},  get:function(p){return span(p);}, num:true},
+  {k:'hof',    l:'Hall of Fame',  on:false,  sort:function(p){return hy(p,'hof');}, get:function(p){return hy(p,'hof')||'';}, num:true},
+  {k:'gh',     l:'Golden Hammer', on:false,  sort:function(p){return hy(p,'gh');},  get:function(p){return hy(p,'gh')||'';}, num:true},
+  {k:'mon',    l:'Member of Note',on:false, sort:function(p){return hy(p,'mon');}, get:function(p){return hy(p,'mon')||'';}, num:true},
+  {k:'list',   l:'All honors',    on:false, sort:function(p){return p.honors.filter(function(h){return !isSvc(h.t,h.l);}).length;}, get:function(p){var hh=p.honors.filter(function(h){return !isSvc(h.t,h.l);}), uu=p.undated.filter(function(u){return !isSvc(null,u);}); return hh.map(function(h){return h.y+' '+h.l;}).join('; ')+(uu.length?(hh.length?'; ':'')+'undated: '+uu.join(', '):'');}},
+  {k:'svc',    l:'Service',       on:false, sort:function(p){return p.honors.filter(function(h){return isSvc(h.t,h.l);}).length;}, get:function(p){var hh=p.honors.filter(function(h){return isSvc(h.t,h.l);}), uu=p.undated.filter(function(u){return isSvc(null,u);}); return hh.map(function(h){return h.y+' '+h.l;}).join('; ')+(uu.length?(hh.length?'; ':'')+'undated: '+uu.join(', '):'');}},
+  {k:'review', l:'To review',     on:false, sort:function(p){return p.notes.length;}, get:function(p){return p.notes.length||'';}, num:true}
+];
+var colShow={}; COLS.forEach(function(c){ colShow[c.k]=c.on; });
+function colBy(k){ for (var i=0;i<COLS.length;i++) if (COLS[i].k===k) return COLS[i]; return COLS[0]; }
+
+var VIEWS=[
+  {l:'Everyone',s:{}},
+  {l:'Hall of Fame',s:{honor:'Hall of Fame',sort:'hof'}},
+  {l:'Golden Hammer',s:{honor:'Golden Hammer',sort:'gh'}},
+  {l:'Member of Note',s:{honor:'Member of Note',sort:'mon'}},
+  {l:'Living',s:{status:'Living'}},
+  {l:'Deceased',s:{status:'Deceased'}}
+];
+
+function saveState(){ try{ localStorage.setItem('ptgView',JSON.stringify({s:state,c:cardShow,k:colShow})); }catch(e){} }
+function loadState(){
+  try{
+    var o=JSON.parse(localStorage.getItem('ptgView')||'null'); if(!o) return;
+    Object.keys(o.s||{}).forEach(function(k){ if (k in state && k!=='q') state[k]=o.s[k]; });
+    Object.keys(o.c||{}).forEach(function(k){ if (k in cardShow) cardShow[k]=!!o.c[k]; });
+    Object.keys(o.k||{}).forEach(function(k){ if (k in colShow && k!=='name') colShow[k]=!!o.k[k]; });
+    if (!COLS.some(function(c){return c.k===state.sort;})) state.sort='name';
+  }catch(e){}
+}
+
+function catOf(t,l){ l=String(l||'');
+  if(t==='gh'||/golden hammer/i.test(l)) return 'Golden Hammer';
+  if(t==='hof'||/hall of fame/i.test(l)) return 'Hall of Fame';
+  if(t==='mon'||/member of note/i.test(l)) return 'Member of Note';
+  if(t==='exam'||/examiner of the year/i.test(l)) return 'Examiner of the Year';
+  if(/presidential citation/i.test(l)) return 'Presidential Citation';
+  if(/greenfield/i.test(l)) return 'Jack Greenfield';
+  if(t==='inst'||/institute director/i.test(l)) return 'Institute Director';
+  if(/foundation/i.test(l)) return 'PTG Foundation';
+  if(/auxiliary/i.test(l)) return 'PTG Auxiliary';
+  if(/vice president/i.test(l)) return 'PTG Board';
+  if(t==='office'||(/\bpresident\b/i.test(l)&&/ptg/i.test(l))) return /\bpresident\b/i.test(l)?'PTG President':'PTG Board';
+  return 'Other'; }
+var CAT_HON=['Golden Hammer','Hall of Fame','Member of Note','Examiner of the Year','Presidential Citation','Jack Greenfield'], CAT_SVC=['PTG President','PTG Board','Institute Director','PTG Foundation','PTG Auxiliary','Pre-PTG'];
+function catsOf(p){ var seen={}, out=[]; p.honors.map(function(h){return catOf(h.t,h.l);}).concat(p.undated.map(function(u){return catOf(null,u);})).forEach(function(c){ if(!seen[c]){ seen[c]=1; out.push(c); } }); return out; }
+function matches(p){
+  var hs=p.honors, q=lc(state.q);
+  if (state.role!=='All' && p.roles.indexOf(state.role)<0) return false;
+  if (state.status!=='All' && (p.status||'Not recorded')!==state.status) return false;
+  if (state.honor==='none'){ if (catsOf(p).length) return false; }
+  else if (state.honor!=='All' && catsOf(p).indexOf(state.honor)<0) return false;
+  if (q && (p.name+' '+p.affil+' '+p.roles.join(' ')+' '+hs.map(function(h){return h.l;}).join(' ')).toLowerCase().indexOf(q)<0) return false;
+  return true;
+}
+function sorted(list){
+  var c=colBy(state.sort);
+  return list.slice().sort(function(a,b){
+    var x=c.sort(a), y=c.sort(b);
+    var xn=(x===null||x===undefined||x===''), yn=(y===null||y===undefined||y==='');
+    if (xn&&yn) return a.sort.localeCompare(b.sort);
+    if (xn) return 1; if (yn) return -1;
+    var r=(typeof x==='number'&&typeof y==='number')?x-y:String(x).localeCompare(String(y));
+    if (!r) r=a.sort.localeCompare(b.sort);
+    return r*state.dir;
+  });
+}
+
+function drawCards(list){
+  var g=document.getElementById('grid');
+  if (!list.length){ g.innerHTML='<p class="lede">No one matches. Clear a filter or pick Everyone.</p>'; return; }
+  g.innerHTML=list.map(function(p){
+    var nflag=p.notes.length, img=CARD[p.id];
+    return '<button class="card" data-id="'+p.id+'"><span class="cph">'+(img?'<img alt="" src="'+img+'">':'<span class="cmono">'+p.init+'</span>')+'</span><span class="cbody">'+
+      '<span class="nm">'+p.name+'</span>'+(cardShow.dates?'<span class="yr">'+life(p)+'</span>':'')+
+      (cardShow.roles?'<span class="tags">'+p.roles.map(function(r){return '<span class="tag c'+rc(r)+'">'+r+'</span>';}).join('')+'</span>':'')+
+      (cardShow.blurb?'<span class="blurb">'+(p.facts[0]||'')+'</span>':'')+
+      (cardShow.honors?'<span class="mini">'+p.honors.filter(function(h){return !isSvc(h.t,h.l);}).map(function(h){return icon(h.t,13);}).join('')+
+        
+        (nflag?'<span class="flag">'+nflag+' to review</span>':'')+'</span>':'')+
+      '</span></button>';
+  }).join('');
+  Array.prototype.forEach.call(g.querySelectorAll('.card'),function(b){ b.onclick=function(){ openPerson(b.getAttribute('data-id')); }; });
+}
+function drawTable(list){
+  var w=document.getElementById('tableWrap');
+  var cols=COLS.filter(function(c){ return c.k==='name'||colShow[c.k]; });
+  var head=cols.map(function(c){
+    var on=state.sort===c.k, arrow=on?(state.dir>0?' ↑':' ↓'):'';
+    return '<th scope="col" aria-sort="'+(on?(state.dir>0?'ascending':'descending'):'none')+'"><button type="button" data-k="'+c.k+'">'+c.l+arrow+'</button></th>';
+  }).join('');
+  var rows=list.map(function(p){
+    return '<tr data-id="'+p.id+'">'+cols.map(function(c){
+      if (c.k==='name') return '<td class="nm"><button type="button" data-id="'+p.id+'">'+esc(p.name)+'</button></td>';
+      var v=c.get(p); return '<td class="'+(c.num?'num ':'')+(v===''?'dim':'')+'">'+(v===''?'—':esc(v))+'</td>';
+    }).join('')+'</tr>';
+  }).join('');
+  w.innerHTML=list.length?'<table class="pt"><thead><tr>'+head+'</tr></thead><tbody>'+rows+'</tbody></table>':'<p class="lede" style="padding:14px">No one matches. Clear a filter or pick Everyone.</p>';
+  Array.prototype.forEach.call(w.querySelectorAll('th button'),function(b){ b.onclick=function(){ setSort(b.getAttribute('data-k')); }; });
+  Array.prototype.forEach.call(w.querySelectorAll('td.nm button'),function(b){ b.onclick=function(){ openPerson(b.getAttribute('data-id')); }; });
+  Array.prototype.forEach.call(w.querySelectorAll('tbody tr'),function(r){ r.onclick=function(e){ if(e.target.tagName!=='BUTTON') openPerson(r.getAttribute('data-id')); }; });
+}
+function setSort(k){
+  if (state.sort===k) state.dir=-state.dir; else { state.sort=k; state.dir=1; }
+  syncControls(); render();
+}
+function drawChips(){
+  var el=document.getElementById('roleChips');
+  el.innerHTML=ROLES.map(function(r){ return '<button class="chip" data-r="'+r+'" aria-pressed="'+(state.role===r)+'">'+r+'</button>'; }).join('');
+  Array.prototype.forEach.call(el.querySelectorAll('button'),function(b){ b.onclick=function(){ state.role=b.getAttribute('data-r'); drawChips(); render(); }; });
+}
+function drawViews(){
+  var el=document.getElementById('views');
+  el.innerHTML='<span class="dim" style="font:500 13px Inter,sans-serif;color:var(--mute);align-self:center">Views:</span>'+
+    VIEWS.map(function(v,i){ return '<button class="chip" data-i="'+i+'" aria-pressed="false">'+v.l+'</button>'; }).join('');
+  Array.prototype.forEach.call(el.querySelectorAll('button'),function(b){
+    b.onclick=function(){
+      var v=VIEWS[+b.getAttribute('data-i')], keep={view:state.view};
+      state=JSON.parse(JSON.stringify(DEFAULT)); state.view=keep.view;
+      Object.keys(v.s).forEach(function(k){ state[k]=v.s[k]; });
+      document.getElementById('q').value='';
+      syncControls(); drawChips(); render();
+    };
+  });
+}
+function drawShowList(){
+  var el=document.getElementById('showList'), items;
+  if (state.view==='table'){
+    items=COLS.filter(function(c){return c.k!=='name';}).map(function(c){ return [c.k,c.l,colShow[c.k]]; });
+  } else items=CARD_PARTS.map(function(c){ return [c[0],c[1],cardShow[c[0]]]; });
+  el.innerHTML=items.map(function(it){ return '<label><input type="checkbox" data-k="'+it[0]+'"'+(it[2]?' checked':'')+'> '+it[1]+'</label>'; }).join('');
+  Array.prototype.forEach.call(el.querySelectorAll('input'),function(i){
+    i.onchange=function(){ var k=i.getAttribute('data-k'); if (state.view==='table') colShow[k]=i.checked; else cardShow[k]=i.checked; render(); };
+  });
+}
+function syncControls(){
+  var sk=document.getElementById('sortKey');
+  if (!sk.options.length) sk.innerHTML=COLS.map(function(c){ return '<option value="'+c.k+'">'+c.l+'</option>'; }).join('');
+  sk.value=state.sort;
+  var st=document.getElementById('fStatus');
+  if (!st.options.length) st.innerHTML=['All','Living','Deceased','Not recorded'].map(function(x){ return '<option>'+x+'</option>'; }).join('');
+  st.value=state.status;
+  var fh=document.getElementById('fHonor');
+  if (!fh.options.length){
+    var present={}; PEOPLE.forEach(function(p){ catsOf(p).forEach(function(c){ present[c]=1; }); });
+    function opts(list){ return list.filter(function(c){ return present[c]; }).map(function(c){ return '<option value="'+c+'">'+c+'</option>'; }).join(''); }
+    fh.innerHTML='<option value="All">Any</option><optgroup label="Honors">'+opts(CAT_HON)+'</optgroup><optgroup label="Service">'+opts(CAT_SVC)+'</optgroup>'+(present['Other']?'<option value="Other">Other</option>':'')+'<option value="none">No honors or service</option>';
+  }
+  fh.value=state.honor; if (fh.value!==state.honor){ state.honor='All'; fh.value='All'; }
+  document.getElementById('sortDir').textContent=state.dir>0?'Ascending ↑':'Descending ↓';
+  document.getElementById('sortDir').setAttribute('aria-label','Sort direction: '+(state.dir>0?'ascending':'descending')+'. Press to reverse.');
+}
+function render(){
+  var list=sorted(PEOPLE.filter(matches));
+  var table=state.view==='table';
+  document.getElementById('grid').hidden=table;
+  document.getElementById('tableWrap').hidden=!table;
+  Array.prototype.forEach.call(document.querySelectorAll('.seg button'),function(b){ b.setAttribute('aria-pressed',String(b.getAttribute('data-view')===state.view)); });
+  document.getElementById('count').textContent=list.length+' of '+PEOPLE.length+' people';
+  if (table) drawTable(list); else drawCards(list);
+  saveState();
+}
+function drawGrid(){ render(); }
+document.getElementById('q').addEventListener('input',function(e){ state.q=e.target.value; render(); });
+document.getElementById('sortKey').onchange=function(e){ state.sort=e.target.value; render(); };
+document.getElementById('sortDir').onclick=function(){ state.dir=-state.dir; syncControls(); render(); };
+document.getElementById('fStatus').onchange=function(e){ state.status=e.target.value; render(); };
+document.getElementById('fHonor').onchange=function(e){ state.honor=e.target.value; render(); };
+Array.prototype.forEach.call(document.querySelectorAll('.seg button'),function(b){
+  b.onclick=function(){ state.view=b.getAttribute('data-view'); drawShowList(); render(); };
+});
+loadState(); syncControls(); drawViews(); drawShowList();
+
+function posOf(f){ return f?' style="object-position:'+f[0]+'% '+Math.max(0,f[1]-4)+'%"':''; }
+function esc(t){ return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function md(t){ return esc(t).replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/\*\*\*([^*]+)\*\*\*/g,'<b><i>$1</i></b>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/\*([^*]+)\*/g,'<i>$1</i>'); }
+function wc(ps){ return ps.join(' ').split(/\s+/).length; }
+function galOf(id){ var ph=PH[id]; if(!ph) return []; var fc=FOC[id]||{p:null,g:[]}; return (ph.portrait?[{src:ph.portrait,cap:ph.pcap||'',f:fc.p}]:[]).concat(ph.gallery.map(function(g,i){ return {src:g.src,cap:g.cap,f:fc.g[i]||null}; })); }
+function plateHTML(p,lg){ var ph=PH[p.id]; return '<span class="plate'+(lg?' lg':'')+(ph&&ph.portrait?' has':'')+'" aria-hidden="true">'+(ph&&ph.portrait?'<img alt="" src="'+(CIRC[p.id]||ph.portrait)+'">':p.init)+'</span>'; }
+function connectionsFor(id){
+  var out=[];
+  EDGES.forEach(function(e){
+    if (e.a===id) out.push({other:e.b,text:e.text});
+    else if (e.b===id) out.push({other:e.a,text:e.text});
+  });
+  return out;
+}
+function openPerson(id){
+  var p=byId(id); if (!p) return;
+  showTab('people');
+  var d=document.getElementById('detailView');
+  var bios=SHOW_BIOS?(BIOS[id]||[]):[], links=LINKS[id]||[], gal=galOf(id);
+  var hon=p.honors.filter(function(h){return !isSvc(h.t,h.l);}), svc=p.honors.filter(function(h){return isSvc(h.t,h.l);}), unHon=p.undated.filter(function(u){return !isSvc(null,u);}), unSvc=p.undated.filter(function(u){return isSvc(null,u);});
+  var medals=hon.map(function(h){ return '<div class="medal"><div class="t">'+icon(h.t,15)+TYPES[h.t].label+'</div><div class="y">'+h.y+'</div><div class="l">'+h.l+'</div></div>'; }).join('')+
+          unHon.map(function(u){ return '<div class="medal"><div class="t">'+icon('other',15)+'No year</div><div class="l">'+u+'</div></div>'; }).join('');
+  var conns=connectionsFor(id).map(function(c){
+    var isSample=!!byId(c.other);
+    return '<button class="lk" '+(isSample?'data-go="'+c.other+'"':'')+'><span>'+nameOf(c.other)+'</span>'+c.text+'</button>';
+  }).join('');
+  var secs=[];
+  function sec(key,label,title,body){ secs.push([key,label]); return '<section class="psec" id="ps-'+key+'"><div class="sec">'+label+'</div><h3 class="ph">'+title+'</h3>'+body+'</section>'; }
+  var html='<button class="btn back" id="backBtn">Back to everyone</button>'+
+    '<header class="pband"><div class="pport">'+(HERO[id]?'<img alt="Portrait of '+p.name+'" src="'+HERO[id]+'">':'<span class="mono">'+p.init+'</span>')+'</div>'+
+    '<div><h2 class="pname">'+p.name+'</h2><div class="pdates">'+life(p)+' &middot; Active '+span(p)+'</div>'+
+    '<div class="ptags">'+p.roles.map(function(r){return '<span class="ptag c'+rc(r)+'">'+r+'</span>';}).join('')+'</div>'+
+    '<div class="pdates" style="margin-top:12px;opacity:.85">'+p.affil+'</div></div></header>'+
+    (id==='gravagne'?'<p class="lede" style="margin:14px 0 0"><a href="nick-gravagne.html" style="color:var(--brass);font-weight:600">Open Nick&rsquo;s full page</a> (timeline, work, connections)</p>':'')+'<div class="pfacts"><div><b>'+span(p)+'</b><span>Active</span></div>'+(SHOW_BIOS?'<div><b>'+bios.length+'</b><span>Bios</span></div>':'')+'<div><b>'+gal.length+'</b><span>Photos</span></div></div>'+
+    '@@NAV@@';
+  var body='';
+  if (hon.length||unHon.length) body+=sec('honors','Honors','Honors on record','<div class="medals">'+medals+'</div>');
+  if (svc.length||unSvc.length) body+=sec('service','Service','Offices and leadership','<ul class="pbul">'+svc.map(function(h){return '<li><b>'+h.y+'</b> &nbsp;'+h.l+'</li>';}).join('')+unSvc.map(function(u){return '<li><span class="dim">No year</span> &nbsp;'+u+'</li>';}).join('')+'</ul>');
+  body+=sec('facts','Pulled from the bios','What the bios say','<ul class="pbul">'+p.facts.map(function(f){return '<li>'+f+'</li>';}).join('')+'</ul><blockquote>'+p.quote.text+'<cite>'+p.quote.src+' &middot; '+p.quote.by+'</cite></blockquote>');
+  if (bios.length) body+=sec('read','Reading room','Bios, word for word','<div class="rtabs" role="tablist" id="rtabs">'+bios.map(function(b,i){return '<button role="tab" aria-selected="'+(i===0)+'" data-b="'+i+'">'+esc(b.t)+'</button>';}).join('')+'</div><article class="paper" id="paper"></article>');
+  if (links.length) body+=sec('links','Links','Watch and listen','<div class="links">'+links.map(function(l){return '<a class="lk lka" href="'+l.u.replace(/&/g,'&amp;')+'" target="_blank" rel="noopener"><span>Link</span>'+esc(l.t)+'</a>';}).join('')+'</div>');
+  if (gal.length) body+=sec('photos','Photos','Photos','<div class="gal">'+gal.map(function(g,i){ return '<figure class="fig"><button data-ph="'+i+'" aria-label="Enlarge photo'+(g.cap?': '+g.cap:'')+'"><img alt="'+(g.cap||('Photo of '+p.name))+'"'+posOf(g.f)+' src="'+g.src+'"></button><figcaption>'+(g.cap||'&nbsp;')+'</figcaption></figure>'; }).join('')+'</div>');
+  if (conns) body+=sec('people','Connections','Who appears with them','<div class="links">'+conns+'</div>');
+  if (p.notes.length) body+=sec('notes','For editors','Things to check',p.notes.map(function(n){return '<div class="note"><b>Check</b>'+n+'</div>';}).join(''));
+  var nav='<nav class="pjump" aria-label="Sections">'+secs.map(function(x){return '<button data-j="'+x[0]+'">'+x[1].replace('Pulled from the bios','Facts')+'</button>';}).join('')+'</nav>';
+  d.innerHTML=html.replace('@@NAV@@',nav)+body;
+  document.getElementById('listView').hidden=true; d.hidden=false;
+  document.getElementById('backBtn').onclick=function(){ d.hidden=true; document.getElementById('listView').hidden=false; window.scrollTo(0,0); };
+  Array.prototype.forEach.call(d.querySelectorAll('[data-go]'),function(b){ b.onclick=function(){ openPerson(b.getAttribute('data-go')); }; });
+  Array.prototype.forEach.call(d.querySelectorAll('[data-j]'),function(b){ b.onclick=function(){ var t=document.getElementById('ps-'+b.getAttribute('data-j')); if(t) t.scrollIntoView({behavior:'smooth',block:'start'}); }; });
+  Array.prototype.forEach.call(d.querySelectorAll('[data-ph]'),function(b){ b.onclick=function(){ var g=gal[+b.getAttribute('data-ph')]; var lb=document.getElementById('lb'); document.getElementById('lbImg').src=g.src; document.getElementById('lbCap').textContent=g.cap||p.name; lb.hidden=false; document.getElementById('lbClose').focus(); }; });
+  function showBio(i){
+    var b=bios[i]; if(!b) return;
+    Array.prototype.forEach.call(d.querySelectorAll('#rtabs button'),function(x,j){ x.setAttribute('aria-selected',String(j===i)); });
+    document.getElementById('paper').innerHTML='<div class="meta">'+esc(b.t)+' &middot; about '+wc(b.p)+' words</div>'+b.p.map(function(t){ return '<p>'+md(t)+'</p>'; }).join('');
+  }
+  Array.prototype.forEach.call(d.querySelectorAll('#rtabs button'),function(x){ x.onclick=function(){ showBio(+x.getAttribute('data-b')); }; });
+  showBio(0);
+  window.scrollTo(0,0);
+}
+(function(){ var lb=document.getElementById('lb'); document.getElementById('lbClose').onclick=function(){ lb.hidden=true; }; lb.addEventListener('click',function(e){ if(e.target===lb) lb.hidden=true; }); document.addEventListener('keydown',function(e){ if(e.key==='Escape') lb.hidden=true; }); })();
+
+/* timeline */
+var Y0=1955, Y1=2030;
+function px(y){ return ((y-Y0)/(Y1-Y0)*100).toFixed(3)+'%'; }
+function svcSpan(h){ var m=/(\d{4})\s*(?:to|-|–)\s*(\d{4})/.exec(h.l); return m?[+m[1],+m[2]]:[h.y,h.y+1]; }
+function svcTrack(p){ var r=''; p.honors.forEach(function(h,i){ if(!isSvc(h.t,h.l)) return; var s=svcSpan(h); r+='<button class="sb" data-p="'+p.id+'" data-i="'+i+'" style="left:'+px(s[0])+';width:calc('+px(s[1])+' - '+px(s[0])+')" aria-pressed="false" aria-label="'+h.y+' '+h.l+', '+p.name+'"></button>'; }); return r?'<div class="strack">'+r+'</div>':''; }
+function drawTimeline(){
+  var legend=document.getElementById('legend');
+  legend.innerHTML=Object.keys(TYPES).filter(function(k){ return k!=='office'&&k!=='inst'; }).map(function(k){ return '<span>'+icon(k,14)+TYPES[k].label+'</span>'; }).join('')+'<span><i class="swatch"></i>Offices held</span>';
+  var rows=PEOPLE.slice().sort(function(a,b){ return a.active[0]-b.active[0]; });
+  var html='<div class="axis">';
+  for (var y=1960;y<=2020;y+=10) html+='<span class="tick" style="left:'+px(y)+'">'+y+'</span>';
+  html+='</div>';
+  html+='<div style="position:relative">';
+  rows.forEach(function(p){
+    var end=p.active[1]===null?2026:p.active[1];
+    html+='<div class="lrow"><div class="lname"><button data-id="'+p.id+'">'+p.name+'</button><small>'+span(p)+'</small></div>'+
+      '<div class="ltrack"><div class="lbar'+(p.active[1]===null?' open':'')+'" style="left:'+px(p.active[0])+';width:calc('+px(end)+' - '+px(p.active[0])+')"></div>'+
+      p.honors.map(function(h,i){ if(isSvc(h.t,h.l)) return ''; return '<button class="mk t-'+h.t+'" data-p="'+p.id+'" data-i="'+i+'" style="left:'+px(h.y)+'" aria-pressed="false" aria-label="'+h.y+' '+h.l+', '+p.name+'">'+icon(h.t,15)+'</button>'; }).join('')+
+      '</div>'+svcTrack(p)+(p.undated.length&&!p.honors.length?'<div class="undated">No years yet: '+p.undated.join(' · ')+'</div>':'')+'</div>';
+  });
+  html+='</div>';
+  var w=document.getElementById('lwrap'); w.innerHTML=html;
+  Array.prototype.forEach.call(w.querySelectorAll('.lname button'),function(b){ b.onclick=function(){ openPerson(b.getAttribute('data-id')); }; });
+  Array.prototype.forEach.call(w.querySelectorAll('.mk,.sb'),function(b){
+    function show(){
+      var p=byId(b.getAttribute('data-p')), h=p.honors[+b.getAttribute('data-i')];
+      Array.prototype.forEach.call(w.querySelectorAll('.mk,.sb'),function(o){ o.setAttribute('aria-pressed','false'); });
+      b.setAttribute('aria-pressed','true');
+      document.getElementById('readout').innerHTML='<b>'+h.y+' &middot; '+h.l+'</b><br>'+p.name;
+    }
+    b.onclick=show; b.onfocus=show; b.onmouseenter=show;
+  });
+}
+
+/* connection map */
+function drawNet(){
+  var svg=document.getElementById('net'), out='';
+  function pos(id){ if (POS[id]) return POS[id]; var e=ext(id); return [e.x,e.y]; }
+  EDGES.forEach(function(e,i){
+    var a=pos(e.a), b=pos(e.b);
+    out+='<g data-e="'+i+'"><line class="edge" x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'"/><line class="hit" x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'"/></g>';
+  });
+  function node(id,kind,label,init){
+    var p=pos(id), r=kind==='s'||kind==='z'?21:17;
+    return '<g class="nd '+kind+'" data-n="'+id+'" tabindex="0" role="button" aria-label="'+label+'"><circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+r+'"/><text class="i" x="'+p[0]+'" y="'+p[1]+'">'+init+'</text><text class="l" x="'+p[0]+'" y="'+(p[1]+r+14)+'">'+label+'</text></g>';
+  }
+  PEOPLE.forEach(function(p){
+    var linked=connectionsFor(p.id).length>0;
+    out+=node(p.id,linked?'s':'z',nameOf(p.id),p.init);
+  });
+  EXTERNAL.forEach(function(e){ out+=node(e.id,'x',e.name,e.init); });
+  svg.innerHTML=out;
+  Array.prototype.forEach.call(svg.querySelectorAll('[data-e]'),function(g){
+    g.onclick=function(){
+      var e=EDGES[+g.getAttribute('data-e')];
+      Array.prototype.forEach.call(svg.querySelectorAll('.edge'),function(l){ l.classList.remove('on'); });
+      g.querySelector('.edge').classList.add('on');
+      document.getElementById('netOut').innerHTML='<b>'+nameOf(e.a)+' and '+nameOf(e.b)+'</b><br>'+e.text;
+    };
+  });
+  Array.prototype.forEach.call(svg.querySelectorAll('[data-n]'),function(g){
+    function go(){
+      var id=g.getAttribute('data-n');
+      if (byId(id)) openPerson(id);
+      else document.getElementById('netOut').innerHTML='<b>'+nameOf(id)+'</b><br>Already has a page in your database. In the full build this opens their entry.';
+    }
+    g.onclick=go;
+    g.onkeydown=function(ev){ if (ev.key==='Enter'||ev.key===' '){ ev.preventDefault(); go(); } };
+  });
+  var z=byId('snyder');
+  if (z) document.getElementById('netOut').innerHTML='Tap a line to see the connection. Willis Snyder has no extracted links yet (dashed circle).';
+}
+
+/* tabs */
+function showTab(name){
+  ['people','timeline','net'].forEach(function(t){
+    var on=t===name;
+    document.getElementById('v-'+t).hidden=!on;
+    document.getElementById('tab-'+t).setAttribute('aria-selected',on?'true':'false');
+  });
+  if (name==='people'){ /* keep current subview */ }
+}
+Array.prototype.forEach.call(document.querySelectorAll('.tabs button'),function(b){
+  b.onclick=function(){
+    var t=b.getAttribute('data-tab');
+    showTab(t);
+    if (t==='people'){ document.getElementById('detailView').hidden=true; document.getElementById('listView').hidden=false; }
+    window.scrollTo(0,0);
+  };
+});
+
+drawChips(); drawGrid(); drawTimeline(); drawNet();
+</script>
+</body>
+</html>

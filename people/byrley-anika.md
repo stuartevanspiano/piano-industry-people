@@ -1,0 +1,23 @@
+---
+name: Anika Byrley
+sort: Byrley, Anika
+initials: AB
+roles: [Technician]
+country: USA
+service:
+- {year: 2025, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: from 2025, source: award-lines}
+links:
+- {link: member of, to: ptg, source: ptj-2018-10}
+editor_notes:
+- 'Runs a tuning and service business in Chicago (not named). DePaul University (oboe performance) is a general school: no link.'
+---
+
+## Bios
+
+### PTJ October 2018
+
+**New RPT**
+
+Anika started tuning pianos while pursuing her master's degree in oboe performance at DePaul University, and since then has been operating a successful tuning and service business in Chicago, where she lives with her family. Her business is a mix of private homes, schools/churches, and university work. When not sitting in front of the keyboard, she enjoys cycling, camping, and yoga.
+
+## Links
