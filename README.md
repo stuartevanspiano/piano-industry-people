@@ -9,7 +9,7 @@ The website is built from these files and published automatically to GitHub Page
 - **Build the website:** `python3 scripts/build_site.py` (needs Pillow too), then open `site/index.html`. The design lives in `templates/`.
 - **Automatic check:** every push and pull request runs the checker and the build on GitHub.
 - **Automatic publishing:** a push to `main` rebuilds the site and publishes it to GitHub Pages (`.github/workflows/pages.yml`).
-- **Migration tools:** `tools/` holds the one-off scripts used to move the six samples out of the old site.
+- **Migration tools:** `tools/from_export.py` drafts people files from the Notion export; `tools/export_photos.py` brings in their photos.
 
 ## Example
 

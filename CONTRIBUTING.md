@@ -19,7 +19,7 @@ people/<id>.md        one person; <id> is lowercase letters, digits and hyphens 
 media/<id>/           that person's photos
 data/network.yml      people named in bios who have no file yet, and map positions
 schema/award-types.yml  the allowed award and service types
-templates/            the page design (HTML and CSS) the site is built from
+templates/            the page design (CSS and JavaScript) the site is built from
 scripts/              check.py (rules checker), build_site.py (builds the site into site/)
 ```
 
