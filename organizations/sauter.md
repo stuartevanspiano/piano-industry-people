@@ -1,0 +1,4 @@
+---
+name: Sauter
+kind: Manufacturer
+---

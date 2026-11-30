@@ -8,12 +8,13 @@ service:
 - {year: 2006, type: Institute Director, title: Institute Director, position: national-institute-director, note: Rochester, source: award-lines}
 links:
 - {link: member of, to: ptg, when: from 1986, source: westpac-2012}
+- {link: trained under, to: nimi-terry, note: Advanced training at Yamaha, source: westpac-2012}
 - {link: held, to: assistant-institute-director, when: 2003 to 2005, source: westpac-2012}
 - {link: held, to: state-seminar-director, when: '1991', note: Utah State Seminar, source: westpac-2012}
 - {link: held, to: state-seminar-director, when: 1994 to 2001, note: Arizona State Seminar, source: westpac-2012}
 - {link: worked for, to: arizona-state-university, as: Senior Piano Technician, note: 19 years as of 2012, source: westpac-2012}
 editor_notes:
-- Apprenticed in his grandfather Carl Swendsen's shop in Calgary (no page for him); training with Terry Nimi at Yamaha.
+- Apprenticed in his grandfather Carl Swendsen's shop in Calgary (no page for him).
 - 'Institute Director 2006: award line and WESTPAC 2012 agree.'
 ---
 

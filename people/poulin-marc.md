@@ -1,0 +1,32 @@
+---
+name: Marc Poulin
+sort: Poulin, Marc
+initials: MP
+roles: [Educator, Technician]
+country: USA
+honors:
+- {year: 1999, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: award-lines}
+- {year: 2014, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
+service:
+- {year: 2011, type: Institute Director, title: Institute Director, position: national-institute-director, source: award-lines}
+- {year: 2015, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, source: award-lines}
+- {year: 2021, type: PTG President, title: 'PTG President, 2021 to 2023', position: ptg-president, when: 2021 to 2023, source: award-lines}
+links:
+- {link: studied at, to: north-bennet-street-school, source: ptj-2021-08}
+- {link: member of, to: ptg, when: from 1996, source: ptj-2021-08}
+- {link: held, to: certified-tuning-examiner, when: from 1997, source: ptj-2021-08}
+- {link: held, to: technical-examiner, when: from 2011, source: ptj-2021-08}
+- {link: held, to: examinations-and-test-standards-committee, at: ptg, note: Member and tuning sub-chair to 2007; chair from 2011, source: ptj-2021-08}
+---
+
+## Bios
+
+### PTJ August 2021
+
+I am from Barre, Vermont, where I live with my wife, Melanie, who is also a piano technician. I studied mechanical engineering in college before attending and graduating from North Bennet Street School. I served in the Army for seven years in the artillery branch before being medically discharged. I worked for a local piano dealer for a few years before venturing out on my own, eventually entering a career in law enforcement. I recently changed employers and am currently an officer for the Vermont Capitol Police in Montpelier.
+
+I am an Eagle Scout, Vigil Honor member of the Order of the Arrow, District Award of Merit and Silver Beaver award winner, all from the Boy Scouts of America, where I continue to serve in multiple roles.
+
+I joined PTG in 1996, became an RPT and Certified Tuning Examiner in 1997, served on the Examination and Test Standards Committee as a member and tuning sub-chair until 2007. That same year I joined the institute team, serving until I was institute director in 2011. I returned to the ETSC as chair after becoming a technical examiner that same year. I became the Northeast Regional Vice President in 2015 and have served on the board ever since. With any luck, at the end of my term as president, I will return to the exam rooms, which is my first love.
+
+## Links

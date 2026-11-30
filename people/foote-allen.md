@@ -14,7 +14,7 @@ links:
 - {link: worked with, to: harmon-clayton, note: Tested the Dampp-Chaser, source: ptj-2001-02}
 - {link: worked with, to: eaton-wendell, note: Helped perfect the Humidifier, source: ptj-2001-02}
 editor_notes:
-- 'Man of the Year (1968): award line and obituary agree; recorded as type Other. Please confirm how to treat it.'
+- 'Man of the Year (1968): award line and obituary agree; recorded as type Other.'
 - 'Death date: "Dec. 13" in the February 2001 issue, year 2000 from Notion.'
 ---
 
