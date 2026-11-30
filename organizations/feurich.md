@@ -1,0 +1,4 @@
+---
+name: Feurich
+kind: Company
+---
