@@ -14,6 +14,15 @@ links:
 - {link: member of, to: ptg, when: from 2004, source: serc-2027}
 - {link: held, to: certified-tuning-examiner, when: from 2022, source: serc-2027}
 - {link: held, to: technical-examiner, when: from 2024, note: TEC, source: serc-2027}
+photos:
+  portrait: {file: media/jusiel-maggie/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/jusiel-maggie/gallery-01.jpg, caption: "2025 Examiner of the Year", focus: [50, 50]}
+  - {file: media/jusiel-maggie/gallery-02.jpg, caption: "2021 Member of Note", focus: [50, 50]}
+  - {file: media/jusiel-maggie/gallery-03.jpg, caption: "2019 Jack Greenfield Award", focus: [50, 50]}
+  - {file: media/jusiel-maggie/gallery-04.jpg, focus: [50, 50]}
+  - {file: media/jusiel-maggie/gallery-05.jpg, focus: [50, 50]}
+  - {file: media/jusiel-maggie/gallery-06.jpg, focus: [50, 50]}
 ---
 
 ## Bios

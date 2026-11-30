@@ -14,6 +14,8 @@ links:
 - {link: member of, to: ptg, source: namm-taylor-steve}
 editor_notes:
 - 'Operations Manager at Jacobs Music, Philadelphia (no page); his parents owned a large Baldwin store. Earlier 20 years in restaurants (Marriott).'
+photos:
+  portrait: {file: media/taylor-steve/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

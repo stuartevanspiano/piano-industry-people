@@ -8,6 +8,8 @@ roles: [Manufacturer, Sales / Executive]
 country: USA
 links:
 - {link: worked for, to: baldwin, as: President, note: 'Ran the Greenwood, Mississippi factory; president in the 1980s; over 21 years', source: namm-smith-harold}
+photos:
+  portrait: {file: media/smith-harold/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

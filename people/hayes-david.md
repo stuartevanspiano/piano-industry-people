@@ -6,6 +6,8 @@ roles: [Technician]
 country: USA
 links:
 - {link: worked for, to: artisan-piano-services, as: Founder and owner, note: 'Portland, OR', source: ptj-2017-01}
+photos:
+  portrait: {file: media/hayes-david/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

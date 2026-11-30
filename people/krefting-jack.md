@@ -14,6 +14,8 @@ links:
 - {link: held, to: chapter-president, at: cincinnati-chapter, when: from 1978, note: Newly elected in 1978, source: ptj-1978-09}
 - {link: held, to: chapter-vice-president, at: cincinnati-chapter, source: ptj-1978-09}
 - {link: held, to: council-delegate, source: ptj-1978-09}
+photos:
+  portrait: {file: media/krefting-jack/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

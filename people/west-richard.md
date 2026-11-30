@@ -9,6 +9,10 @@ honors:
 links:
 - {link: worked for, to: university-of-nebraska, as: Staff piano technician, note: 31 years, source: ptj-2021-04}
 - {link: member of, to: ptg, note: RPT, source: ptj-2021-04}
+photos:
+  portrait: {file: media/west-richard/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/west-richard/gallery-01.jpg, caption: "2013 Member of Note", focus: [50, 50]}
 ---
 
 ## Bios

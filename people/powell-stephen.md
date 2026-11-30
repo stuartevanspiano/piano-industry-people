@@ -7,6 +7,8 @@ links:
 - {link: member of, to: nzpttg, note: Committee member, source: aptta-2027}
 - {link: member of, to: nzpttg, when: from 1998, source: website-powell-stephen}
 - {link: member of, to: ptg, when: from 1998, source: website-powell-stephen}
+photos:
+  portrait: {file: media/powell-stephen/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

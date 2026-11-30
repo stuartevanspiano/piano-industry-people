@@ -8,6 +8,11 @@ honors:
 - {year: 2026, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: award-lines}
 editor_notes:
 - 'No bio or roles in Notion: kept for the award line.'
+photos:
+  portrait: {file: media/townsend-emily/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/townsend-emily/gallery-01.jpg, caption: "2021 Member of Note", focus: [50, 50]}
+  - {file: media/townsend-emily/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

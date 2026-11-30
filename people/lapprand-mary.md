@@ -9,6 +9,8 @@ links:
 - {link: member of, to: ptg, source: ptj-2022-11}
 editor_notes:
 - Formerly Mary Luisi. Joined the Journal editing staff in 2022; own business since 2013 (not named); left a full-time university position in 2022 (university not named).
+photos:
+  portrait: {file: media/lapprand-mary/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

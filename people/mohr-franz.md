@@ -14,6 +14,10 @@ links:
 - {link: worked with, to: mohr-michael, note: His son, source: ptj-2022-06}
 editor_notes:
 - Author of My Life with the Great Pianists. Replaces the stub linked from earlier batches.
+photos:
+  portrait: {file: media/mohr-franz/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/mohr-franz/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

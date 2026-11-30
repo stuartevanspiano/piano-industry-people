@@ -12,6 +12,8 @@ links:
 - {link: worked with, to: brand-jack, note: Hammer felt research, source: aptta-2027}
 editor_notes:
 - 'Region is "Other" in Notion: no country. Worked at Yamaha until 2024 (APTTA 2027).'
+photos:
+  portrait: {file: media/suzuki-yoshi/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

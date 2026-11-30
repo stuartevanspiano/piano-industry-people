@@ -10,6 +10,11 @@ links:
 - {link: worked for, to: yamaha, as: Director of U.S. Concert Services, when: from 1989, source: ptj-1989-12}
 - {link: worked for, to: perarts, as: Owner, note: US and Canadian distributor for Feurich from 2012, source: ptj-2012-05}
 - {link: worked for, to: feurich, as: 'Distributor, U.S. and Canada', when: from 2012, source: ptj-2012-05}
+photos:
+  portrait: {file: media/johnson-eric/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/johnson-eric/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/johnson-eric/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

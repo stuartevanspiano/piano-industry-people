@@ -9,6 +9,8 @@ country: USA
 links:
 - {link: worked for, to: pianos-international, as: Founder, note: Colorado, source: namm-hut-lucien}
 - {link: worked for, to: young-chang, as: Designer, note: Several models, source: namm-hut-lucien}
+photos:
+  portrait: {file: media/hut-lucien/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

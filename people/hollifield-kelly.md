@@ -5,6 +5,10 @@ initials: KH
 roles: [Sales / Executive]
 links:
 - {link: worked for, to: dampp-chaser, as: General Manager, when: from 2010, note: Joined 2004; shareholder from 2020, source: scrc-2022}
+photos:
+  portrait: {file: media/hollifield-kelly/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/hollifield-kelly/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

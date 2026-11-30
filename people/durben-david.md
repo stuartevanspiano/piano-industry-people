@@ -19,6 +19,15 @@ links:
 editor_notes:
 - 'Chapter presidency: WESTPAC 2013 says "four years"; PTJ May 1996 says until 1992 from about 1988. Membership "quadrupled" (WESTPAC 2013) or "tripled" (PTJ 1996).'
 - 'Committees (convention rotation, institute document update) and a year with a Baldwin dealer: not recorded.'
+photos:
+  portrait: {file: media/durben-david/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/durben-david/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/durben-david/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/durben-david/gallery-03.jpg, caption: "Wife Dianne at 2001 Convention", focus: [50, 50]}
+  - {file: media/durben-david/gallery-04.jpg, caption: "2000 Convention", focus: [50, 50]}
+  - {file: media/durben-david/gallery-05.jpg, caption: "1999 Convention", focus: [50, 50]}
+  - {file: media/durben-david/gallery-06.jpg, focus: [50, 50]}
 ---
 
 ## Bios

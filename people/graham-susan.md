@@ -22,6 +22,16 @@ links:
 editor_notes:
 - 'Wrote the Journal column "Shoptalk"; the 1984 citation and 1986 Member of Note were for it (PTJ October 1987).'
 - Rebuilt with Chuck Wagner in Cleveland (no page for him).
+photos:
+  portrait: {file: media/graham-susan/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/graham-susan/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/graham-susan/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/graham-susan/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/graham-susan/gallery-04.jpg, focus: [50, 50]}
+  - {file: media/graham-susan/gallery-05.jpg, focus: [50, 50]}
+  - {file: media/graham-susan/gallery-06.jpg, focus: [50, 50]}
+  - {file: media/graham-susan/gallery-07.jpg, focus: [50, 50]}
 ---
 
 ## Bios

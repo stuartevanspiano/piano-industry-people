@@ -12,6 +12,12 @@ links:
 - {link: member of, to: ptg, source: namm-forrest-kayoko}
 editor_notes:
 - Worked every other Saturday at David Abell's piano store in Beverly Hills while a student (not linked).
+photos:
+  portrait: {file: media/forrest-kayoko/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/forrest-kayoko/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/forrest-kayoko/gallery-02.jpg, caption: "2022 Member of Note", focus: [50, 50]}
+  - {file: media/forrest-kayoko/gallery-03.jpg, caption: "2001 Convention", focus: [50, 50]}
 ---
 
 ## Bios

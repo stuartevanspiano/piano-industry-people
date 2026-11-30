@@ -26,6 +26,14 @@ links:
 - {link: held, to: awards-committee, at: ptg, note: Chairman, source: ptj-2014-03}
 editor_notes:
 - Read the Journal on tape for visually impaired members for about twenty years.
+photos:
+  portrait: {file: media/mcklveen-ben/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/mcklveen-ben/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/mcklveen-ben/gallery-02.jpg, caption: "2011 Convention", focus: [50, 50]}
+  - {file: media/mcklveen-ben/gallery-03.jpg, caption: "2000 Convention with wife Lynn", focus: [50, 50]}
+  - {file: media/mcklveen-ben/gallery-04.jpg, focus: [50, 50]}
+  - {file: media/mcklveen-ben/gallery-05.jpg, focus: [50, 50]}
 ---
 
 ## Bios

@@ -14,6 +14,13 @@ links:
 - {link: worked for, to: university-of-oregon, as: Piano technician, note: School of Music and Dance, source: ptj-2019-05}
 - {link: member of, to: ptg, note: RPT 1975, source: westpac-2011}
 - {link: held, to: college-and-university-technicians-committee, at: ptg, note: Chair, source: ptj-2019-05}
+photos:
+  portrait: {file: media/reiter-michael/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/reiter-michael/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/reiter-michael/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/reiter-michael/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/reiter-michael/gallery-04.jpg, focus: [50, 50]}
 ---
 
 ## Bios

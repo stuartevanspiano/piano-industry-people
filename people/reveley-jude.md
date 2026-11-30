@@ -9,6 +9,11 @@ honors:
 links:
 - {link: worked for, to: absolute-piano-restoration, as: Proprietor, source: westpac-2012}
 - {link: member of, to: ptg, note: RPT, source: westpac-2012}
+photos:
+  portrait: {file: media/reveley-jude/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/reveley-jude/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/reveley-jude/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

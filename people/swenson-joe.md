@@ -13,6 +13,8 @@ links:
 - {link: worked for, to: petrof, as: Technical representative, note: For the U.S. distributor, source: ptj-2019-10}
 - {link: worked for, to: hailun-piano, as: Technical representative, note: For the U.S. distributor, source: ptj-2019-10}
 - {link: member of, to: ptg, note: 'New RPT, 2019', source: ptj-2019-10}
+photos:
+  portrait: {file: media/swenson-joe/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

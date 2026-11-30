@@ -11,6 +11,8 @@ links:
 - {link: member of, to: ptg, source: ptj-2000-05}
 editor_notes:
 - Died at 94 (PTJ May 2000; year 2000 from Notion). Replaces the stub linked from Mark Burgett.
+photos:
+  portrait: {file: media/magee-paul/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

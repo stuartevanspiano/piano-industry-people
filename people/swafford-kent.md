@@ -14,6 +14,17 @@ service:
 - {year: 2005, type: PTG President, title: 'PTG President, 2005 to 2007', position: ptg-president, when: 2005 to 2007, source: award-lines}
 links:
 - {link: worked for, to: university-of-missouri-kansas-city, as: College technician, source: scrc-2014}
+photos:
+  portrait: {file: media/swafford-kent/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/swafford-kent/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/swafford-kent/gallery-02.jpg, caption: "2018 Jack Greenfield Award", focus: [50, 50]}
+  - {file: media/swafford-kent/gallery-03.jpg, caption: "2011 Golden Hammer Recipient", focus: [50, 50]}
+  - {file: media/swafford-kent/gallery-04.jpg, caption: "2009 Presidential Citation", focus: [50, 50]}
+  - {file: media/swafford-kent/gallery-05.jpg, focus: [50, 50]}
+  - {file: media/swafford-kent/gallery-06.jpg, focus: [50, 50]}
+  - {file: media/swafford-kent/gallery-07.jpg, caption: "2002 Member of Note", focus: [50, 50]}
+  - {file: media/swafford-kent/gallery-08.jpg, caption: "2001 Presidential Citation", focus: [50, 50]}
 ---
 
 ## Bios

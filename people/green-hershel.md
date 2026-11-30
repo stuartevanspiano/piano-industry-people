@@ -10,6 +10,8 @@ links:
 - {link: member of, to: national-piano-travelers-association, source: namm-green-hershel}
 editor_notes:
 - 'NAMM Believe In Music Award (2019): not a piano-trade honor, not recorded.'
+photos:
+  portrait: {file: media/green-hershel/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

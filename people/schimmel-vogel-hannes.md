@@ -8,6 +8,11 @@ links:
 - {link: worked for, to: schimmel, as: President, source: namm-schimmel-vogel-hannes}
 - {link: worked with, to: schimmel-nikolaus, note: His father-in-law, source: namm-schimmel-vogel-hannes}
 - {link: member of, to: national-piano-travelers-association, note: Supporter, source: namm-schimmel-vogel-hannes}
+photos:
+  portrait: {file: media/schimmel-vogel-hannes/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/schimmel-vogel-hannes/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/schimmel-vogel-hannes/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

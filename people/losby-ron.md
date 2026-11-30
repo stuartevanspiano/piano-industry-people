@@ -8,6 +8,8 @@ links:
 - {link: worked for, to: steinway, as: CEO, note: Joined in the 1980s, source: namm-losby-ron}
 - {link: worked for, to: sherman-clay, note: Free lessons, source: namm-losby-ron}
 - {link: worked for, to: wurlitzer, note: Wurlitzer music stores, source: namm-losby-ron}
+photos:
+  portrait: {file: media/losby-ron/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

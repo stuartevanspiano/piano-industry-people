@@ -19,6 +19,10 @@ links:
 - {link: member of, to: ptg, source: ptj-2010-11}
 editor_notes:
 - 'B. Mus. and M. Mus., American Conservatory of Music; tuned for the Grant Park Music Festival; worked with Tom Porter on Chicago tuning standards (no pages).'
+photos:
+  portrait: {file: media/smith-virgil/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/smith-virgil/gallery-01.jpg, caption: "1998 Hall of Fame", focus: [50, 50]}
 ---
 
 ## Bios

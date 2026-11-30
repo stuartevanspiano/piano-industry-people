@@ -15,6 +15,8 @@ links:
 - {link: worked for, to: the-singing-tone, as: Founder, note: Duplex-scale tuning and tools, source: ptj-2004-05}
 editor_notes:
 - 'Born Daniel Thomas Frankel. Died "this past Christmas Day" (May 2004 issue): 2003.'
+photos:
+  portrait: {file: media/franklin-dan/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

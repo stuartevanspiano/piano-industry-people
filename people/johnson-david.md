@@ -12,6 +12,8 @@ links:
 - {link: member of, to: ptg, source: ptj-2003-09}
 - {link: worked with, to: johnson-robert-sr, note: His grandfather, source: ptj-1974-02}
 - {link: worked with, to: johnson-robert-jr, note: 'His father, Robert Emery Johnson ("Bob Jr.")', source: ptj-1974-02}
+photos:
+  portrait: {file: media/johnson-david/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -9,6 +9,8 @@ links:
 - {link: worked for, to: wessell-nickel-gross, as: Instructor, source: scrc-2025}
 editor_notes:
 - Started in Dale Fox and Brett Dearing's rebuilding shop (no pages for them).
+photos:
+  portrait: {file: media/hardy-zackery/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

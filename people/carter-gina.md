@@ -21,6 +21,11 @@ links:
 - {link: studied at, to: grayson-college, source: ptj-2004-04}
 editor_notes:
 - 'Regional Vice President and Vice President: no years in the obituary or the award lines.'
+photos:
+  portrait: {file: media/carter-gina/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/carter-gina/gallery-01.jpg, caption: "2002 Convention", focus: [50, 50]}
+  - {file: media/carter-gina/gallery-02.jpg, caption: "1999 Presidential Citation", focus: [50, 50]}
 ---
 
 ## Bios

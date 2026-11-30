@@ -16,6 +16,14 @@ links:
 - {link: worked with, to: edwards-laroy, note: Taught at his first regional convention, source: ptj-2025-10}
 - {link: studied at, to: university-of-southern-california, note: Master's in vocal performance, source: ptj-2025-10}
 - {link: worked with, to: andersen-david, note: Presented at his first chapter meeting, source: ptj-2025-10}
+photos:
+  portrait: {file: media/stoneman-david/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/stoneman-david/gallery-01.jpg, caption: "2026 Convention", focus: [50, 50]}
+  - {file: media/stoneman-david/gallery-02.jpg, caption: "2026 PTG President", focus: [50, 50]}
+  - {file: media/stoneman-david/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/stoneman-david/gallery-04.jpg, focus: [50, 50]}
+  - {file: media/stoneman-david/gallery-05.jpg, focus: [50, 50]}
 ---
 
 ## Bios

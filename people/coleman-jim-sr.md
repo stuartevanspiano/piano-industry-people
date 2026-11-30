@@ -18,6 +18,15 @@ links:
 - {link: worked with, to: sanderson-albert, note: Developed the PTG Tuning Exam and electronic tuning devices together, source: westpac-2013}
 editor_notes:
 - WESTPAC 2013 gives Member of Note 1978 and Hall of Fame 1990; the award lines (1976 and 1991) are used.
+photos:
+  portrait: {file: media/coleman-jim-sr/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/coleman-jim-sr/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/coleman-jim-sr/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/coleman-jim-sr/gallery-03.jpg, caption: "2005 Presidential Citation", focus: [50, 50]}
+  - {file: media/coleman-jim-sr/gallery-04.jpg, focus: [50, 50]}
+  - {file: media/coleman-jim-sr/gallery-05.jpg, focus: [50, 50]}
+  - {file: media/coleman-jim-sr/gallery-06.jpg, caption: "1999 Convention", focus: [50, 50]}
 ---
 
 ## Bios

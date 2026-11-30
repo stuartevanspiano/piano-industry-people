@@ -14,6 +14,8 @@ links:
 - {link: worked for, to: young-chang, as: Salesman, source: namm-wellborn-bill}
 editor_notes:
 - Award year agrees with the NAMM bio. Worked first for his father's piano stores (not named).
+photos:
+  portrait: {file: media/wellborn-bill/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

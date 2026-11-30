@@ -9,6 +9,11 @@ links:
 - {link: worked for, to: c-g-conn, as: Piano design department, when: from 1964, source: namm-walter-charles}
 - {link: worked with, to: kent-earle, note: Worked under him at Conn, source: namm-walter-charles}
 - {link: worked for, to: charles-r-walter-pianos, as: Founder, when: from 1976, source: namm-walter-charles}
+photos:
+  portrait: {file: media/walter-charles/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/walter-charles/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/walter-charles/gallery-02.jpg, caption: "2004 Convention", focus: [50, 50]}
 ---
 
 ## Bios

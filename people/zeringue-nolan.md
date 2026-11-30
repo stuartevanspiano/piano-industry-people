@@ -29,6 +29,15 @@ links:
 - {link: worked with, to: cunningham, note: Fellow Louisiana PTG president, source: ptj-1990-08}
 editor_notes:
 - The bios give the terms as 1990 to 1991 and 2000 to 2001 (PTJ September 2005); the award line gives 1990 to 1992 and 2001 to 2003. Charter member of NAPBIRT.
+photos:
+  portrait: {file: media/zeringue-nolan/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/zeringue-nolan/gallery-01.jpg, caption: "2017 PTG Foundation Award", focus: [50, 50]}
+  - {file: media/zeringue-nolan/gallery-02.jpg, caption: "2005 Golden Hammer Recipient", focus: [50, 50]}
+  - {file: media/zeringue-nolan/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/zeringue-nolan/gallery-04.jpg, caption: "2001 Member of Note", focus: [50, 50]}
+  - {file: media/zeringue-nolan/gallery-05.jpg, caption: "1990-1992 PTG President", focus: [50, 50]}
+  - {file: media/zeringue-nolan/gallery-06.jpg, focus: [50, 50]}
 ---
 
 ## Bios

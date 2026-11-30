@@ -9,6 +9,8 @@ links:
 - {link: worked for, to: steinway, note: Opened the first Steinway dealership in Singapore, source: namm-tshua-leng}
 editor_notes:
 - 'Region is "Other" in Notion: no country. Ran the Steinway Piano Gallery of Tucson (2004).'
+photos:
+  portrait: {file: media/tshua-leng/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

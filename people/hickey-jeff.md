@@ -11,6 +11,10 @@ links:
 - {link: member of, to: golden-gate-chapter, note: Through the 1980s, source: westpac-2014}
 editor_notes:
 - Institute Director 2010 is from his WESTPAC 2014 bio; no award line.
+photos:
+  portrait: {file: media/hickey-jeff/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/hickey-jeff/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

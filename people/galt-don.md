@@ -12,6 +12,8 @@ service:
 editor_notes:
 - No death date in the tribute (December 1983 issue); Notion gives 1983.
 - 'Technical editor: no years given.'
+photos:
+  portrait: {file: media/galt-don/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -12,6 +12,8 @@ links:
 - {link: member of, to: redwood-chapter, source: ptj-2022-09}
 - {link: held, to: chapter-president, at: redwood-chapter, note: About ten years, source: ptj-2022-09}
 - {link: held, to: state-conference-secretary, at: california-state-conference, note: 'Secretary of the California State Board, the predecessor of Westpac', source: ptj-2022-09}
+photos:
+  portrait: {file: media/chastain-gay/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

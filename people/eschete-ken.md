@@ -14,6 +14,11 @@ links:
 editor_notes:
 - Also studied with Andre Svitchlichny at Baldwin (no page for him); member of Australasian Piano Technicians 2011 to 2013 (not recorded).
 - Principal concert tuner in New Orleans for 20 years with his own restoration business (not named).
+photos:
+  portrait: {file: media/eschete-ken/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/eschete-ken/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/eschete-ken/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

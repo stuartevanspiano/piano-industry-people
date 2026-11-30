@@ -12,6 +12,14 @@ links:
 - {link: held, to: technical-examiner, source: ptj-2025-08}
 - {link: worked for, to: brigham-young-university, as: Piano technician, note: School of Music, source: ptj-2025-08}
 - {link: studied at, to: florida-state-university, note: MA with an emphasis in piano technology, source: ptj-2025-08}
+photos:
+  portrait: {file: media/cassel-jason/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/cassel-jason/gallery-01.jpg, caption: "2021 Jack Greenfield Award", focus: [50, 50]}
+  - {file: media/cassel-jason/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/cassel-jason/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/cassel-jason/gallery-04.jpg, focus: [50, 50]}
+  - {file: media/cassel-jason/gallery-05.jpg, focus: [50, 50]}
 ---
 
 ## Bios

@@ -17,6 +17,8 @@ links:
 - {link: member of, to: ptg, source: ptj-1981-04}
 editor_notes:
 - He received the first Golden Tuning Hammer and was in the first Hall of Fame (PTJ April 1981); years from the award line.
+photos:
+  portrait: {file: media/willis-aubrey/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

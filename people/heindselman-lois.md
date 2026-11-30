@@ -10,6 +10,8 @@ links:
 - {link: held, to: chapter-officer, at: puget-sound-chapter, note: 'Treasurer ("in perpetuity")', source: ptj-2009-05}
 editor_notes:
 - Trained with Don Rogers (no page for him); said to be the second woman to reach Craftsman.
+photos:
+  portrait: {file: media/heindselman-lois/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

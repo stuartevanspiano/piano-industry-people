@@ -14,6 +14,8 @@ service:
 editor_notes:
 - 'Born 1902 comes from Notion, not the bios.'
 - The PTJ January 1958 piece does not name him; it is on his Notion page. Came from Germany via Mexico in 1928.
+photos:
+  portrait: {file: media/otto-erwin/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

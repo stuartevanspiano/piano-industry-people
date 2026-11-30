@@ -7,6 +7,11 @@ links:
 - {link: worked for, to: petrof, as: President, when: from 2004, source: namm-petrofova-zuzana}
 editor_notes:
 - 'Notion lists her as "Susan Petrof"; the NAMM bio says Zuzana Petrofova (used).'
+photos:
+  portrait: {file: media/petrofova-zuzana/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/petrofova-zuzana/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/petrofova-zuzana/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

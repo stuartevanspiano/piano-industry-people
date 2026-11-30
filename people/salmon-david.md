@@ -8,6 +8,8 @@ links:
 - {link: member of, to: nzpttg, source: aptta-2027}
 editor_notes:
 - 'Region is "Other" in Notion: no country. Works in Christchurch, New Zealand.'
+photos:
+  portrait: {file: media/salmon-david/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

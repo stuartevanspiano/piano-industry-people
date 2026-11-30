@@ -11,6 +11,8 @@ links:
 - {link: studied at, to: steinway, note: All five factory seminars, source: westpac-2014}
 editor_notes:
 - Served on the national Institute Team.
+photos:
+  portrait: {file: media/sowers-ryan/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

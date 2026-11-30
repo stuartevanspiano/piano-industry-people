@@ -32,6 +32,14 @@ links:
 - {link: worked with, to: baldassin-rick, note: Co-wrote the obituary; worked in his shop, source: ptj-2011-09}
 editor_notes:
 - 'Replaces the stub linked from Richard Davenport. Region not in Notion: no country.'
+photos:
+  portrait: {file: media/neblett-norman/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/neblett-norman/gallery-01.jpg, caption: "2010 Louis Renner Award of Excellence", focus: [50, 50]}
+  - {file: media/neblett-norman/gallery-02.jpg, caption: "2001 Convention", focus: [50, 50]}
+  - {file: media/neblett-norman/gallery-03.jpg, caption: "2000 Convention", focus: [50, 50]}
+  - {file: media/neblett-norman/gallery-04.jpg, caption: "1999 Convention", focus: [50, 50]}
+  - {file: media/neblett-norman/gallery-05.jpg, caption: "1975 Capitol Records Los Angeles Piano Tuner Press Photo", focus: [50, 50]}
 ---
 
 ## Bios

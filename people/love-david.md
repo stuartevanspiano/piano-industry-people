@@ -6,6 +6,8 @@ roles: [Technician]
 country: USA
 editor_notes:
 - 'Rebuilding and service business in the San Francisco area (not named). Lectured at the AIARP convention in Italy, 2011.'
+photos:
+  portrait: {file: media/love-david/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

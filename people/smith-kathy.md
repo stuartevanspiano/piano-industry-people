@@ -10,6 +10,12 @@ honors:
 links:
 - {link: worked with, to: vanderlip-david, note: Her husband; business partner, source: westpac-2013}
 - {link: held, to: regional-examination-board, note: Local exam board for six chapters, source: westpac-2013}
+photos:
+  portrait: {file: media/smith-kathy/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/smith-kathy/gallery-01.jpg, caption: "2016 Member of Note", focus: [50, 50]}
+  - {file: media/smith-kathy/gallery-02.jpg, caption: "2016 Member of Note", focus: [50, 50]}
+  - {file: media/smith-kathy/gallery-03.jpg, focus: [50, 50]}
 ---
 
 ## Bios

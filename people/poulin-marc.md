@@ -17,6 +17,13 @@ links:
 - {link: held, to: certified-tuning-examiner, when: from 1997, source: ptj-2021-08}
 - {link: held, to: technical-examiner, when: from 2011, source: ptj-2021-08}
 - {link: held, to: examinations-and-test-standards-committee, at: ptg, note: Member and tuning sub-chair to 2007; chair from 2011, source: ptj-2021-08}
+photos:
+  portrait: {file: media/poulin-marc/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/poulin-marc/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/poulin-marc/gallery-02.jpg, caption: "2014 Member of Note", focus: [50, 50]}
+  - {file: media/poulin-marc/gallery-03.jpg, caption: "2001 Convention", focus: [50, 50]}
+  - {file: media/poulin-marc/gallery-04.jpg, caption: "1999 Examiner of the Year", focus: [50, 50]}
 ---
 
 ## Bios

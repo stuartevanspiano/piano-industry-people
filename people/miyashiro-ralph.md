@@ -7,6 +7,8 @@ country: USA
 links:
 - {link: held, to: regional-examination-board, note: Southern California Area Exam Board, source: westpac-2015}
 - {link: worked for, to: san-diego-state-university, as: Staff technician, note: School of Music and Dance, source: westpac-2015}
+photos:
+  portrait: {file: media/miyashiro-ralph/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -21,6 +21,13 @@ editor_notes:
 - 'The second bio is labelled "Website Bio" with no site named: recorded as "Website bio".'
 - The link on her page says she retired after 30+ years at NBSS; that page has not been read.
 - 'Not recorded: apprenticeship with Brian Catell in Bangor, ME (1990; he has no page) and her own business, Debbie''s Piano Service (1992 to present).'
+photos:
+  portrait: {file: media/cyr-debbie/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/cyr-debbie/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/cyr-debbie/gallery-02.jpg, caption: "2018 Member of Note", focus: [50, 50]}
+  - {file: media/cyr-debbie/gallery-03.jpg, caption: "2007 Examiner of the Year", focus: [50, 50]}
+  - {file: media/cyr-debbie/gallery-04.jpg, focus: [50, 50]}
 ---
 
 ## Bios

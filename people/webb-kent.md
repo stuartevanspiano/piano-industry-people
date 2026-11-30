@@ -9,6 +9,10 @@ links:
 - {link: worked for, to: baldwin, as: National Service Manager, note: 10 years, source: westpac-2011}
 editor_notes:
 - Board of Advisors for Western Iowa Tech's School of Piano Technology and the University of Western Ontario's (not recorded as links).
+photos:
+  portrait: {file: media/webb-kent/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/webb-kent/gallery-01.jpg, caption: "2001 Convention", focus: [50, 50]}
 ---
 
 ## Bios

@@ -11,6 +11,8 @@ links:
 - {link: member of, to: ptg, when: from 1981, source: serc-2027}
 - {link: worked with, to: eaton-wendell, note: '"Wendel Eaton", consultant at Jordan Kitts', source: serc-2027}
 - {link: held, to: chapter-president, note: Several times, source: serc-2027}
+photos:
+  portrait: {file: media/olson-robin/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

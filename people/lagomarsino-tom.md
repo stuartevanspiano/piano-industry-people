@@ -6,6 +6,8 @@ roles: [Sales / Executive]
 country: USA
 links:
 - {link: worked for, to: pianodisc, as: Marketing director and Executive Vice President, when: from 1988, source: namm-lagomarsino-tom}
+photos:
+  portrait: {file: media/lagomarsino-tom/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

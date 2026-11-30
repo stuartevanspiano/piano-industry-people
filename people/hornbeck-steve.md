@@ -10,6 +10,11 @@ links:
 - {link: member of, to: detroit-windsor-chapter, when: from 1975, source: ptj-2019-01}
 - {link: held, to: chapter-officer, at: detroit-windsor-chapter, note: 'Newsletter editor and technical exam chairman, early 1990s', source: ptj-2019-01}
 - {link: held, to: certified-tuning-examiner, source: ptj-2019-01}
+photos:
+  portrait: {file: media/hornbeck-steve/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/hornbeck-steve/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/hornbeck-steve/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

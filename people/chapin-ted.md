@@ -8,6 +8,8 @@ links:
 - {link: worked for, to: steinway, note: Worked in the Steinway factory with his twin brother, source: namm-chapin-ted}
 editor_notes:
 - 'President of Rodgers & Hammerstein Music since 1985 (the basis for his Sales / Executive role): not piano trade, so not recorded.'
+photos:
+  portrait: {file: media/chapin-ted/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

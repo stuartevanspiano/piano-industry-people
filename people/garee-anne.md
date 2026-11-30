@@ -10,6 +10,12 @@ links:
 - {link: worked for, to: florida-state-university, as: Piano technician, when: from 1983, note: College of Music, source: westpac-2011}
 - {link: taught at, to: florida-state-university, when: from 2004, note: 'Program Director, Master of Arts in Piano Technology', source: westpac-2011}
 - {link: studied at, to: bowling-green-state-university, note: Three-year apprenticeship for the Certificate in Piano Technology, source: westpac-2011}
+photos:
+  portrait: {file: media/garee-anne/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/garee-anne/gallery-01.jpg, caption: "2015 Member of Note", focus: [50, 50]}
+  - {file: media/garee-anne/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/garee-anne/gallery-03.jpg, focus: [50, 50]}
 ---
 
 ## Bios

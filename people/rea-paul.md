@@ -10,6 +10,10 @@ links:
 editor_notes:
 - A certified PianoDisc and QRS player system installer/technician.
 - 'Also owned a retail store with his parents and a tuning, rebuilding and moving company (not named); service manager at a Southern California dealer (not named).'
+photos:
+  portrait: {file: media/rea-paul/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/rea-paul/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

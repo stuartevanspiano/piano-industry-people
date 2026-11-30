@@ -8,6 +8,8 @@ links:
 - {link: studied at, to: new-england-conservatory, note: Yearlong intensive tuning and rebuilding class taught by Frank Hansen, source: namm-dawe-steve}
 - {link: worked for, to: tanglewood, as: Piano technician, note: 11 weeks, source: namm-dawe-steve}
 - {link: worked for, to: m-steinert-and-sons, note: Boston; worked for Paul Murphy, source: namm-dawe-steve}
+photos:
+  portrait: {file: media/dawe-steve/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

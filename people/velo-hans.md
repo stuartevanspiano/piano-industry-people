@@ -5,6 +5,8 @@ initials: HV
 roles: [Manufacturer]
 editor_notes:
 - 'Developed the Super Magnetic Repetition Action used in Seiler/Samick verticals. Region is "Other" in Notion: no country (Netherlands).'
+photos:
+  portrait: {file: media/velo-hans/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

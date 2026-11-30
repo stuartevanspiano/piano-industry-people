@@ -10,6 +10,8 @@ links:
 - {link: member of, to: napt, source: notion-overdorff-anson}
 editor_notes:
 - 'The only bio is one unlabelled line on the Notion page. Also a past NAPT director and "interim officer for 1957" (office not named; not recorded).'
+photos:
+  portrait: {file: media/overdorff-anson/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

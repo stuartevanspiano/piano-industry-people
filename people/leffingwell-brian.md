@@ -9,6 +9,8 @@ links:
 - {link: worked for, to: university-of-alaska, as: Staff piano technician, note: Fairbanks, source: ptj-2024-04}
 editor_notes:
 - Apprenticed with Edward R. Sanders in Fairbanks in 1969; examined by Albert Seitz (no pages for them).
+photos:
+  portrait: {file: media/leffingwell-brian/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

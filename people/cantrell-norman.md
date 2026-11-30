@@ -19,6 +19,15 @@ editor_notes:
 - 'NAMM 2022 says he was on the board nine years, the last two as president; the 2023 to 2025 term is from the award lines.'
 - 'The local chapter is not named: no chapter link.'
 - 'Not recorded: his 1978 apprenticeship at B. L. McCrary Pipe Organ Service (pipe organs, not pianos) and tuning floor models for Sharp & Nickels.'
+photos:
+  portrait: {file: media/cantrell-norman/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/cantrell-norman/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/cantrell-norman/gallery-02.jpg, caption: "2017 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/cantrell-norman/gallery-03.jpg, caption: "2011 Member of Note", focus: [50, 50]}
+  - {file: media/cantrell-norman/gallery-04.jpg, focus: [50, 50]}
+  - {file: media/cantrell-norman/gallery-05.jpg, focus: [50, 50]}
+  - {file: media/cantrell-norman/gallery-06.jpg, focus: [50, 50]}
 ---
 
 ## Bios

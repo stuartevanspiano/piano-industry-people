@@ -14,6 +14,8 @@ links:
 - {link: worked for, to: jordan-kitts-music, as: Piano technician, note: '13 years, from the mid-1990s to 2010', source: ptj-2004-04}
 editor_notes:
 - 'The obituary (died January 4, 2024) is labelled "PTJ April 2004" in Notion; probably April 2024.'
+photos:
+  portrait: {file: media/george-steven/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

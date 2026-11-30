@@ -8,6 +8,11 @@ links:
 - {link: worked for, to: renner-usa, as: General Manager, when: from 2017, source: ptj-2017-03}
 editor_notes:
 - Lloyd W. Meyer III.
+photos:
+  portrait: {file: media/meyer-chip/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/meyer-chip/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/meyer-chip/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

@@ -20,6 +20,11 @@ links:
 - {link: worked for, to: fazioli, as: Technical consultant, source: namm-spreeman-michael}
 editor_notes:
 - Member of the Bund Deutscher Klavierbauer. House Concert Technician for Gammage Auditorium.
+photos:
+  portrait: {file: media/spreeman-michael/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/spreeman-michael/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/spreeman-michael/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

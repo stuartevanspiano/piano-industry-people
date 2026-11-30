@@ -19,6 +19,14 @@ links:
 - {link: member of, to: iapbt, note: Instrumental in its organization, source: ptj-2011-01}
 editor_notes:
 - Notion gives born 1911 and no death year; he turned 100 in January 2011.
+photos:
+  portrait: {file: media/preuitt-ernest/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/preuitt-ernest/gallery-01.jpg, caption: "1999 Convention", focus: [50, 50]}
+  - {file: media/preuitt-ernest/gallery-02.jpg, caption: "1999 Golden Hammer Award", focus: [50, 50]}
+  - {file: media/preuitt-ernest/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/preuitt-ernest/gallery-04.jpg, focus: [50, 50]}
+  - {file: media/preuitt-ernest/gallery-05.jpg, focus: [50, 50]}
 ---
 
 ## Bios

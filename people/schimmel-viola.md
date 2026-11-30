@@ -6,6 +6,8 @@ roles: [Manufacturer, Sales / Executive]
 country: Germany
 links:
 - {link: worked for, to: schimmel, note: Leads the company; great-granddaughter of the founder, source: namm-schimmel-viola}
+photos:
+  portrait: {file: media/schimmel-viola/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

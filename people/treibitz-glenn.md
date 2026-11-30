@@ -6,6 +6,8 @@ roles: [Sales / Executive]
 country: USA
 links:
 - {link: worked for, to: hollywood-piano, as: Owner, note: Bought it from the original owners, source: namm-treibitz-glenn}
+photos:
+  portrait: {file: media/treibitz-glenn/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

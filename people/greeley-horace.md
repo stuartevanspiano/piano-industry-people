@@ -11,6 +11,8 @@ links:
 editor_notes:
 - 'Also trained with Bill Hupfer, Joe and Ralph Bisceglie, John Bogyos, Raymond Parada and Kenyon Brown (no pages for them).'
 - 'Faculty of U.C. Riverside, CSU San Bernardino and the University of Redlands as a musician: not recorded.'
+photos:
+  portrait: {file: media/greeley-horace/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

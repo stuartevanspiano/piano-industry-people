@@ -6,6 +6,8 @@ roles: [Manufacturer, Sales / Executive]
 country: Germany
 links:
 - {link: worked for, to: sauter, as: President, note: 'Spaichingen, Germany; family company founded by his great-grandfather', source: namm-sauter-ulrich}
+photos:
+  portrait: {file: media/sauter-ulrich/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

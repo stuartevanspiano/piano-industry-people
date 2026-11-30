@@ -7,6 +7,8 @@ links:
 - {link: worked for, to: pearl-river-piano-group, as: President, note: Led Pearl River's expansion into the U.S., source: namm-rich-al}
 editor_notes:
 - 'Notion also lists Petrof USA (not in the bio). Grew up in DeKalb, IL; his father owned a music store.'
+photos:
+  portrait: {file: media/rich-al/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -23,6 +23,10 @@ links:
 editor_notes:
 - BA Grinnell College 1968; MA University of Chicago 1969 (no pages). Tuned briefly for the Lyric Opera in the 1990s. Appointed to a new PTG education committee in 2019.
 - Award year agrees with both bios (June 2005). PTJ editor 2001 to 2005; the PTG Website editor list was not checked.
+photos:
+  portrait: {file: media/revenko-jones-paul/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/revenko-jones-paul/gallery-01.jpg, caption: "2005 Jack Greenfield Award", focus: [50, 50]}
 ---
 
 ## Bios

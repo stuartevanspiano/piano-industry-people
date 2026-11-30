@@ -7,6 +7,8 @@ links:
 - {link: worked for, to: jd-grandt, as: Owner, source: serc-2027}
 editor_notes:
 - His father Waldemar founded J.D. Grandt (no page).
+photos:
+  portrait: {file: media/schienke-john/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

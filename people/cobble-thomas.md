@@ -14,6 +14,8 @@ links:
 - {link: held, to: chapter-president, at: space-coast-fl-chapter, note: President when he died, source: ptj-2012-01}
 - {link: worked for, to: jordan-kitts-music, as: Piano technician, when: from 1979, note: Worked there many years, source: ptj-2012-01}
 - {link: taught at, to: randy-potter-school, note: Technical advisor and instructor at the week-long training seminars, source: ptj-2012-01}
+photos:
+  portrait: {file: media/cobble-thomas/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

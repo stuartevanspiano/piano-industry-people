@@ -11,6 +11,8 @@ links:
 - {link: worked for, to: hailun-piano, as: Piano designer, source: namm-emerson-frank}
 editor_notes:
 - 'Friendship Medal: award line with no year; recorded as type Other.'
+photos:
+  portrait: {file: media/emerson-frank/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

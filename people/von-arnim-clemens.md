@@ -5,6 +5,8 @@ initials: CV
 roles: [Manufacturer, Sales / Executive]
 links:
 - {link: worked for, to: louis-renner, as: CEO, source: namm-von-arnim-clemens}
+photos:
+  portrait: {file: media/von-arnim-clemens/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

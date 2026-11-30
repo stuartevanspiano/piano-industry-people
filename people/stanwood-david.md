@@ -14,6 +14,11 @@ links:
 - {link: member of, to: ptg, note: RPT, source: ptj-2007-06}
 editor_notes:
 - Hall of Fame 2019 agrees with PTJ June 2023. The NBSS award (2007) is in the bios but not in the Notion award line.
+photos:
+  portrait: {file: media/stanwood-david/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/stanwood-david/gallery-01.jpg, caption: "2019 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/stanwood-david/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

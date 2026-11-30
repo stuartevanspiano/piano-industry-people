@@ -20,6 +20,20 @@ links:
 - {link: held, to: college-and-university-technicians-committee, at: ptg, source: scrc-2016}
 editor_notes:
 - Translated Claude Montal's The Art of Tuning (PTG Foundation).
+photos:
+  portrait: {file: media/sturm-fred/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/sturm-fred/gallery-01.jpg, caption: "2025 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/sturm-fred/gallery-02.jpg, caption: "2016 Member of Note", focus: [50, 50]}
+  - {file: media/sturm-fred/gallery-03.jpg, caption: "2015 PTG Foundation Award", focus: [50, 50]}
+  - {file: media/sturm-fred/gallery-04.jpg, caption: "2014 Examiner of the Year", focus: [50, 50]}
+  - {file: media/sturm-fred/gallery-05.jpg, focus: [50, 50]}
+  - {file: media/sturm-fred/gallery-06.jpg, focus: [50, 50]}
+  - {file: media/sturm-fred/gallery-07.jpg, focus: [50, 50]}
+  - {file: media/sturm-fred/gallery-08.jpg, focus: [50, 50]}
+  - {file: media/sturm-fred/gallery-09.jpg, caption: "2013 Jack Greenfield Award", focus: [50, 50]}
+  - {file: media/sturm-fred/gallery-10.jpg, caption: "2011 Jack Greenfield Award", focus: [50, 50]}
+  - {file: media/sturm-fred/gallery-11.jpg, caption: "2005 Convention", focus: [50, 50]}
 ---
 
 ## Bios

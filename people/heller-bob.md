@@ -7,6 +7,8 @@ country: USA
 links:
 - {link: worked for, to: winter-piano-company, as: President, note: Factories in New York and Memphis, source: namm-heller-bob}
 - {link: worked for, to: aeolian-american, note: Aeolian brand under Winter, source: namm-heller-bob}
+photos:
+  portrait: {file: media/heller-bob/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

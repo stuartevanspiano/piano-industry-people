@@ -10,6 +10,8 @@ honors:
 - {year: 1990, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 editor_notes:
 - No region in Notion.
+photos:
+  portrait: {file: media/smit-robert/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

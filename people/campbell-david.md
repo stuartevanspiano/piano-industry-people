@@ -20,6 +20,12 @@ links:
 editor_notes:
 - 'Guangdong Friendship Award (2006) is from the Administration of Foreign Expert Affairs of Guangdong Province, not a PTG award: type Other.'
 - 'Not recorded: Carrier Pianos (NAMM 2009, formed with Charlie Kaman) and Kaman Aerospace; his rebuilding shop in Richmond, VA (SCRC 2006); Knabe, Chickering and Sohmer as separate employers.'
+photos:
+  portrait: {file: media/campbell-david/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/campbell-david/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/campbell-david/gallery-02.jpg, caption: "2010 Member of Note", focus: [50, 50]}
+  - {file: media/campbell-david/gallery-03.jpg, focus: [50, 50]}
 ---
 
 ## Bios

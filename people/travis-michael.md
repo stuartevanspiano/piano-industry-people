@@ -18,6 +18,14 @@ links:
 - {link: worked with, to: travis-john, note: His father, source: ptj-1996-06}
 - {link: worked with, to: eaton-wendell, note: Tuned at his shop in the 1970s, source: ptj-2013-10}
 - {link: worked with, to: mackinnon-taylor, note: Gave the Golden Hammer introduction, source: ptj-2013-10}
+photos:
+  portrait: {file: media/travis-michael/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/travis-michael/gallery-01.jpg, caption: "2021 Proxy", focus: [50, 50]}
+  - {file: media/travis-michael/gallery-02.jpg, caption: "2007 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/travis-michael/gallery-03.jpg, caption: "2001 Convention", focus: [50, 50]}
+  - {file: media/travis-michael/gallery-04.jpg, caption: "2000 ConventionNote", focus: [50, 50]}
+  - {file: media/travis-michael/gallery-05.jpg, focus: [50, 50]}
 ---
 
 ## Bios

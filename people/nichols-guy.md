@@ -14,6 +14,8 @@ links:
 - {link: held, to: trade-relations-committee, at: ptg, note: Member and past chair, source: ptj-2006-04}
 editor_notes:
 - Apprenticed with his father and Dean Howell (no pages). Owned a piano store in Las Cruces until 1999 (not named).
+photos:
+  portrait: {file: media/nichols-guy/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

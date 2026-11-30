@@ -10,6 +10,12 @@ honors:
 links:
 - {link: worked with, to: smith-kathy, note: His wife; business partner, source: westpac-2013}
 - {link: held, to: regional-examination-board, note: Local exam board for six chapters, source: westpac-2013}
+photos:
+  portrait: {file: media/vanderlip-david/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/vanderlip-david/gallery-01.jpg, caption: "2023 Hall of Fame", focus: [50, 50]}
+  - {file: media/vanderlip-david/gallery-02.jpg, caption: "2016 Member of Note", focus: [50, 50]}
+  - {file: media/vanderlip-david/gallery-03.jpg, focus: [50, 50]}
 ---
 
 ## Bios

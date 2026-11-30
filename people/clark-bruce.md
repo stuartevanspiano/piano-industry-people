@@ -14,6 +14,16 @@ links:
 - {link: worked for, to: aeolian-american, note: 'Mason & Hamlin division', source: westpac-2014}
 editor_notes:
 - '"Longtime supporter and trainer for the PTG" (NAMM 2015): no PTG membership stated, so no link.'
+photos:
+  portrait: {file: media/clark-bruce/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/clark-bruce/gallery-01.jpg, caption: "2026 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/clark-bruce/gallery-02.jpg, caption: "2023 Member of Note", focus: [50, 50]}
+  - {file: media/clark-bruce/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/clark-bruce/gallery-04.jpg, focus: [50, 50]}
+  - {file: media/clark-bruce/gallery-05.jpg, focus: [50, 50]}
+  - {file: media/clark-bruce/gallery-06.jpg, focus: [50, 50]}
+  - {file: media/clark-bruce/gallery-07.jpg, focus: [50, 50]}
 ---
 
 ## Bios

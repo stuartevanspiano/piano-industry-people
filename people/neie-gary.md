@@ -21,6 +21,12 @@ links:
 editor_notes:
 - 'The Notion page is "Neie, Gary & Dot"; the bios are about Gary. Annual PTG Institute Director for 9 years (SCRC 2004); the award line gives 2003.'
 - 'Award years agree with SCRC 2004 (Member of Note and Presidential Citation 1998, Hall of Fame 2001).'
+photos:
+  portrait: {file: media/neie-gary/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/neie-gary/gallery-01.jpg, caption: "2004 Golden Hammer Recipient", focus: [50, 50]}
+  - {file: media/neie-gary/gallery-02.jpg, caption: "2001 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/neie-gary/gallery-03.jpg, caption: "2003 Institute Director", focus: [50, 50]}
 ---
 
 ## Bios

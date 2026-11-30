@@ -5,6 +5,8 @@ initials: MK
 roles: [Manufacturer]
 links:
 - {link: worked for, to: petrof, as: Instrument designer, source: namm-kobza-martin}
+photos:
+  portrait: {file: media/kobza-martin/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

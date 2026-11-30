@@ -8,6 +8,8 @@ links:
 - {link: worked for, to: petrof, note: Importer and distributor rather than employee; exported Petrof pianos to the US for several decades from 1985, source: namm-matzkin-earl}
 editor_notes:
 - Geneva International (Notion affiliation) is not named in the bio.
+photos:
+  portrait: {file: media/matzkin-earl/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

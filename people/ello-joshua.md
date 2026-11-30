@@ -8,6 +8,8 @@ links:
 - {link: trained under, to: walthall-steve, source: scrc-2014}
 - {link: trained under, to: ello-mike, note: His father, source: scrc-2014}
 - {link: member of, to: ptg, source: scrc-2014}
+photos:
+  portrait: {file: media/ello-joshua/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

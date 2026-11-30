@@ -6,6 +6,8 @@ roles: [Manufacturer, Sales / Executive]
 links:
 - {link: worked for, to: petrof, as: Head of company, note: Fourth generation, source: namm-petrof-jan}
 - {link: worked with, to: petrofova-zuzana, note: His daughter, source: namm-petrof-jan}
+photos:
+  portrait: {file: media/petrof-jan/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

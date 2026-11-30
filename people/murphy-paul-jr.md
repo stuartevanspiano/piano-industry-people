@@ -7,6 +7,8 @@ links:
 - {link: worked for, to: m-steinert-and-sons, source: namm-murphy-paul-jr}
 editor_notes:
 - 'NAMM Board of Directors (chairman for a term) and president of the NAMM Foundation''s Museum of Making Music: not piano-trade offices, not recorded.'
+photos:
+  portrait: {file: media/murphy-paul-jr/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

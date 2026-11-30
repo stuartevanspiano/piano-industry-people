@@ -19,6 +19,10 @@ links:
 - {link: worked with, to: lyons-jesse, note: Taught seminars together, source: ptj-2009-03}
 editor_notes:
 - 'Known as Bob Qualls. Died the day after Christmas 2008, aged 105.'
+photos:
+  portrait: {file: media/qualls-george/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/qualls-george/gallery-01.jpg, caption: "1999 Convention", focus: [50, 50]}
 ---
 
 ## Bios

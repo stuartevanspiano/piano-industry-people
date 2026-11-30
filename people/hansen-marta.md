@@ -6,6 +6,8 @@ roles: [Technician]
 country: USA
 links:
 - {link: worked for, to: the-piano-gal-shop, as: Owner, when: from 2013, note: 'Sun Prairie, WI', source: mrco-2026}
+photos:
+  portrait: {file: media/hansen-marta/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

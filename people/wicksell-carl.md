@@ -13,6 +13,8 @@ links:
 - {link: member of, to: ptg, when: from 1966, source: ptj-1981-04}
 editor_notes:
 - Chairman of the Constitution and Parliamentary Committee for two years; nominated for Secretary-Treasurer in 1977. Trained his son Larry.
+photos:
+  portrait: {file: media/wicksell-carl/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

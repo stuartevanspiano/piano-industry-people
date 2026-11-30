@@ -8,6 +8,11 @@ honors:
 - {year: 2024, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: award-lines}
 editor_notes:
 - No bio in Notion.
+photos:
+  portrait: {file: media/gutowski-michael/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/gutowski-michael/gallery-01.jpg, caption: "2024 Examiner of the Year", focus: [50, 50]}
+  - {file: media/gutowski-michael/gallery-02.jpg, caption: "2023 Member of Note", focus: [50, 50]}
 ---
 
 ## Bios

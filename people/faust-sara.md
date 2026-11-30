@@ -8,6 +8,8 @@ links:
 - {link: worked for, to: faust-harrison-pianos, as: Co-founder, when: from 1996, note: 'With her husband, in New York', source: namm-faust-sara}
 editor_notes:
 - 'Notion spells her name "Sarah"; the NAMM bio says "Sara" (used).'
+photos:
+  portrait: {file: media/faust-sara/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

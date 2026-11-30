@@ -11,6 +11,12 @@ service:
 - {type: PTG Board, title: PTG Board of Directors, position: ptg-board-member, note: Before becoming president; no years given, source: namm-mackinnon-taylor}
 editor_notes:
 - Learned piano work from his father and uncle; began in Oregon in 1974.
+photos:
+  portrait: {file: media/mackinnon-taylor/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/mackinnon-taylor/gallery-01.jpg, caption: "2013 Convention", focus: [50, 50]}
+  - {file: media/mackinnon-taylor/gallery-02.jpg, caption: "2001 Convention", focus: [50, 50]}
+  - {file: media/mackinnon-taylor/gallery-03.jpg, focus: [50, 50]}
 ---
 
 ## Bios

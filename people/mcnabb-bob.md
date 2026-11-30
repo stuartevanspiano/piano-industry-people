@@ -9,6 +9,8 @@ links:
 - {link: studied at, to: steinway, note: Three weeklong factory courses, source: namm-mcnabb-bob}
 - {link: studied at, to: yamaha, note: Little Red School House, source: namm-mcnabb-bob}
 - {link: member of, to: ptg, source: namm-mcnabb-bob}
+photos:
+  portrait: {file: media/mcnabb-bob/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

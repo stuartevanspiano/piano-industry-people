@@ -15,6 +15,15 @@ links:
 - {link: worked for, to: 20th-century-fox-studios, as: Piano technician, when: from 1980, source: westpac-2011}
 editor_notes:
 - 'Advanced training at the Fazioli factory in Italy (WESTPAC 2011) and work with Yamaha, Bösendorfer and Fazioli on production (NAMM 2022): not recorded as links.'
+photos:
+  portrait: {file: media/davenport-richard/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/davenport-richard/gallery-01.jpg, caption: "2022 Golden Hammer Recipient", focus: [50, 50]}
+  - {file: media/davenport-richard/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/davenport-richard/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/davenport-richard/gallery-04.jpg, caption: "2008 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/davenport-richard/gallery-05.jpg, focus: [50, 50]}
+  - {file: media/davenport-richard/gallery-06.jpg, caption: "2001 Convention", focus: [50, 50]}
 ---
 
 ## Bios

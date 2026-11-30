@@ -7,6 +7,8 @@ country: USA
 links:
 - {link: worked for, to: baldwin, as: Controller, when: from early 1970s, note: '25 years; Greenwood, Mississippi factory', source: namm-segars-doug}
 - {link: worked with, to: smith-harold, source: namm-segars-doug}
+photos:
+  portrait: {file: media/segars-doug/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

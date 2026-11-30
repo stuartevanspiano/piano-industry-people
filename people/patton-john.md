@@ -8,6 +8,11 @@ links:
 - {link: worked for, to: steinway, as: Director of Technical Services, source: scrc-2004}
 - {link: worked for, to: mason-hamlin, as: Factory Manager, source: scrc-2004}
 - {link: taught at, to: steinway, note: C.F. Theodore Technical Academy, source: scrc-2004}
+photos:
+  portrait: {file: media/patton-john/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/patton-john/gallery-01.jpg, caption: "2004 Convention", focus: [50, 50]}
+  - {file: media/patton-john/gallery-02.jpg, caption: "1999 Convention", focus: [50, 50]}
 ---
 
 ## Bios

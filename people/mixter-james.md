@@ -9,6 +9,8 @@ service:
 - {type: Other, title: American Music Conference President, position: amc-president, source: namm-mixter-james}
 links:
 - {link: worked for, to: baldwin, note: 'Before, during and after World War II', source: namm-mixter-james}
+photos:
+  portrait: {file: media/mixter-james/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

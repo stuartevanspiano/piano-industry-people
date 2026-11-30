@@ -12,6 +12,8 @@ links:
 editor_notes:
 - 'Region "Other" in Notion: no country.'
 - 'Not recorded: Stephen Paulello (no page for him or his firm yet).'
+photos:
+  portrait: {file: media/corbin-paul/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

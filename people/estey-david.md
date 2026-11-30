@@ -6,6 +6,8 @@ roles: [Sales / Executive, Technician]
 country: USA
 links:
 - {link: worked for, to: estey-piano, as: Owner, note: His own store in New Jersey and a line of Estey pianos made in China, source: namm-estey-david}
+photos:
+  portrait: {file: media/estey-david/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

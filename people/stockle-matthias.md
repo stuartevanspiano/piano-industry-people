@@ -8,6 +8,8 @@ links:
 - {link: worked for, to: louis-renner, note: Heads worldwide technical and marketing; 20 years, source: westpac-2012}
 - {link: studied at, to: ludwigsburg-piano-technology-school, note: Oscar-Walcker school, source: westpac-2012}
 - {link: taught at, to: ludwigsburg-piano-technology-school, note: Master courses; Master Craftsmen Examination Committee, source: westpac-2012}
+photos:
+  portrait: {file: media/stockle-matthias/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

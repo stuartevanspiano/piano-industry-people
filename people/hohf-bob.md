@@ -12,6 +12,14 @@ service:
 - {year: 2001, type: Other, title: 'PTJ Editor, 2001 to 2006', position: ptj-editor, when: 2001 to 2006, source: ptj-2022-10}
 links:
 - {link: member of, to: madison-chapter, note: Charter member, source: ptj-2022-10}
+photos:
+  portrait: {file: media/hohf-bob/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/hohf-bob/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/hohf-bob/gallery-02.jpg, caption: "2005 Member of Note", focus: [50, 50]}
+  - {file: media/hohf-bob/gallery-03.jpg, caption: "2001 Convention", focus: [50, 50]}
+  - {file: media/hohf-bob/gallery-04.jpg, caption: "2000 Jack Greenfield Award", focus: [50, 50]}
+  - {file: media/hohf-bob/gallery-05.jpg, caption: "1999 Convention", focus: [50, 50]}
 ---
 
 ## Bios

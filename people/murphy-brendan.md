@@ -5,6 +5,8 @@ initials: BM
 roles: [Sales / Executive]
 links:
 - {link: worked for, to: m-steinert-and-sons, as: Executive, source: namm-murphy-brendan}
+photos:
+  portrait: {file: media/murphy-brendan/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

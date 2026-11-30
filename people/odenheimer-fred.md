@@ -19,6 +19,10 @@ links:
 - {link: member of, to: iapbt, note: Helped develop it, source: ptj-2013-11}
 editor_notes:
 - Replaces the stub linked from Davenport and McCall.
+photos:
+  portrait: {file: media/odenheimer-fred/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/odenheimer-fred/gallery-01.jpg, caption: "2005 Convention", focus: [50, 50]}
 ---
 
 ## Bios

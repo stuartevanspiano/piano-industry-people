@@ -13,6 +13,8 @@ editor_notes:
 - The obituary calls him William J. Del Valle (formerly Santaella); the Notion name is kept.
 - Pupil and protégé of Theodore Steinway and apprentice to harpsichord builder John Challis (no pages for them).
 - 'Co-founder of the International Piano Archives (1966): not recorded.'
+photos:
+  portrait: {file: media/del-valle-william/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

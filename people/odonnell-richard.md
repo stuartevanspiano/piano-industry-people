@@ -9,6 +9,8 @@ links:
 - {link: worked for, to: yamaha, as: Vice president, when: 1970s, note: 'Everett plant, later the Georgia plants', source: namm-odonnell-richard}
 editor_notes:
 - 'Born 1935 and died 2015 come from Notion, not the bio.'
+photos:
+  portrait: {file: media/odonnell-richard/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

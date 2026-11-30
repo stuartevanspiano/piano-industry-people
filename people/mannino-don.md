@@ -21,6 +21,19 @@ links:
 - {link: held, to: chapter-president, note: Chapter not named, source: ptj-2018-10}
 editor_notes:
 - Own piano service business in San Diego from 1980 (NAMM 2022; PTJ 1991 says 11 years before 1991). NAMM 2022 says Kawai hired him as Director of Field Services.
+photos:
+  portrait: {file: media/mannino-don/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/mannino-don/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/mannino-don/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/mannino-don/gallery-03.jpg, caption: "2018 Golden Hammer Recipient", focus: [50, 50]}
+  - {file: media/mannino-don/gallery-04.jpg, caption: "2013 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/mannino-don/gallery-05.jpg, caption: "2010 Member of Note", focus: [50, 50]}
+  - {file: media/mannino-don/gallery-06.jpg, focus: [50, 50]}
+  - {file: media/mannino-don/gallery-07.jpg, focus: [50, 50]}
+  - {file: media/mannino-don/gallery-08.jpg, caption: "2007 Convention", focus: [50, 50]}
+  - {file: media/mannino-don/gallery-09.jpg, caption: "2001 Convention", focus: [50, 50]}
+  - {file: media/mannino-don/gallery-10.jpg, caption: "2000 Convention", focus: [50, 50]}
 ---
 
 ## Bios

@@ -20,6 +20,8 @@ links:
 editor_notes:
 - 'Trained in the rebuilding shop of a Washington, DC piano store and was shop foreman at the local Steinway dealer (neither named).'
 - 'The obituary was written for the Washington DC Chapter; his own membership is not stated, so no chapter link.'
+photos:
+  portrait: {file: media/eaton-wendell/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

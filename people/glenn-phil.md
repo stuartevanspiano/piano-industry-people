@@ -16,6 +16,8 @@ links:
 editor_notes:
 - PTJ March 1996 calls him Philip B. Glenn; Notion has Phil C. Glenn.
 - 'Yamaha years differ: technical representative from the late 1980s to 2008 (APTTA 2027); named Technical Services Representative in October 1990 (PTJ 1991); six years in Yamaha acoustic service before 1996 (PTJ 1996).'
+photos:
+  portrait: {file: media/glenn-phil/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -15,6 +15,13 @@ links:
 editor_notes:
 - Studied aural tuning with David Safir and worked in his shop at Pianos Wholesale (no page for him).
 - Took an ear-opening class from Steve Fairchild (WESTPAC 2011). His parents owned the first Yamaha piano store in the United States (NAMM 2022).
+photos:
+  portrait: {file: media/lieberman-carl/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/lieberman-carl/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/lieberman-carl/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/lieberman-carl/gallery-03.jpg, caption: "2024 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/lieberman-carl/gallery-04.jpg, caption: "2012 Member of Note", focus: [50, 50]}
 ---
 
 ## Bios

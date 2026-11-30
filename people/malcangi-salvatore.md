@@ -7,6 +7,8 @@ links:
 - {link: studied at, to: steinbach, source: europiano-2027}
 editor_notes:
 - Trained under Cesare Augusto Tallone (no page for him). His own workshop in Matera from 1978 (not named).
+photos:
+  portrait: {file: media/malcangi-salvatore/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -13,6 +13,13 @@ links:
 - {link: worked for, to: randy-potter-school, as: Founder and director, source: westpac-2012}
 - {link: held, to: council-delegate, source: westpac-2012}
 - {link: held, to: chapter-officer, note: All capacities in his local chapter, source: westpac-2012}
+photos:
+  portrait: {file: media/potter-randy/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/potter-randy/gallery-01.jpg, caption: "2009 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/potter-randy/gallery-02.jpg, caption: "2006 Member of Note", focus: [50, 50]}
+  - {file: media/potter-randy/gallery-03.jpg, caption: "2001 Convention", focus: [50, 50]}
+  - {file: media/potter-randy/gallery-04.jpg, caption: "1999 Convention", focus: [50, 50]}
 ---
 
 ## Bios

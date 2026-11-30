@@ -6,6 +6,8 @@ roles: [Concert Technician, Educator, Technician]
 country: USA
 links:
 - {link: studied at, to: north-bennet-street-school, when: '1976', source: aptta-2027}
+photos:
+  portrait: {file: media/phillips-sally/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

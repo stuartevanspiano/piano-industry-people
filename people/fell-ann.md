@@ -9,6 +9,8 @@ links:
 - {link: held, to: chapter-officer, at: wichita-chapter, note: Newsletter editor, source: ptj-2023-12}
 - {link: held, to: technical-examiner, when: from 2005, note: Certified Technical Examiner, source: ptj-2023-12}
 - {link: held, to: examinations-and-test-standards-committee, at: ptg, source: ptj-2023-12}
+photos:
+  portrait: {file: media/fell-ann/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

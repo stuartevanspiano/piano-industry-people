@@ -20,6 +20,10 @@ editor_notes:
 - 'Member of Note: the award line says 1980, the obituary 1990. Hall of Fame and Golden Hammer agree.'
 - Died November 2008 (WESTPAC 2013 for Paul Sanderson). Obituary by Randy Potter.
 - 'Also worked for GenRad and Aircraft Radio Corp., and founded Sanderson Engine Development Corp. (no pages).'
+photos:
+  portrait: {file: media/sanderson-albert/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/sanderson-albert/gallery-01.jpg, caption: "1999 Convention", focus: [50, 50]}
 ---
 
 ## Bios

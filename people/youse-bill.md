@@ -6,6 +6,8 @@ roles: [Manufacturer]
 country: USA
 links:
 - {link: worked for, to: steinway, when: from 1973, note: Third generation at the factory, source: namm-youse-bill}
+photos:
+  portrait: {file: media/youse-bill/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

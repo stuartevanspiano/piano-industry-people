@@ -8,6 +8,8 @@ links:
 - {link: worked for, to: steinway, when: from 2000, note: Nine years; Essex and Boston product lines, source: namm-geiger-vic}
 - {link: worked for, to: sherman-clay, source: namm-geiger-vic}
 - {link: worked for, to: rodgers-instrument-corp, note: Until his retirement in 2016, source: namm-geiger-vic}
+photos:
+  portrait: {file: media/geiger-vic/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -16,6 +16,10 @@ links:
 editor_notes:
 - Apprenticed in his grandfather Carl Swendsen's shop in Calgary (no page for him).
 - 'Institute Director 2006: award line and WESTPAC 2012 agree.'
+photos:
+  portrait: {file: media/florence-rick/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/florence-rick/gallery-01.jpg, caption: "2006 Institute Director", focus: [50, 50]}
 ---
 
 ## Bios

@@ -12,6 +12,8 @@ links:
 - {link: worked for, to: samick-piano, source: namm-christian-dick}
 editor_notes:
 - 'Also worked for Thomas (organs): not recorded.'
+photos:
+  portrait: {file: media/christian-dick/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

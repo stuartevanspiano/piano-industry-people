@@ -13,6 +13,8 @@ links:
 - {link: held, to: council-delegate, at: ptg, source: ptj-2017-08}
 editor_notes:
 - Organized the Oregon Day seminars. Obituary by Taylor Mackinnon.
+photos:
+  portrait: {file: media/schmitt-james/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

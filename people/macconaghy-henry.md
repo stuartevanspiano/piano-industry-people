@@ -15,6 +15,8 @@ links:
 - {link: held, to: chapter-president, at: san-diego-chapter, source: ptj-1981-08}
 editor_notes:
 - 'Trained with Rene Pupois in San Diego from 1920 (no page for him). "Came to the executive board in 1965": office not named.'
+photos:
+  portrait: {file: media/macconaghy-henry/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

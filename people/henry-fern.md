@@ -22,6 +22,13 @@ links:
 editor_notes:
 - 'The award line "WRVP" has no year; PTJ December 2024 adds that she was PTG Vice President (no year). First woman PTG president (obituary site).'
 - 'Committees: Teacher Relations and Marketing (no pages).'
+photos:
+  portrait: {file: media/henry-fern/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/henry-fern/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/henry-fern/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/henry-fern/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/henry-fern/gallery-04.jpg, focus: [50, 50]}
 ---
 
 ## Bios

@@ -7,6 +7,10 @@ honors:
 - {year: 2025, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
 editor_notes:
 - Learned tuning through a correspondence course at 15 (school not named).
+photos:
+  portrait: {file: media/gable-roger/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/gable-roger/gallery-01.jpg, caption: "2025 Jack Greenfield Award", focus: [50, 50]}
 ---
 
 ## Bios

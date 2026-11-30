@@ -8,6 +8,8 @@ roles: [Sales / Executive]
 country: Canada
 links:
 - {link: worked for, to: mason-risch, when: from 1937, source: namm-goldsmith-hugh}
+photos:
+  portrait: {file: media/goldsmith-hugh/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

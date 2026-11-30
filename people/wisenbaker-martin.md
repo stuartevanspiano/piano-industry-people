@@ -12,6 +12,12 @@ links:
 - {link: worked for, to: harmonic-tuning-service, as: Co-owner, note: 'With his wife; Houston, over 40 years', source: obit-wisenbaker-martin}
 - {link: studied at, to: baylor-university, note: BA History, source: obit-wisenbaker-martin}
 - {link: member of, to: ptg, note: Served as an officer, source: obit-wisenbaker-martin}
+photos:
+  portrait: {file: media/wisenbaker-martin/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/wisenbaker-martin/gallery-01.jpg, caption: "2007 Member of Note", focus: [50, 50]}
+  - {file: media/wisenbaker-martin/gallery-02.jpg, caption: "2006 Awards Chairman", focus: [50, 50]}
+  - {file: media/wisenbaker-martin/gallery-03.jpg, caption: "Wife Beva Jean at 2000 Convention", focus: [50, 50]}
 ---
 
 ## Bios

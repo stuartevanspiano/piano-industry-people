@@ -5,6 +5,8 @@ initials: JN
 roles: [Sales / Executive, Technician]
 links:
 - {link: worked for, to: east-cambridge-piano, as: Founder, when: from 1978, source: namm-nicoloro-james}
+photos:
+  portrait: {file: media/nicoloro-james/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

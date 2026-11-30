@@ -9,6 +9,8 @@ links:
 - {link: member of, to: nzpttg, source: aptta-2027}
 editor_notes:
 - 'Trained under Stephan Knüpfer at the Steinway Concert Technician Academy, Hamburg (no page for him); active in the Australasian guild.'
+photos:
+  portrait: {file: media/jenkin-david/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

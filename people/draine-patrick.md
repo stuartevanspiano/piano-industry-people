@@ -14,6 +14,13 @@ links:
 - {link: member of, to: ptg, note: Joined the local chapter in the late 1970s, source: namm-draine-patrick}
 editor_notes:
 - 'His Boston-area chapter is not named: no chapter link.'
+photos:
+  portrait: {file: media/draine-patrick/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/draine-patrick/gallery-01.jpg, caption: "2024 Presidential Citation", focus: [50, 50]}
+  - {file: media/draine-patrick/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/draine-patrick/gallery-03.jpg, caption: "2013", focus: [50, 50]}
+  - {file: media/draine-patrick/gallery-04.jpg, caption: "2003 Presidential Citation", focus: [50, 50]}
 ---
 
 ## Bios

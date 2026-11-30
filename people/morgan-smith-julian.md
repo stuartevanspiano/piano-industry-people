@@ -9,6 +9,8 @@ links:
 - {link: worked for, to: yamaha, as: 'Piano Technical Manager, Yamaha Music Australia', when: from 2019, source: aptta-2027}
 - {link: studied at, to: australasian-school-of-piano-technology, source: aptta-2027}
 - {link: studied at, to: yamaha, note: 'Yamaha Piano Technical Academy, Japan', source: aptta-2027}
+photos:
+  portrait: {file: media/morgan-smith-julian/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

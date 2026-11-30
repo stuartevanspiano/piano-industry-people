@@ -9,6 +9,8 @@ country: USA
 links:
 - {link: worked for, to: james-reeder-piano, as: Piano builder, note: Hired by his son; worked there into his 90s, source: namm-reeder-elmer}
 - {link: worked with, to: reeder-james, note: His son, source: namm-reeder-elmer}
+photos:
+  portrait: {file: media/reeder-elmer/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

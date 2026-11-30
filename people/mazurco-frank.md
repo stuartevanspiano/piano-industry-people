@@ -6,6 +6,8 @@ roles: [Sales / Executive]
 country: USA
 links:
 - {link: worked for, to: steinway, as: Executive vice president, note: 33 years, source: namm-mazurco-frank}
+photos:
+  portrait: {file: media/mazurco-frank/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

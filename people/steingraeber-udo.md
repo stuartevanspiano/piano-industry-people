@@ -11,6 +11,10 @@ links:
 - {link: worked for, to: steingraeber-sohne, as: Head of the company, when: 1980 to 2023, note: Sixth generation, source: aptta-2027}
 - {link: member of, to: europiano, source: aptta-2027}
 - {link: worked with, to: steingraeber-fanny, note: His daughter and successor, source: aptta-2027}
+photos:
+  portrait: {file: media/steingraeber-udo/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/steingraeber-udo/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

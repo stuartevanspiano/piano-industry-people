@@ -7,6 +7,11 @@ country: USA
 links:
 - {link: studied at, to: north-bennet-street-school, source: ptj-2018-08}
 - {link: worked for, to: tanglewood, as: Apprentice technician, source: ptj-2018-08}
+photos:
+  portrait: {file: media/perkins-will/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/perkins-will/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/perkins-will/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

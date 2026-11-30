@@ -7,6 +7,8 @@ links:
 - {link: worked for, to: klaviertech, as: Leader, note: Develops Flexible Piano Action, source: europiano-2027}
 editor_notes:
 - No country in Notion.
+photos:
+  portrait: {file: media/colom-leonard/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

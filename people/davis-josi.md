@@ -9,6 +9,8 @@ links:
 - {link: trained under, to: brooks-melanie, note: Mentor, source: mrco-2026}
 editor_notes:
 - Also mentored by John Gallen (no page for him).
+photos:
+  portrait: {file: media/davis-josi/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

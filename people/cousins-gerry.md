@@ -10,6 +10,8 @@ links:
 - {link: worked for, to: west-chester-university, as: Lead Technician, note: Also Curator of Musical Instrument technical services, source: scrc-2010}
 editor_notes:
 - 'Not recorded: businesses he founded in the New York area (Best Piano Services, Best Products International, N.Y. Instrument Company).'
+photos:
+  portrait: {file: media/cousins-gerry/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -15,6 +15,10 @@ links:
 editor_notes:
 - 'Knoxville Chapter membership: the obituary is "for the Knoxville TN chapter"; it does not say "member" in so many words.'
 - 'Oak Ridge National Laboratory (1954 to 1990) is not piano-tech work: no link.'
+photos:
+  portrait: {file: media/ellis-james/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/ellis-james/gallery-01.jpg, caption: "1999 Convention", focus: [50, 50]}
 ---
 
 ## Bios

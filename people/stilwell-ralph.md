@@ -17,6 +17,8 @@ links:
 - {link: member of, to: aspt, source: ptj-2007-02}
 editor_notes:
 - Attended Millikin University; worked for G. C. Jenkins Company (no pages). Hall of Fame July 1990 agrees.
+photos:
+  portrait: {file: media/stilwell-ralph/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

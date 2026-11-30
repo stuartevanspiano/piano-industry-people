@@ -7,6 +7,8 @@ country: USA
 links:
 - {link: studied at, to: north-bennet-street-school, when: '1974', source: westpac-2013}
 - {link: worked for, to: sierra-software-services, as: Founder, when: 1990s, note: Pscale and Ptools; relocated to California in 1992, source: westpac-2013}
+photos:
+  portrait: {file: media/parsons-tremaine/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

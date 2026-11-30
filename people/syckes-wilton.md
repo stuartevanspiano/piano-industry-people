@@ -12,6 +12,8 @@ service:
 links:
 - {link: worked for, to: winter-piano-company, as: Salesman, note: Began his career there; first NAMM Show 1950, source: namm-syckes-wilton}
 - {link: member of, to: national-piano-travelers-association, when: to 2008, source: namm-syckes-wilton}
+photos:
+  portrait: {file: media/syckes-wilton/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

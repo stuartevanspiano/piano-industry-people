@@ -5,6 +5,8 @@ initials: RW
 roles: [Manufacturer, Technician]
 links:
 - {link: worked for, to: roseland-piano-company, as: Founder, note: Replacement keysets, source: westpac-2011}
+photos:
+  portrait: {file: media/wheeler-rick/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

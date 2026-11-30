@@ -6,6 +6,8 @@ roles: [Sales / Executive]
 links:
 - {link: worked for, to: cunningham-pianos, when: from 1987, note: Joined at 23, source: namm-galassini-rich}
 - {link: worked for, to: cunningham-pianos, as: Owner and president, note: Later bought the company, source: namm-galassini-rich}
+photos:
+  portrait: {file: media/galassini-rich/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

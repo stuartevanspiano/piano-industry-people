@@ -23,6 +23,16 @@ links:
 editor_notes:
 - 'WESTPAC 2012 credits his two Presidential Citations to presidents "Leon Spier" (Speir) and Marshall Hawkins, which does not match the 2012 award line (Hawkins served 1996 to 1998 per the award lines); the second citation has no year.'
 - 'Pacific Northwest regional awards: no years; recorded as type Other.'
+photos:
+  portrait: {file: media/guthrie-ward/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/guthrie-ward/gallery-01.jpg, caption: "2021 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/guthrie-ward/gallery-02.jpg, caption: "2012 Presidential Citation", focus: [50, 50]}
+  - {file: media/guthrie-ward/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/guthrie-ward/gallery-04.jpg, focus: [50, 50]}
+  - {file: media/guthrie-ward/gallery-05.jpg, caption: "2009 Institute Director", focus: [50, 50]}
+  - {file: media/guthrie-ward/gallery-06.jpg, caption: "2007 Member of Note", focus: [50, 50]}
+  - {file: media/guthrie-ward/gallery-07.jpg, caption: "1999 Convention", focus: [50, 50]}
 ---
 
 ## Bios

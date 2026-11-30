@@ -27,6 +27,8 @@ editor_notes:
 - 'Hall of Fame: the obituary says 1983; the award lines say 1976 (used).'
 - 'The bio is labelled "PTJ May 2005" but is an obituary for a man who died March 19, 1990; the label is kept as given.'
 - 'Co-President: the award line says 1957 to 1958; PTG was created by the 1958 merger.'
+photos:
+  portrait: {file: media/crowl-errol/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

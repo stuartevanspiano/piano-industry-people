@@ -10,6 +10,8 @@ links:
 - {link: member of, to: ptg, note: RPT, source: namm-tomlinson-ed}
 editor_notes:
 - 'The bios differ on his start: 1985 (PTJ January 2017) or 1986 (NAMM 2023).'
+photos:
+  portrait: {file: media/tomlinson-ed/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -24,6 +24,16 @@ editor_notes:
 - 'Her own list (My.ptg) agrees with the award lines. Chicago Chapter Certificates of Appreciation (2004, 2005) are chapter-level: not recorded.'
 - 'Laura Kunsky''s bio also names "A Joyful Sound".'
 - 'A 1999 photo caption reads "1999 Past PTGF President Award", suggesting a Foundation presidency before 1999; only 2004 is recorded.'
+photos:
+  portrait: {file: media/olsen-laura/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/olsen-laura/gallery-01.jpg, caption: "2011 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/olsen-laura/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/olsen-laura/gallery-03.jpg, caption: "2004 PTG Foundation President", focus: [50, 50]}
+  - {file: media/olsen-laura/gallery-04.jpg, caption: "2002 Member of Note", focus: [50, 50]}
+  - {file: media/olsen-laura/gallery-05.jpg, caption: "2001 Institute Chairman", focus: [50, 50]}
+  - {file: media/olsen-laura/gallery-06.jpg, caption: "2000 Convention", focus: [50, 50]}
+  - {file: media/olsen-laura/gallery-07.jpg, caption: "1999 Past PTGF President Award", focus: [50, 50]}
 ---
 
 ## Bios

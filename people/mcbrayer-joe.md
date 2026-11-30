@@ -8,6 +8,8 @@ roles: [Sales / Executive, Technician]
 country: USA
 links:
 - {link: worked for, to: mcbrayer-piano-company, note: 'Family store founded by his grandfather in 1903, west Texas', source: namm-mcbrayer-joe}
+photos:
+  portrait: {file: media/mcbrayer-joe/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

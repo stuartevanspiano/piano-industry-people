@@ -16,6 +16,12 @@ links:
 - {link: worked for, to: van-cliburn-competition, note: Concert services, source: westpac-2014}
 editor_notes:
 - 'The Notion page is "Rappaport, Joel & Priscilla"; the second bio is about Priscilla Rappaport (Ludwigsburg trade school; diploma in piano construction from the Handwerkskammer in Stuttgart). The Member of Note line is taken to be Joel''s.'
+photos:
+  portrait: {file: media/rappaport-joel/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/rappaport-joel/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/rappaport-joel/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/rappaport-joel/gallery-03.jpg, focus: [50, 50]}
 ---
 
 ## Bios

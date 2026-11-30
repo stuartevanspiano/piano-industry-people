@@ -6,6 +6,11 @@ roles: [Technician]
 country: USA
 editor_notes:
 - Services pianos in the Chicago suburbs and runs a shop for electromechanical keyboards (not named).
+photos:
+  portrait: {file: media/kleidon-emma/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/kleidon-emma/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/kleidon-emma/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

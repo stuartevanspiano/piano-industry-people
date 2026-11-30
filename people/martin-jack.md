@@ -10,6 +10,8 @@ links:
 - {link: worked for, to: wurlitzer, as: Sales representative, when: 1959 to 1963, source: namm-martin-jack}
 - {link: worked for, to: aeolian-american, note: 'East Rochester, NY', source: namm-martin-jack}
 - {link: worked for, to: hammond-organ-company, source: namm-martin-jack}
+photos:
+  portrait: {file: media/martin-jack/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

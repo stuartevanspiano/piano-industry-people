@@ -8,6 +8,10 @@ links:
 - {link: worked for, to: hamilton-piano-company, as: Owner, when: from 2008, note: 'West Palm Beach, FL; rebuilding facility', source: serc-2027}
 editor_notes:
 - Third-generation technician; his grandfather was trained by Steinway in 1955.
+photos:
+  portrait: {file: media/hamilton-tobias/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/hamilton-tobias/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

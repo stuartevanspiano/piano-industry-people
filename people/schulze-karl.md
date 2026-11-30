@@ -6,6 +6,8 @@ roles: [Manufacturer, Sales / Executive]
 country: Germany
 links:
 - {link: worked for, to: c-bechstein, as: Owner, when: from 1986, note: Bought the company in 1986, source: namm-schulze-karl}
+photos:
+  portrait: {file: media/schulze-karl/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

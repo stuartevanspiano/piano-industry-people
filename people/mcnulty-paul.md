@@ -5,6 +5,8 @@ initials: PM
 roles: [Manufacturer]
 editor_notes:
 - Fortepiano builder (more than 250 instruments); business not named.
+photos:
+  portrait: {file: media/mcnulty-paul/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

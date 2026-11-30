@@ -8,6 +8,8 @@ links:
 - {link: worked for, to: wyman-piano-company, as: Founder, source: namm-laskey-tim}
 - {link: worked for, to: wurlitzer, source: namm-laskey-tim}
 - {link: worked for, to: baldwin, source: namm-laskey-tim}
+photos:
+  portrait: {file: media/laskey-tim/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

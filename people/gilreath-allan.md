@@ -12,6 +12,16 @@ service:
 links:
 - {link: worked for, to: c-bechstein, as: 'Service Consultant, Bechstein America', note: Nine years, source: serc-2027}
 - {link: worked for, to: baldwin, note: Factory internship, source: serc-2027}
+photos:
+  portrait: {file: media/gilreath-allan/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/gilreath-allan/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/gilreath-allan/gallery-02.jpg, caption: "2009 Convention", focus: [50, 50]}
+  - {file: media/gilreath-allan/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/gilreath-allan/gallery-04.jpg, focus: [50, 50]}
+  - {file: media/gilreath-allan/gallery-05.jpg, caption: "2005 Member of Note", focus: [50, 50]}
+  - {file: media/gilreath-allan/gallery-06.jpg, caption: "2002 Institute Director", focus: [50, 50]}
+  - {file: media/gilreath-allan/gallery-07.jpg, caption: "Halyey Gilreath at the 1999 Convention", focus: [50, 50]}
 ---
 
 ## Bios

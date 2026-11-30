@@ -8,6 +8,10 @@ links:
 - {link: studied at, to: grayson-college, note: Piano technology course, source: scrc-2012}
 - {link: studied at, to: yamaha, note: Little Red School House, source: scrc-2012}
 - {link: studied at, to: steinway, note: Technical school, source: scrc-2012}
+photos:
+  portrait: {file: media/tocquigny-michael/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/tocquigny-michael/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

@@ -19,6 +19,8 @@ links:
 editor_notes:
 - 'Born October 22, 1889 per PTJ November 1969 (Notion has no Born year).'
 - 'Edited The Technical Forum (1953 to 1963) and later wrote "Piano Technology Illustrated" for the Journal.'
+photos:
+  portrait: {file: media/gose-ted/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

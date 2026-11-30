@@ -10,6 +10,8 @@ links:
 - {link: worked for, to: mcevoy-music, as: Owner, note: San Diego; closed 2006, source: namm-mcevoy-jim}
 editor_notes:
 - Apprenticed in Ireland in 1946.
+photos:
+  portrait: {file: media/mcevoy-jim/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

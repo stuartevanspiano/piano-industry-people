@@ -5,6 +5,8 @@ initials: LE
 roles: []
 links:
 - {link: worked for, to: gazelle-network, as: Co-founder, source: scrc-2023}
+photos:
+  portrait: {file: media/ehresman-luke/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

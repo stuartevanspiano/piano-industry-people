@@ -13,6 +13,8 @@ links:
 - {link: held, to: certified-tuning-examiner, source: ptj-2011-09}
 - {link: worked for, to: wartburg-college, as: Piano technician, source: ptj-2011-09}
 - {link: worked for, to: university-of-northern-iowa, as: Piano technician, source: ptj-2011-09}
+photos:
+  portrait: {file: media/lundak-franklin/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

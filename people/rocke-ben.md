@@ -12,6 +12,8 @@ links:
 - {link: studied at, to: mason-hamlin, note: Factory training in action rebuilding, source: mrco-2026}
 - {link: studied at, to: steinway, note: Factory training in regulating and voicing, source: mrco-2026}
 - {link: member of, to: ptg, source: mrco-2026}
+photos:
+  portrait: {file: media/rocke-ben/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

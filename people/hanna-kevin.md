@@ -9,6 +9,8 @@ links:
 - {link: member of, to: nzpttg, note: 'Also committee member, NZ exam convenor and tuning examiner', source: aptta-2027}
 editor_notes:
 - Started his apprenticeship in 2000.
+photos:
+  portrait: {file: media/hanna-kevin/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

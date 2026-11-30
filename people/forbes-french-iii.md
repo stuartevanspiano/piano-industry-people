@@ -10,6 +10,8 @@ links:
 - {link: worked for, to: yamaha, note: About seven years after 2009, source: namm-forbes-french-iii}
 - {link: worked for, to: steinway, as: Institutional sales, source: namm-forbes-french-iii}
 - {link: worked with, to: forbes-french-ii, note: His father, source: namm-forbes-french-iii}
+photos:
+  portrait: {file: media/forbes-french-iii/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -8,6 +8,10 @@ honors:
 - {year: 2026, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 links:
 - {link: worked for, to: calarts, as: Piano technician, source: westpac-2012}
+photos:
+  portrait: {file: media/eder-alan/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/eder-alan/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

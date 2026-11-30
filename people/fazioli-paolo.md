@@ -7,6 +7,10 @@ links:
 - {link: worked for, to: fazioli, when: from 1978, note: Built his own pianos, source: namm-fazioli-paolo}
 editor_notes:
 - 'Notion spells his name "Paulo"; the NAMM bio says "Paolo" (used).'
+photos:
+  portrait: {file: media/fazioli-paolo/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/fazioli-paolo/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

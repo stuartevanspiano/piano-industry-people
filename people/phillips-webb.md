@@ -23,6 +23,12 @@ links:
 editor_notes:
 - Born 1925 comes from Notion; the obituary says he was 83 at his death in August 2010 (born 1926 or 1927).
 - 'Served on the PTG Board of Directors (office and years not given) and as a chapter, state and regional officer.'
+photos:
+  portrait: {file: media/phillips-webb/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/phillips-webb/gallery-01.jpg, caption: "2004 Jack Greenfield Award", focus: [50, 50]}
+  - {file: media/phillips-webb/gallery-02.jpg, caption: "2001 Convention", focus: [50, 50]}
+  - {file: media/phillips-webb/gallery-03.jpg, caption: "2000 PTG Hall of Fame", focus: [50, 50]}
 ---
 
 ## Bios

@@ -17,6 +17,8 @@ links:
 - {link: worked for, to: mccall-piano-service, as: Owner, note: 'With his wife, Ruth', source: ptj-1989-09}
 editor_notes:
 - Member of Note 1994 (award line) was five years after his death in 1989. Took over the tutoring part of the Technical Institute in 1987.
+photos:
+  portrait: {file: media/mccall-raye/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

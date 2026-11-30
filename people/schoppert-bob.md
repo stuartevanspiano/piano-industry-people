@@ -15,6 +15,8 @@ links:
 - {link: worked for, to: samick-piano, as: Consultant, note: Inchon factory, source: ptj-2017-07}
 editor_notes:
 - Also consultant to Peabody Conservatory and the University of Iowa. BA Southern State College; MM University of South Dakota (no pages).
+photos:
+  portrait: {file: media/schoppert-bob/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

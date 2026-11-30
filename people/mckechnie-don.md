@@ -13,6 +13,8 @@ links:
 - {link: held, to: college-and-university-technicians-committee, at: ptg, note: Chair, source: myptg-mckechnie-don}
 editor_notes:
 - Also regional conference chair (conference not named).
+photos:
+  portrait: {file: media/mckechnie-don/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

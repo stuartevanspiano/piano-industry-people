@@ -28,6 +28,18 @@ links:
 editor_notes:
 - Also chaired the national Economic Affairs Committee.
 - PTG historian; worked on the museum at the Home Office (NAMM 2011). Started in his brothers' rebuilding shop in 1946; own business from 1952 (not named). Award years agree with the bios.
+photos:
+  portrait: {file: media/wyatt-jack/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/wyatt-jack/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/wyatt-jack/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/wyatt-jack/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/wyatt-jack/gallery-04.jpg, caption: "2007 Golden Hammer Recipient", focus: [50, 50]}
+  - {file: media/wyatt-jack/gallery-05.jpg, focus: [50, 50]}
+  - {file: media/wyatt-jack/gallery-06.jpg, caption: "2005 Presidential Citation", focus: [50, 50]}
+  - {file: media/wyatt-jack/gallery-07.jpg, caption: "2004 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/wyatt-jack/gallery-08.jpg, caption: "2004 PTGF Certificate of Appreciation", focus: [50, 50]}
+  - {file: media/wyatt-jack/gallery-09.jpg, caption: "2000 Convention", focus: [50, 50]}
 ---
 
 ## Bios

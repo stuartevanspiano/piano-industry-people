@@ -9,6 +9,8 @@ country: USA
 links:
 - {link: worked for, to: wickham-piano-company, as: President, note: 'Cast iron plates, Ohio', source: namm-wickham-henry}
 - {link: worked with, to: steinway-henry, note: Suggested his NAMM interview, source: namm-wickham-henry}
+photos:
+  portrait: {file: media/wickham-henry/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -18,6 +18,12 @@ links:
 - {link: worked with, to: reyburn-nate, note: His son, source: mrco-2026}
 editor_notes:
 - Also learned from Robert Carbaugh (no page). Technician for local Steinway and Yamaha dealers. NAMM 2022 says over 15 years in concert halls.
+photos:
+  portrait: {file: media/reyburn-dean/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/reyburn-dean/gallery-01.jpg, caption: "2018 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/reyburn-dean/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/reyburn-dean/gallery-03.jpg, caption: "2001 Convention", focus: [50, 50]}
 ---
 
 ## Bios

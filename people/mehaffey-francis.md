@@ -16,6 +16,10 @@ links:
 - {link: worked with, to: edwards-laroy, note: Taught private classes together, source: ptj-2002-02}
 editor_notes:
 - 'Services were held October 6, 2003 (in a bio labelled "PTJ February 2002"); Notion gives 2003. The bio spells his name "Mehaffy" once.'
+photos:
+  portrait: {file: media/mehaffey-francis/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/mehaffey-francis/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

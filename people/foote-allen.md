@@ -16,6 +16,8 @@ links:
 editor_notes:
 - 'Man of the Year (1968): award line and obituary agree; recorded as type Other.'
 - 'Death date: "Dec. 13" in the February 2001 issue, year 2000 from Notion.'
+photos:
+  portrait: {file: media/foote-allen/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

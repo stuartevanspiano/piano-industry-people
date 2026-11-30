@@ -8,6 +8,8 @@ links:
 - {link: worked for, to: wurzburg-university-of-music, as: Master piano builder, when: from 1997, source: europiano-2027}
 editor_notes:
 - Author of Voicing — Secrets and Mysteries (2007).
+photos:
+  portrait: {file: media/olbrich-burkard/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

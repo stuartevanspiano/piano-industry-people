@@ -6,6 +6,8 @@ roles: [Technician]
 country: USA
 editor_notes:
 - Making piano tuning levers since 1996 (business not named).
+photos:
+  portrait: {file: media/faulk-charles/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

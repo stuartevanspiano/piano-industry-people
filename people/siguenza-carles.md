@@ -14,6 +14,8 @@ links:
 - {link: worked for, to: steingraeber-sohne, as: Representative in Spain, source: europiano-2027}
 editor_notes:
 - Taught the history and anatomy of the piano at ESMUC (no page).
+photos:
+  portrait: {file: media/siguenza-carles/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

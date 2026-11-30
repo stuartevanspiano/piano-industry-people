@@ -10,6 +10,12 @@ links:
 - {link: held, to: chapter-officer, note: Chapter not named, source: ptj-2023-09}
 editor_notes:
 - Journal staff for 16 years.
+photos:
+  portrait: {file: media/granholm-john/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/granholm-john/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/granholm-john/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/granholm-john/gallery-03.jpg, focus: [50, 50]}
 ---
 
 ## Bios

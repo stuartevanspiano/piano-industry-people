@@ -15,6 +15,8 @@ links:
 editor_notes:
 - Death year 2010 from Notion; the obituary (October 2010 issue) gives July 10.
 - Helped organize several California state conferences and managed one.
+photos:
+  portrait: {file: media/ilvedson-david/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

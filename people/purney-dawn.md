@@ -8,6 +8,8 @@ service:
 links:
 - {link: worked for, to: mesa-piano-service, as: Scheduler, source: ptj-2017-05}
 - {link: worked for, to: supply88, as: Toolmaker, source: ptj-2017-05}
+photos:
+  portrait: {file: media/purney-dawn/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

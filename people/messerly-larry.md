@@ -12,6 +12,13 @@ service:
 - {year: 2012, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, source: award-lines}
 editor_notes:
 - 'Western RVP has two award lines (2003, 2012). Presidential Citation 2003 is before 2016, so not from the PTG website list.'
+photos:
+  portrait: {file: media/messerly-larry/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/messerly-larry/gallery-01.jpg, caption: "2018 PTG Presidential Citation", focus: [50, 50]}
+  - {file: media/messerly-larry/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/messerly-larry/gallery-03.jpg, caption: "2003 Presidential Citation", focus: [50, 50]}
+  - {file: media/messerly-larry/gallery-04.jpg, caption: "2001 Convention with wife Allison", focus: [50, 50]}
 ---
 
 ## Bios

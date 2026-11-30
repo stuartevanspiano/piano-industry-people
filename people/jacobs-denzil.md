@@ -7,6 +7,8 @@ died: 2013
 roles: [Manufacturer, Sales / Executive]
 links:
 - {link: worked for, to: kemble, note: Managed its growth; started its relationship with Yamaha, source: namm-jacobs-denzil}
+photos:
+  portrait: {file: media/jacobs-denzil/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios
