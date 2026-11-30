@@ -1,0 +1,27 @@
+---
+name: Allan L. Gilreath
+sort: Gilreath, Allan L.
+initials: AG
+roles: [Author, Educator, Technician]
+country: USA
+honors:
+- {year: 2005, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
+service:
+- {year: 2002, type: Institute Director, title: Institute Director, position: national-institute-director, source: award-lines}
+- {year: 2009, type: PTG President, title: 'PTG President, 2009 to 2011', position: ptg-president, when: 2009 to 2011, source: award-lines}
+links:
+- {link: worked for, to: c-bechstein, as: 'Service Consultant, Bechstein America', note: Nine years, source: serc-2027}
+- {link: worked for, to: baldwin, note: Factory internship, source: serc-2027}
+---
+
+## Bios
+
+### SERC 2027
+
+Allan Gilreath, RPT, has spent 48 years learning piano technology — from a Baldwin factory internship and training at Bechstein University to nine years as Bechstein America's Service Consultant. A Registered Piano Technician, he studied concert voicing, action design, and soundboard building directly under some of the finest technicians and designers in the trade. As a longtime instructor and Journal contributor, he brings a wealth of practical knowledge in getting the job done. Students get techniques proven on concert stages and in the field, as well as the underlying theory — from someone who lives it every day.
+
+### WESTPAC 2011
+
+As a Registered Piano Technician (RPT) member of the Piano Technicians Guild (PTG) he constantly strives to improve and upgrade his skills as a technician in order to better serve you as our client. Participation in continuing education venues such as workshops and seminars as well as research, teaching other technicians and authoring technical articles further those efforts. His Bachelor degree in Music Business from Berry College, many years of work in the piano sales and service industry and vast experience in servicing and restoring pianos places him in a perfect position to focus on the piano player's needs. In addition, Allan now serves as the Service Consultant for Bechstein America, LLC and volunteers his time both in the community as a Cub Scout Leader and as a volunteer for the Piano Technicians Guild (PTG).
+
+## Links
