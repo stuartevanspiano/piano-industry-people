@@ -9,6 +9,10 @@ service:
 - {year: 1996, type: PTG Foundation, title: PTG Foundation Director, position: ptg-foundation-director, when: '1996 to 1998, 2000 to 2004', source: ptj-2013-03}
 links:
 - {link: worked with, to: monroe-paul, note: Her husband, source: ptj-2013-03}
+photos:
+  portrait: {file: media/monroe-christine/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/monroe-christine/gallery-01.jpg, caption: "Paul and Christine at the 1999 Convention", focus: [50, 50]}
 ---
 
 ## Bios

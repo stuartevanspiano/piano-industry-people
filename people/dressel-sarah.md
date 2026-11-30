@@ -11,6 +11,11 @@ editor_notes:
 - Trained with her mentor Alicia Shumate (no page for her).
 - 'PTG joining year: "a member for just a few months" in December 2016.'
 - 'Charlotte Chapter: from the Notion affiliation; the bio says she studies in Charlotte and attends chapter meetings.'
+photos:
+  portrait: {file: media/dressel-sarah/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/dressel-sarah/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/dressel-sarah/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

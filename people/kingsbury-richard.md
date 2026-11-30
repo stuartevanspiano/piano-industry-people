@@ -14,6 +14,10 @@ links:
 - {link: held, to: chapter-president, at: milwaukee-chapter, note: At least five terms, source: ptj-2019-02}
 editor_notes:
 - 'Fourth-generation technician (great-grandfather Frank, grandfather Jesse, father Ralph). PTJ June 1976 calls him president of the Wisconsin Chapter.'
+photos:
+  portrait: {file: media/kingsbury-richard/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/kingsbury-richard/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

@@ -7,6 +7,8 @@ links:
 - {link: worked for, to: the-piano-place, as: Co-founder, when: from 1964, note: San Diego; with his wife, source: namm-sanchez-abel}
 editor_notes:
 - Earlier worked for two San Diego music stores (not named).
+photos:
+  portrait: {file: media/sanchez-abel/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

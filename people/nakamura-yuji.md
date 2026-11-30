@@ -12,6 +12,10 @@ links:
 - {link: member of, to: nzpttg, source: aptta-2027}
 editor_notes:
 - Independent since 2018.
+photos:
+  portrait: {file: media/nakamura-yuji/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/nakamura-yuji/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

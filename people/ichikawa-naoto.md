@@ -7,6 +7,8 @@ links:
 - {link: worked for, to: kawai, as: Master Piano Artisan, source: kawai-ichikawa-naoto}
 editor_notes:
 - 'The only bio is labelled "Kawai Bio" in Notion.'
+photos:
+  portrait: {file: media/ichikawa-naoto/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

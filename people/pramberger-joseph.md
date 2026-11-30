@@ -12,6 +12,10 @@ links:
 - {link: worked for, to: yamaha, as: Consultant, source: ptj-2004-03}
 editor_notes:
 - Died of cancer in December 2003 (no day).
+photos:
+  portrait: {file: media/pramberger-joseph/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/pramberger-joseph/gallery-01.jpg, caption: "1999 Convention", focus: [50, 50]}
 ---
 
 ## Bios

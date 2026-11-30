@@ -5,6 +5,8 @@ initials: MF
 roles: []
 editor_notes:
 - History teacher writing a book on the Chicago piano industry (NAMM 2022).
+photos:
+  portrait: {file: media/feisthammel-michael/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

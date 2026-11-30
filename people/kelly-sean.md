@@ -15,6 +15,8 @@ links:
 - {link: worked for, to: university-of-denver, as: Piano technician, note: Several years, source: ptj-2021-12}
 editor_notes:
 - Own piano service business from about 1981 (not named).
+photos:
+  portrait: {file: media/kelly-sean/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

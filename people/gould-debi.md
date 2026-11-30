@@ -5,6 +5,8 @@ initials: DG
 roles: [Educator]
 links:
 - {link: worked for, to: dampp-chaser, note: Over a decade; technical support, source: mrco-2026}
+photos:
+  portrait: {file: media/gould-debi/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

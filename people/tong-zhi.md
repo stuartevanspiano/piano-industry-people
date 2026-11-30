@@ -9,6 +9,8 @@ links:
 - {link: worked for, to: pearl-river-piano-group, as: Chairman, note: Joined in 1958; later Chairman, source: namm-tong-zhi}
 editor_notes:
 - 'Region is "Other" in Notion: no country (China).'
+photos:
+  portrait: {file: media/tong-zhi/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

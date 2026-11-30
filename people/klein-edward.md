@@ -7,6 +7,8 @@ country: USA
 links:
 - {link: studied at, to: north-bennet-street-school, when: '1972', source: westpac-2015}
 - {link: worked for, to: websites-with-ease, as: Co-owner, note: Websites for piano technicians, source: westpac-2015}
+photos:
+  portrait: {file: media/klein-edward/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

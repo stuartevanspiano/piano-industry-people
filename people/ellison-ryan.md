@@ -8,6 +8,11 @@ links:
 editor_notes:
 - 'The only bio is one line labelled "Introduction" in Notion.'
 - '"Chicago School" taken to be the Chicago School for Piano Technology.'
+photos:
+  portrait: {file: media/ellison-ryan/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/ellison-ryan/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/ellison-ryan/gallery-02.jpg, caption: "2012", focus: [50, 50]}
 ---
 
 ## Bios

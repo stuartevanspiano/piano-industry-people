@@ -11,6 +11,8 @@ links:
 - {link: worked for, to: baldwin, as: Executive Vice President, source: namm-grimes-gary}
 - {link: worked for, to: lowrey-organs, as: President, source: namm-grimes-gary}
 - {link: worked for, to: steinway-gallery-of-orlando, as: Chairman, source: namm-grimes-gary}
+photos:
+  portrait: {file: media/grimes-gary/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

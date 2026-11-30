@@ -8,6 +8,8 @@ links:
 - {link: studied at, to: steinway, note: 'Steinway & Sons Technical Academy', source: ptj-2023-09}
 editor_notes:
 - Wrote the Madison chapter tribute to Joel Jones.
+photos:
+  portrait: {file: media/monroe-bill/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

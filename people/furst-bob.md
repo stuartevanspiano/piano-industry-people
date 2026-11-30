@@ -7,6 +7,8 @@ died: 2016
 roles: [Author, Sales / Executive]
 editor_notes:
 - Author of The Piano Bluebook (NAMM 2008); no employer named.
+photos:
+  portrait: {file: media/furst-bob/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

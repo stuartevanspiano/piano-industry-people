@@ -18,6 +18,12 @@ links:
 - {link: held, to: council-delegate, source: mrco-2026}
 editor_notes:
 - Regional Vice President for 5 years (MRCO 2026); the award line gives 2013.
+photos:
+  portrait: {file: media/powell-malinda/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/powell-malinda/gallery-01.jpg, caption: "2018 Member of Note", focus: [50, 50]}
+  - {file: media/powell-malinda/gallery-02.jpg, caption: "2013 CWRVP", focus: [50, 50]}
+  - {file: media/powell-malinda/gallery-03.jpg, caption: "2007 Institute Director", focus: [50, 50]}
 ---
 
 ## Bios

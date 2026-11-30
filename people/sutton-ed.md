@@ -13,6 +13,15 @@ links:
 - {link: member of, to: ptg, note: RPT, source: ptj-2023-10}
 editor_notes:
 - Key developer and founder of the Playground; served on the Education Committee. Jack Greenfield 2023 agrees.
+photos:
+  portrait: {file: media/sutton-ed/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/sutton-ed/gallery-01.jpg, caption: "2023 Jack Greenfield Award", focus: [50, 50]}
+  - {file: media/sutton-ed/gallery-02.jpg, caption: "2016 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/sutton-ed/gallery-03.jpg, caption: "2011 Member of Note", focus: [50, 50]}
+  - {file: media/sutton-ed/gallery-04.jpg, focus: [50, 50]}
+  - {file: media/sutton-ed/gallery-05.jpg, focus: [50, 50]}
+  - {file: media/sutton-ed/gallery-06.jpg, focus: [50, 50]}
 ---
 
 ## Bios

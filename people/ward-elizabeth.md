@@ -16,6 +16,13 @@ links:
 - {link: studied at, to: kimball, note: Service department training, source: scrc-2016}
 - {link: studied at, to: yamaha, note: Little Red School House, source: scrc-2016}
 - {link: worked for, to: kimball, note: Serviced Kimball and Bösendorfer concert grands at the 1984 Louisiana World Exposition, source: scrc-2016}
+photos:
+  portrait: {file: media/ward-elizabeth/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/ward-elizabeth/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/ward-elizabeth/gallery-02.jpg, caption: "2001 Convention, accepting Golden Hammer on behalf of her father, Kelly Ward", focus: [50, 50]}
+  - {file: media/ward-elizabeth/gallery-03.jpg, caption: "2000 Convention", focus: [50, 50]}
+  - {file: media/ward-elizabeth/gallery-04.jpg, focus: [50, 50]}
 ---
 
 ## Bios

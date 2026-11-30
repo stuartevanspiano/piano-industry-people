@@ -13,6 +13,13 @@ links:
 editor_notes:
 - 'The Notion page is "Raudenbush, Frederick Roy & Marilyn"; the award line is shared with his wife Marilyn, who served on the PTG Foundation board. They moved pianos for the Foundation Museum.'
 - Obituary by Ruth Zeiner for the chapter.
+photos:
+  portrait: {file: media/raudenbush-frederick/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/raudenbush-frederick/gallery-01.jpg, caption: "2009 PTG Foundation Lifetime Achievement Award", focus: [50, 50]}
+  - {file: media/raudenbush-frederick/gallery-02.jpg, caption: "2009 PTG Foundation Lifetime Achievement Award", focus: [50, 50]}
+  - {file: media/raudenbush-frederick/gallery-03.jpg, caption: "Marilyn at 2000 Convention", focus: [50, 50]}
+  - {file: media/raudenbush-frederick/gallery-04.jpg, caption: "2000 Convention", focus: [50, 50]}
 ---
 
 ## Bios

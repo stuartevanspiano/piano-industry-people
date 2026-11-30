@@ -23,6 +23,14 @@ editor_notes:
 - 'PTG membership: WESTPAC 2011 says he joined in 1975; PTJ February 1992 says he became an official member in 1974. Recorded as 1975 (his own bio).'
 - 'Vice President: WESTPAC 2011 says "currently", so the year is that bio''s.'
 - 'Not recorded: technician for the Baldwin dealer in Phoenix at 19 (dealer, not Baldwin).'
+photos:
+  portrait: {file: media/coleman-jim-jr/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/coleman-jim-jr/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/coleman-jim-jr/gallery-02.jpg, caption: "2014 Member of Note", focus: [50, 50]}
+  - {file: media/coleman-jim-jr/gallery-03.jpg, caption: "2011", focus: [50, 50]}
+  - {file: media/coleman-jim-jr/gallery-04.jpg, caption: "2001 Convention with wife Laura", focus: [50, 50]}
+  - {file: media/coleman-jim-jr/gallery-05.jpg, focus: [50, 50]}
 ---
 
 ## Bios

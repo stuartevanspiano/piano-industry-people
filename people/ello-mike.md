@@ -13,6 +13,13 @@ links:
 - {link: worked for, to: lighthouse-studios, as: Owner, source: scrc-2004}
 editor_notes:
 - 'Dallas Chapter is recorded separately from the Dallas-Fort Worth Chapter page (the bio says "Dallas Chapter").'
+photos:
+  portrait: {file: media/ello-mike/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/ello-mike/gallery-01.jpg, caption: "2026 Member of Note", focus: [50, 50]}
+  - {file: media/ello-mike/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/ello-mike/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/ello-mike/gallery-04.jpg, focus: [50, 50]}
 ---
 
 ## Bios

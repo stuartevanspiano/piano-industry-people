@@ -14,6 +14,8 @@ links:
 - {link: studied at, to: university-of-north-texas, note: Master's and doctorate in horn performance, source: serc-2027}
 editor_notes:
 - 'FSU All Access Champion Award, 2019 (not recorded as an honor). Certified Dampp-Chaser installer.'
+photos:
+  portrait: {file: media/yeoh-li/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

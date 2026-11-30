@@ -6,6 +6,8 @@ roles: [Manufacturer]
 country: USA
 links:
 - {link: worked for, to: baldwin, as: Plant manager, when: from early 1970s, note: 'Greenwood, Mississippi plant; began in engineering', source: namm-ethridge-rodney}
+photos:
+  portrait: {file: media/ethridge-rodney/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

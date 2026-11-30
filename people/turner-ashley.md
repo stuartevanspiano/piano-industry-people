@@ -10,6 +10,11 @@ links:
 - {link: member of, to: ptg, note: RPT, source: mrco-2026}
 editor_notes:
 - 'Piano technician from 2004. Southwestern University, 1988 (no page).'
+photos:
+  portrait: {file: media/turner-ashley/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/turner-ashley/gallery-01.jpg, caption: "2021 Member of Note", focus: [50, 50]}
+  - {file: media/turner-ashley/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

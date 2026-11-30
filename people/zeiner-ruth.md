@@ -18,6 +18,16 @@ links:
 editor_notes:
 - 'Also known as Ruth Phillips (WESTPAC 2011, PTJ October 2010).'
 - 'The 2010 Golden Hammer speech (for her and Webb Phillips jointly) also mentions a Presidential Citation and PTG Board service, not in her award line.'
+photos:
+  portrait: {file: media/zeiner-ruth/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/zeiner-ruth/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/zeiner-ruth/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/zeiner-ruth/gallery-03.jpg, caption: "2010 Golden Hammer Award with Webb", focus: [50, 50]}
+  - {file: media/zeiner-ruth/gallery-04.jpg, caption: "2004 Greenfield Award", focus: [50, 50]}
+  - {file: media/zeiner-ruth/gallery-05.jpg, caption: "2003 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/zeiner-ruth/gallery-06.jpg, caption: "2002 Member of Note", focus: [50, 50]}
+  - {file: media/zeiner-ruth/gallery-07.jpg, caption: "2001 Convention", focus: [50, 50]}
 ---
 
 ## Bios

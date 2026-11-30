@@ -9,6 +9,10 @@ links:
 - {link: worked for, to: steinway, note: 'Institutional Sales and Concert & Artist divisions, until 2010', source: namm-goodrich-peter}
 editor_notes:
 - 'The second bio is labelled "Introduction" in Notion.'
+photos:
+  portrait: {file: media/goodrich-peter/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/goodrich-peter/gallery-01.jpg, caption: "2003", focus: [50, 50]}
 ---
 
 ## Bios

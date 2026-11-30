@@ -8,6 +8,8 @@ roles: [Sales / Executive, Technician]
 country: USA
 links:
 - {link: worked for, to: w-gertz-piano-company, note: 'New Haven, Connecticut', source: namm-gertz-wilhelm}
+photos:
+  portrait: {file: media/gertz-wilhelm/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -8,6 +8,10 @@ links:
 - {link: member of, to: ptg, note: 'New RPT, 2019', source: ptj-2019-11}
 editor_notes:
 - 'Runs an in-home piano service in Lompoc, California (not named).'
+photos:
+  portrait: {file: media/sanchez-benjamin/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/sanchez-benjamin/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

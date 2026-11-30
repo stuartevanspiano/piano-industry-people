@@ -22,6 +22,15 @@ editor_notes:
 - 'Piano Service Manager for the Portland, Oregon Steinway dealership (not named).'
 - Honorary Professor of Technology at the Beijing Light Industry Institute (2001); patent for a soundboard design (1994).
 - 'His own design and remanufacturing plant in Centralia, Washington, and the Fandrich 122 / 48" vertical piano: company not named.'
+photos:
+  portrait: {file: media/fandrich-del/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/fandrich-del/gallery-01.jpg, caption: "2023 Golden Hammer Recipient", focus: [50, 50]}
+  - {file: media/fandrich-del/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/fandrich-del/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/fandrich-del/gallery-04.jpg, focus: [50, 50]}
+  - {file: media/fandrich-del/gallery-05.jpg, caption: "2000 Convention", focus: [50, 50]}
+  - {file: media/fandrich-del/gallery-06.jpg, focus: [50, 50]}
 ---
 
 ## Bios

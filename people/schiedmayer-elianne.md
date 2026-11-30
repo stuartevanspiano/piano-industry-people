@@ -6,6 +6,8 @@ roles: [Manufacturer, Sales / Executive]
 country: Germany
 links:
 - {link: worked for, to: schiedmayer, as: CEO, when: from 1992, note: Later sole owner, source: namm-schiedmayer-elianne}
+photos:
+  portrait: {file: media/schiedmayer-elianne/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

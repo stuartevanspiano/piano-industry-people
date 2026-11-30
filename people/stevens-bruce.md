@@ -21,6 +21,14 @@ links:
 editor_notes:
 - 'His Notion page carries the NAMM bio of Bruce Stevens of Steinway, a different person; that bio is on stevens-bruce-steinway.'
 - School district technician from 1983 (15 years); Institute Committee from 2012; Gallery of Rebuilders 2008 (PTJ October 2025).
+photos:
+  portrait: {file: media/stevens-bruce/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/stevens-bruce/gallery-01.jpg, caption: "2026 Presidential Citation", focus: [50, 50]}
+  - {file: media/stevens-bruce/gallery-02.jpg, caption: "2025 PTJ Golden Hammer", focus: [50, 50]}
+  - {file: media/stevens-bruce/gallery-03.jpg, caption: "2015 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/stevens-bruce/gallery-04.jpg, focus: [50, 50]}
+  - {file: media/stevens-bruce/gallery-05.jpg, focus: [50, 50]}
 ---
 
 ## Bios

@@ -5,6 +5,8 @@ initials: HF
 roles: [Sales / Executive]
 links:
 - {link: worked for, to: yamaha, as: President of Yamaha Corporation of America, when: from 2013, note: 'Joined Yamaha in 1982; earlier in Europe, Austria and Korea', source: namm-fukutome-hitoshi}
+photos:
+  portrait: {file: media/fukutome-hitoshi/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

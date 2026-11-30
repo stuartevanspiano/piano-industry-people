@@ -6,6 +6,8 @@ roles: [Manufacturer, Sales / Executive]
 links:
 - {link: worked for, to: kemble, note: Family company founded by his grandfather, source: namm-kemble-andrew}
 - {link: worked for, to: yamaha, as: Vice President and Senior Director for Emerging Markets, when: 2009 to 2011, note: Yamaha Music Europe GmbH, source: namm-kemble-andrew}
+photos:
+  portrait: {file: media/kemble-andrew/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

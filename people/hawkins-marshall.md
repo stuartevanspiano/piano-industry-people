@@ -23,6 +23,14 @@ links:
 editor_notes:
 - 'The NAMM bio says he was president "four times"; the award lines and his obituary give two terms (1986 to 1988 and 1996 to 1998).'
 - 'Served 22 years in the United States Navy (bands): not piano trade. Replaces the stub linked from Bill Davis.'
+photos:
+  portrait: {file: media/hawkins-marshall/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/hawkins-marshall/gallery-01.jpg, caption: "Wife Zee at 2000 Convention", focus: [50, 50]}
+  - {file: media/hawkins-marshall/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/hawkins-marshall/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/hawkins-marshall/gallery-04.jpg, focus: [50, 50]}
+  - {file: media/hawkins-marshall/gallery-05.jpg, focus: [50, 50]}
 ---
 
 ## Bios

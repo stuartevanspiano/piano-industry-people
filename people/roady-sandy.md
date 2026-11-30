@@ -9,6 +9,11 @@ links:
 - {link: worked with, to: baldassin-rick, note: Presented the award for the Awards Committee, source: ptj-2021-10}
 editor_notes:
 - Named Sandy Essary-Roady in the presentation; a non-member recognized for more than three decades of service to PTG members.
+photos:
+  portrait: {file: media/roady-sandy/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/roady-sandy/gallery-01.jpg, caption: "2021", focus: [50, 50]}
+  - {file: media/roady-sandy/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

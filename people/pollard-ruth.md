@@ -9,6 +9,8 @@ roles: []
 country: USA
 service:
 - {type: PTG Auxiliary, title: PTG Auxiliary President, position: ptg-auxiliary-president, note: The first, source: ptj-1993-12}
+photos:
+  portrait: {file: media/pollard-ruth/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

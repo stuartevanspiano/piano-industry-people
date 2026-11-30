@@ -12,6 +12,8 @@ links:
 - {link: member of, to: ptg, note: Charter member; Life Member, source: ptj-1983-09}
 editor_notes:
 - 'Wrote "Larry''s Corner" in the Journal for more than ten years. Obituary by Ernest S. Preuitt. Award years agree.'
+photos:
+  portrait: {file: media/scheer-larry/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -10,6 +10,12 @@ links:
 - {link: worked for, to: kawai-america, as: Vice President and General Manager, note: Became senior vice president within several years, source: namm-chung-brian}
 editor_notes:
 - 'Piano Manufacturers Association International president: from the "Introduction" paragraph on his NAMM page. MTNA Foundation chairman of the board is not recorded (not a piano-industry office).'
+photos:
+  portrait: {file: media/chung-brian/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/chung-brian/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/chung-brian/gallery-02.jpg, caption: "2001 Convention", focus: [50, 50]}
+  - {file: media/chung-brian/gallery-03.jpg, focus: [50, 50]}
 ---
 
 ## Bios

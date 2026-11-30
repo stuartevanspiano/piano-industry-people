@@ -13,6 +13,11 @@ links:
 editor_notes:
 - 'Studied aural tuning with Andrew Snowden, 1985 to 1987 (no page).'
 - 'The bios differ on when he joined PTG: 1988 (WESTPAC 2011, SERC 2027) or 1987 (PTJ March 2022).'
+photos:
+  portrait: {file: media/taylor-starr/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/taylor-starr/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/taylor-starr/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

@@ -7,6 +7,8 @@ service:
 - {type: Other, title: NZPTTG President, position: nzpttg-president, note: Past president, source: aptta-2027}
 links:
 - {link: member of, to: nzpttg, source: aptta-2027}
+photos:
+  portrait: {file: media/mcclure-brad/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

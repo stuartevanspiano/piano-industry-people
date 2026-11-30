@@ -8,6 +8,8 @@ honors:
 - {year: 2011, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: award-lines}
 editor_notes:
 - 'No bio or roles in Notion: kept for the award line.'
+photos:
+  portrait: {file: media/karabinus-audrey/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

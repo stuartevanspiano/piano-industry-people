@@ -9,6 +9,8 @@ country: USA
 links:
 - {link: worked for, to: winter-piano-company, as: Traveling representative, note: Several decades, source: namm-grantano-vince}
 - {link: member of, to: national-piano-travelers-association, when: from 1950s, source: namm-grantano-vince}
+photos:
+  portrait: {file: media/grantano-vince/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

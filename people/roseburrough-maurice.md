@@ -18,6 +18,8 @@ links:
 - {link: member of, to: master-piano-technicians-of-america, when: from 1984, source: ptj-2003-09}
 editor_notes:
 - Served on the National Examining Committee in the 1970s. Award years agree with the obituary.
+photos:
+  portrait: {file: media/roseburrough-maurice/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

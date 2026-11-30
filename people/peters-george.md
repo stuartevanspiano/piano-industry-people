@@ -12,6 +12,8 @@ service:
 links:
 - {link: held, to: chapter-president, note: Also secretary; local chapter not named, source: ptj-1982-06}
 - {link: member of, to: detroit-windsor-chapter, note: A few years, source: ptj-1982-06}
+photos:
+  portrait: {file: media/peters-george/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

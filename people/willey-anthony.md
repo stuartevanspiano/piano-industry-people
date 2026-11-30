@@ -8,6 +8,8 @@ links:
 - {link: trained under, to: kopp-keith, source: westpac-2015}
 - {link: trained under, to: busby-jim, source: westpac-2015}
 - {link: member of, to: ptg, note: RPT, source: westpac-2015}
+photos:
+  portrait: {file: media/willey-anthony/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

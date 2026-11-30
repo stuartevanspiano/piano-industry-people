@@ -16,6 +16,8 @@ links:
 - {link: member of, to: ptg, when: from 1969, source: ptj-2016-01}
 - {link: member of, to: ozark-missouri-chapter, source: ptj-2016-01}
 - {link: held, to: chapter-president, at: ozark-missouri-chapter, note: Many years, source: ptj-2016-01}
+photos:
+  portrait: {file: media/hennessy-frank/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

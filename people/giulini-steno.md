@@ -9,6 +9,8 @@ links:
 - {link: worked for, to: ppv-medien, as: Editor of Euro Piano magazine, note: Over 60 years, source: namm-giulini-steno}
 editor_notes:
 - Died August 2014 at 103 (NAMM page); no day given.
+photos:
+  portrait: {file: media/giulini-steno/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

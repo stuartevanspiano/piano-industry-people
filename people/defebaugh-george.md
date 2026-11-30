@@ -27,6 +27,8 @@ editor_notes:
 - 'Full-time tuner for the Los Angeles school system for 12 years (to 1970): district not named, so no link.'
 - 'Read the Journal onto tape for visually impaired members for 18 years; chaired the committee that made the Guild film "The Music of Sound"; helped found the chapter program department: not recorded.'
 - The obituary dates the ASPT–NAPT merger 1957; elsewhere it is 1958.
+photos:
+  portrait: {file: media/defebaugh-george/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

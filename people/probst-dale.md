@@ -32,6 +32,19 @@ links:
 - {link: worked with, to: nichols-guy, source: ptj-2015-10}
 editor_notes:
 - Nine years in national leadership (PTJ April 2017). Member of the Music Instrument Technicians Association.
+photos:
+  portrait: {file: media/probst-dale/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/probst-dale/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/probst-dale/gallery-02.jpg, caption: "2015 PTG Golden Hammer Recipient", focus: [50, 50]}
+  - {file: media/probst-dale/gallery-03.jpg, caption: "2014 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/probst-dale/gallery-04.jpg, caption: "2011 Presidential Citation", focus: [50, 50]}
+  - {file: media/probst-dale/gallery-05.jpg, caption: "2007-2009 PTG President", focus: [50, 50]}
+  - {file: media/probst-dale/gallery-06.jpg, focus: [50, 50]}
+  - {file: media/probst-dale/gallery-07.jpg, caption: "2000 Member of Note", focus: [50, 50]}
+  - {file: media/probst-dale/gallery-08.jpg, caption: "2000 Institute Director", focus: [50, 50]}
+  - {file: media/probst-dale/gallery-09.jpg, focus: [50, 50]}
+  - {file: media/probst-dale/gallery-10.jpg, focus: [50, 50]}
 ---
 
 ## Bios

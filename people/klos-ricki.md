@@ -15,6 +15,13 @@ links:
 - {link: held, to: chapter-president, at: fort-worth-chapter, note: President in 2014, source: scrc-2014}
 - {link: held, to: council-delegate, note: For three different chapters, source: scrc-2014}
 - {link: held, to: chapter-officer, note: All chapter offices, source: scrc-2014}
+photos:
+  portrait: {file: media/klos-ricki/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/klos-ricki/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/klos-ricki/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/klos-ricki/gallery-03.jpg, caption: "2018 Member of Note", focus: [50, 50]}
+  - {file: media/klos-ricki/gallery-04.jpg, caption: "1998 Convention", focus: [50, 50]}
 ---
 
 ## Bios

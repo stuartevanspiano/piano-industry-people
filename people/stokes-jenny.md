@@ -11,6 +11,8 @@ links:
 - {link: member of, to: dallas-chapter, note: Chapter board, source: scrc-2022}
 - {link: member of, to: fort-worth-chapter, note: Chapter board, source: scrc-2022}
 - {link: held, to: regional-conference-officer, note: SCRC Secretary, source: scrc-2022}
+photos:
+  portrait: {file: media/stokes-jenny/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

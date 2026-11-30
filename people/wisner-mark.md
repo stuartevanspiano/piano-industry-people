@@ -8,6 +8,11 @@ links:
 - {link: studied at, to: western-iowa-tech, when: '1973', source: ptj-1988-03}
 - {link: worked for, to: yamaha, as: Piano Parts Coordinator, when: from 1987, source: ptj-1988-03}
 - {link: worked for, to: kawai-america, as: Manager of the Technical Support Division, source: ptj-2008-05}
+photos:
+  portrait: {file: media/wisner-mark/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/wisner-mark/gallery-01.jpg, caption: "2000 Convention", focus: [50, 50]}
+  - {file: media/wisner-mark/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

@@ -8,6 +8,8 @@ service:
 links:
 - {link: member of, to: nzpttg, note: ARPT member, source: aptta-2027}
 - {link: worked for, to: hoekstra-pianos, as: Co-owner, note: 'Christchurch, NZ', source: aptta-2027}
+photos:
+  portrait: {file: media/hoekstra-wytze/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -14,6 +14,8 @@ links:
 - {link: held, to: chapter-officer, at: puget-sound-chapter, source: ptj-2023-04}
 editor_notes:
 - 'Own business in Olympia, WA, from 1963 (not named). Would have received a 60-year PTG pin in January 2024.'
+photos:
+  portrait: {file: media/grace-john/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

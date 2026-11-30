@@ -10,6 +10,8 @@ links:
 - {link: worked for, to: university-of-texas, as: Staff technician, note: 12 years in 2004, source: scrc-2004}
 editor_notes:
 - BA Boston University (no page).
+photos:
+  portrait: {file: media/smith-mary/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

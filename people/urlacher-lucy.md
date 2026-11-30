@@ -12,6 +12,13 @@ links:
 - {link: member of, to: ptg, note: RPT, source: mrco-2026}
 editor_notes:
 - 'St. Mary College, Leavenworth (no page). 27 years in a Kansas City tuning business.'
+photos:
+  portrait: {file: media/urlacher-lucy/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/urlacher-lucy/gallery-01.jpg, caption: "2025 Crowl-Travis Member of Note", focus: [50, 50]}
+  - {file: media/urlacher-lucy/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/urlacher-lucy/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/urlacher-lucy/gallery-04.jpg, focus: [50, 50]}
 ---
 
 ## Bios

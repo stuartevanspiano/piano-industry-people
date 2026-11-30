@@ -8,6 +8,10 @@ links:
 - {link: worked with, to: sanderson-albert, source: westpac-2013}
 editor_notes:
 - 'Probably Al Sanderson''s son: his obituary (PTJ January 2009) lists a son Paul.'
+photos:
+  portrait: {file: media/sanderson-paul/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/sanderson-paul/gallery-01.jpg, caption: "2001 Convention with mother Mary", focus: [50, 50]}
 ---
 
 ## Bios

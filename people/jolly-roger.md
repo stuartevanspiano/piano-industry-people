@@ -13,6 +13,11 @@ links:
 - {link: member of, to: ptg, source: westpac-2012}
 - {link: member of, to: master-piano-technicians-of-america, source: westpac-2012}
 - {link: member of, to: capt, source: westpac-2012}
+photos:
+  portrait: {file: media/jolly-roger/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/jolly-roger/gallery-01.jpg, caption: "2005 Convention", focus: [50, 50]}
+  - {file: media/jolly-roger/gallery-02.jpg, caption: "2000 Convention", focus: [50, 50]}
 ---
 
 ## Bios

@@ -14,6 +14,8 @@ links:
 editor_notes:
 - 'The obituary (died April 20, 2000) is in a bio labelled "PTJ May 2005".'
 - 'Learned from his father, Fred Lewis (no page for him).'
+photos:
+  portrait: {file: media/lewis-richard/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

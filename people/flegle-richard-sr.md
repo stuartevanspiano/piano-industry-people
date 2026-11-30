@@ -16,6 +16,8 @@ links:
 editor_notes:
 - 'Born 1925 in Toledo, Ohio (PTJ April 1982); Notion has no Born year.'
 - 'Tuned for the Minneapolis Baldwin dealer in the early 1960s (not named), then self-employed.'
+photos:
+  portrait: {file: media/flegle-richard-sr/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

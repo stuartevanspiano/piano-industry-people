@@ -24,6 +24,8 @@ editor_notes:
 - 'Wrote "Let''s Tune Up" and "A Guide to Restringing". Murray State Teachers College, 1938 (no page). Instructor and head tuner at the Navy School of Music.'
 - 'Notion lists the Washington, DC Chapter (not in the bios; not linked).'
 - The obituary says PTG was formed in 1958; the award line gives the co-presidency as 1957 to 1958.
+photos:
+  portrait: {file: media/travis-john/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -7,6 +7,8 @@ died: 2010
 roles: [Manufacturer]
 links:
 - {link: worked for, to: pratt-read-company, note: Over 70 years from the early 1930s; later the company historian, source: namm-de-forest-edith}
+photos:
+  portrait: {file: media/de-forest-edith/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

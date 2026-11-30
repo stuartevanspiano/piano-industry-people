@@ -16,6 +16,10 @@ links:
 - {link: member of, to: ptg, source: ptj-2003-10}
 editor_notes:
 - 'Start at Steinway: his obituary says 1922; Mimi''s obituary implies 1923 (eight years before their 1931 marriage).'
+photos:
+  portrait: {file: media/drasche-frederick/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/drasche-frederick/gallery-01.jpg, caption: "1997 Convention", focus: [50, 50]}
 ---
 
 ## Bios

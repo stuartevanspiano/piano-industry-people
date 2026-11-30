@@ -9,6 +9,13 @@ links:
 - {link: worked for, to: ptg, when: from 2002, as: Executive Director, source: ptj-2002-09}
 editor_notes:
 - 'PTG staff member, not a technician; Notion has no work roles for her.'
+photos:
+  portrait: {file: media/cassaday-barbara/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/cassaday-barbara/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/cassaday-barbara/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/cassaday-barbara/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/cassaday-barbara/gallery-04.jpg, focus: [50, 50]}
 ---
 
 ## Bios

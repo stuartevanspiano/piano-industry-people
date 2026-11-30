@@ -8,6 +8,8 @@ links:
 - {link: worked for, to: steinway, as: 'Head of Steinway & Sons Japan', source: namm-suzuki-peter}
 editor_notes:
 - 'Region is "Other" in Notion: no country.'
+photos:
+  portrait: {file: media/suzuki-peter/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -10,6 +10,11 @@ links:
 - {link: worked for, to: petrof, note: Exclusive authorized Petrof merchant in the Southeastern United States, source: serc-2027}
 editor_notes:
 - Own business since 1992 is unnamed in the bio.
+photos:
+  portrait: {file: media/conte-dave/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/conte-dave/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/conte-dave/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

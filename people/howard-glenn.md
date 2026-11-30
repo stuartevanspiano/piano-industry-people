@@ -8,6 +8,8 @@ roles: [Sales / Executive]
 country: USA
 links:
 - {link: worked for, to: winter-piano-company, as: Salesman, note: First salesman hired after World War II, source: namm-howard-glenn}
+photos:
+  portrait: {file: media/howard-glenn/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

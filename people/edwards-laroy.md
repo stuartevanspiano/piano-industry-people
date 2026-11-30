@@ -23,6 +23,15 @@ editor_notes:
 - 'Start at Yamaha: 1961 as a dealer and 1962 as Piano Service Manager (PTJ 1999, 2022); PTJ November 1987 says 1963. 1962 used.'
 - 'Yamaha Lifetime Achievement Award (1999): award line; not a PTG award, type Other.'
 - PTJ September 1999 says he was then president of his chapter; the chapter is not named (he had moved near San Francisco in 1984).
+photos:
+  portrait: {file: media/edwards-laroy/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/edwards-laroy/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/edwards-laroy/gallery-02.jpg, caption: "2003 Convention", focus: [50, 50]}
+  - {file: media/edwards-laroy/gallery-03.jpg, caption: "2001 Convention", focus: [50, 50]}
+  - {file: media/edwards-laroy/gallery-04.jpg, caption: "1999 Convention", focus: [50, 50]}
+  - {file: media/edwards-laroy/gallery-05.jpg, focus: [50, 50]}
+  - {file: media/edwards-laroy/gallery-06.jpg, focus: [50, 50]}
 ---
 
 ## Bios

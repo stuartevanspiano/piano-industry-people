@@ -7,6 +7,8 @@ died: 2020
 roles: [Sales / Executive]
 links:
 - {link: worked for, to: schimmel, as: Vice President, note: 'Schimmel Piano Company USA, in 2009', source: namm-wise-chip}
+photos:
+  portrait: {file: media/wise-chip/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -9,6 +9,8 @@ links:
 - {link: worked for, to: steinway, as: President, source: namm-perez-peter}
 editor_notes:
 - 'Married the daughter of Leland Greenleaf, former owner of C. G. Conn.'
+photos:
+  portrait: {file: media/perez-peter/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -7,6 +7,8 @@ died: 2024
 roles: [Manufacturer, Sales / Executive]
 links:
 - {link: worked for, to: kawai, as: President, note: Grandson of the founder, source: namm-kawai-hirotaka}
+photos:
+  portrait: {file: media/kawai-hirotaka/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

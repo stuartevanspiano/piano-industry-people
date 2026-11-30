@@ -17,6 +17,8 @@ links:
 - {link: worked with, to: birch-jim, note: Worked alongside him for six years; wrote the obituary, source: ptj-1989-05}
 editor_notes:
 - 'The obituary is filed as PTJ May 1989 but gives his death as September 26, 1989; the heading may be mislabelled. Eastern Airlines pilot for 36 years.'
+photos:
+  portrait: {file: media/welton-scotty/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

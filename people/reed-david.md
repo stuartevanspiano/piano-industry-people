@@ -9,6 +9,10 @@ links:
 - {link: worked for, to: pearl-river-piano-group, as: National Service Manager, note: Briefly, source: westpac-2015}
 - {link: worked for, to: kawai-america, as: National Service Manager, when: from 2011, source: westpac-2015}
 - {link: member of, to: ptg, note: RPT from 1989, source: westpac-2015}
+photos:
+  portrait: {file: media/reed-david/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/reed-david/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

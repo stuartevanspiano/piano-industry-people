@@ -6,6 +6,8 @@ roles: [Technician]
 country: USA
 links:
 - {link: worked for, to: werleins-for-music, as: Lead piano repair man, note: 'New Orleans, Canal Street store; closed 2003', source: namm-thomas-john}
+photos:
+  portrait: {file: media/thomas-john/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

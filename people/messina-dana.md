@@ -6,6 +6,8 @@ roles: [Manufacturer, Sales / Executive]
 links:
 - {link: worked for, to: steinway, source: namm-messina-dana}
 - {link: worked for, to: selmer, source: namm-messina-dana}
+photos:
+  portrait: {file: media/messina-dana/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

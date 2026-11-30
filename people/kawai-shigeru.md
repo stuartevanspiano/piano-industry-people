@@ -9,6 +9,12 @@ links:
 - {link: worked for, to: kawai, as: President, when: 1955 to 1989, note: Joined 1946; chairman from 1989; retired 2002, source: ptj-2006-10}
 editor_notes:
 - Died in August 2006 (no day given).
+photos:
+  portrait: {file: media/kawai-shigeru/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/kawai-shigeru/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/kawai-shigeru/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/kawai-shigeru/gallery-03.jpg, focus: [50, 50]}
 ---
 
 ## Bios

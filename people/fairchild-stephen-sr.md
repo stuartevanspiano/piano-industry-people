@@ -16,6 +16,8 @@ editor_notes:
 - Learned the profession from his father (not named); probably Robert Fairchild.
 - 'Death date: "March 7" in the July 2006 issue; year 2006 from Notion.'
 - Held a three-year Guinness record for the fastest tuning; inventions include the Fairchild pick-up for the Sanderson Accu-Tuner.
+photos:
+  portrait: {file: media/fairchild-stephen-sr/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

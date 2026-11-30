@@ -9,6 +9,8 @@ links:
 - {link: studied at, to: north-bennet-street-school, source: mrco-2026}
 - {link: worked for, to: steinway, as: Piano builder, note: Production line, source: mrco-2026}
 - {link: worked for, to: aspen-music-festival, as: Technician, note: Two seasons, source: mrco-2026}
+photos:
+  portrait: {file: media/cross-ben/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

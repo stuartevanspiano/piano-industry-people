@@ -8,6 +8,8 @@ links:
 - {link: worked for, to: bosendorfer, note: Worked on the Zeus player system, source: namm-strmec-basilios}
 - {link: worked for, to: sauter, source: namm-strmec-basilios}
 - {link: worked for, to: hailun-piano, source: namm-strmec-basilios}
+photos:
+  portrait: {file: media/strmec-basilios/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

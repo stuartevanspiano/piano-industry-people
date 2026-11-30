@@ -9,6 +9,8 @@ links:
 - {link: worked for, to: ronsen-piano-hammer-company, as: Sales and technical representative, source: westpac-2011}
 editor_notes:
 - Started as a field technician for his father's Yamaha franchise (not named).
+photos:
+  portrait: {file: media/erwin-dale/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

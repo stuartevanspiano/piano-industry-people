@@ -9,6 +9,8 @@ country: USA
 links:
 - {link: worked for, to: allegrezza-pianos, as: Piano technician, note: 'Ridgeland, MS; one of several Mississippi piano stores he worked for', source: namm-caffey-dw}
 - {link: taught at, to: mississippi-school-for-the-blind, note: Taught piano tuning for over 32 years, source: namm-caffey-dw}
+photos:
+  portrait: {file: media/caffey-dw/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

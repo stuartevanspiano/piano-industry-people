@@ -6,6 +6,10 @@ roles: [Educator]
 country: USA
 editor_notes:
 - 'Pianist and professor; Michigan Music Teachers Association president and awards (2016, 2017) and University of Central Missouri alumnus award (2010) are not piano-trade honors: not recorded.'
+photos:
+  portrait: {file: media/pedersen-garik/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/pedersen-garik/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

@@ -16,6 +16,10 @@ links:
 editor_notes:
 - 'Worked in the William Dowd Harpsichord shop (early 1970s): not recorded.'
 - 'Stub "Bill Garlick" (linked from Stebbins) replaced by this page; the obituary calls him William E. "Bill" Garlick.'
+photos:
+  portrait: {file: media/garlick-bill/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/garlick-bill/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

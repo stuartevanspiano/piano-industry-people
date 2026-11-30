@@ -9,6 +9,8 @@ links:
 - {link: worked for, to: apex-piano-tuning, as: Owner, note: 'Dayton and Cincinnati, Ohio', source: ptj-2017-01}
 editor_notes:
 - Studied music education at Wright State University (no page).
+photos:
+  portrait: {file: media/roberts-eric/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -9,6 +9,11 @@ honors:
 - {year: 2026, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 links:
 - {link: worked for, to: louisiana-state-university, as: Piano technician, note: Eight years; also taught piano technology, source: westpac-2014}
+photos:
+  portrait: {file: media/igrec-mario/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/igrec-mario/gallery-01.jpg, caption: "2026 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/igrec-mario/gallery-02.jpg, caption: "2015 Convention", focus: [50, 50]}
 ---
 
 ## Bios

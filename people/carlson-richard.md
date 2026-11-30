@@ -9,6 +9,8 @@ country: USA
 links:
 - {link: worked for, to: wurlitzer, as: Sales representative, when: from 1955, note: 'DeKalb, Illinois', source: namm-carlson-richard}
 - {link: worked for, to: schmitt-music, note: 'Omaha, Nebraska', source: namm-carlson-richard}
+photos:
+  portrait: {file: media/carlson-richard/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

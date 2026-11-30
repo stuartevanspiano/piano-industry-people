@@ -16,6 +16,10 @@ links:
 - {link: member of, to: ptg, source: ptj-2009-10}
 editor_notes:
 - 'Author of Tuning the Historical Temperaments, The Equal-Beating Temperaments and Tuning. Taught piano tuning at a state university (not named).'
+photos:
+  portrait: {file: media/jorgensen-owen/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/jorgensen-owen/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

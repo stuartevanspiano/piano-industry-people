@@ -9,6 +9,8 @@ country: USA
 links:
 - {link: worked for, to: gulbransen, as: Sales representative, when: mid-1960s to 1970s, source: namm-mcdermott-john}
 - {link: member of, to: national-piano-travelers-association, source: namm-mcdermott-john}
+photos:
+  portrait: {file: media/mcdermott-john/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

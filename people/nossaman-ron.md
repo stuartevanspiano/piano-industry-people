@@ -15,6 +15,13 @@ links:
 - {link: held, to: chapter-president, at: wichita-chapter, note: Also vice president and newsletter editor, source: ptj-2017-03}
 editor_notes:
 - Both 2018 awards came after his death in 2016. Worked in Tony Novinski's rebuilding shop before his own business (1976).
+photos:
+  portrait: {file: media/nossaman-ron/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/nossaman-ron/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/nossaman-ron/gallery-02.jpg, caption: "2001 Convention", focus: [50, 50]}
+  - {file: media/nossaman-ron/gallery-03.jpg, caption: "2000 Convention", focus: [50, 50]}
+  - {file: media/nossaman-ron/gallery-04.jpg, caption: "1999 Convention", focus: [50, 50]}
 ---
 
 ## Bios

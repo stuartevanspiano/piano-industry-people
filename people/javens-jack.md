@@ -8,6 +8,8 @@ roles: [Sales / Executive]
 country: USA
 links:
 - {link: worked for, to: aeolian-american, as: Sales representative, when: from 1950s, note: '26 years, East Rochester, NY', source: namm-javens-jack}
+photos:
+  portrait: {file: media/javens-jack/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

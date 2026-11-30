@@ -21,6 +21,11 @@ links:
 - {link: trained under, to: eaton-wendell, note: 'Spelled "Wendall" in the bio', source: scrc-2004}
 editor_notes:
 - Also studied under Charles Fry (no page for him); technician for the Brazos Valley Music Teachers Association and the Barbarosa Chamber Singers (not recorded).
+photos:
+  portrait: {file: media/davis-bill/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/davis-bill/gallery-01.jpg, caption: "2023 Member of Note", focus: [50, 50]}
+  - {file: media/davis-bill/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

@@ -5,6 +5,8 @@ initials: NE
 roles: []
 links:
 - {link: worked for, to: gazelle-network, as: Software engineer, source: aptta-2027}
+photos:
+  portrait: {file: media/ehresman-nathan/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

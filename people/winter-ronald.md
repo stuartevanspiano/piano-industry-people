@@ -11,6 +11,8 @@ links:
 - {link: member of, to: ptg, source: ptj-2024-05}
 - {link: held, to: certified-tuning-examiner, at: ptg, source: ptj-2024-05}
 - {link: held, to: technical-examiner, at: ptg, source: ptj-2024-05}
+photos:
+  portrait: {file: media/winter-ronald/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

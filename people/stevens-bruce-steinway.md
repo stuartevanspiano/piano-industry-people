@@ -7,6 +7,8 @@ links:
 - {link: worked for, to: steinway, as: President, note: Longest-serving non-family president; launched Boston and Essex, source: namm-stevens-bruce-steinway}
 editor_notes:
 - 'A second Notion page, "Stevens, Bruce (Steinway)"; not the technician Bruce Stevens.'
+photos:
+  portrait: {file: media/stevens-bruce-steinway/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

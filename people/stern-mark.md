@@ -14,6 +14,10 @@ links:
 - {link: worked with, to: eder-alan, note: 'American Grand documentary, 2013', source: ptj-2023-11}
 editor_notes:
 - Prepped pianos for Keyboard Concepts and Pierre's Fine Pianos (no pages). Aerospace engineer 1951 to 1989.
+photos:
+  portrait: {file: media/stern-mark/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/stern-mark/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

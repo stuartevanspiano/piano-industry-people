@@ -5,6 +5,8 @@ initials: OM
 roles: [Concert Technician, Technician]
 links:
 - {link: worked for, to: desingel, as: Concert technician, when: from 2015, note: Antwerp, source: europiano-2027}
+photos:
+  portrait: {file: media/moreau-ortwin/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

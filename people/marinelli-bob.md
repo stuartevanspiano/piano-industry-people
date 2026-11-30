@@ -8,6 +8,11 @@ links:
 - {link: worked for, to: pianotek-supply-company, as: Founder and president, source: westpac-2011}
 - {link: worked for, to: detroit-symphony-orchestra, as: Concert technician, source: westpac-2011}
 - {link: worked for, to: hammell-music, as: Concert technician, note: 'C & A department', source: westpac-2011}
+photos:
+  portrait: {file: media/marinelli-bob/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/marinelli-bob/gallery-01.jpg, caption: "2001 Convention", focus: [50, 50]}
+  - {file: media/marinelli-bob/gallery-02.jpg, caption: "2000 Convention", focus: [50, 50]}
 ---
 
 ## Bios

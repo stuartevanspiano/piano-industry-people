@@ -14,6 +14,11 @@ links:
 - {link: member of, to: ptg, source: scrc-2004}
 editor_notes:
 - Operated a Dallas tuning and rebuilding business for 40 years (not named).
+photos:
+  portrait: {file: media/speir-leon/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/speir-leon/gallery-01.jpg, caption: "2006 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/speir-leon/gallery-02.jpg, caption: "2001 Convention", focus: [50, 50]}
 ---
 
 ## Bios

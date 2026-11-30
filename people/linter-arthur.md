@@ -10,6 +10,8 @@ country: USA
 links:
 - {link: worked for, to: winter-piano-company, as: Vice President of Finance, note: Oversaw piano inventory and later production, source: namm-linter-arthur}
 - {link: worked with, to: heller-henry, note: Winter president, source: namm-linter-arthur}
+photos:
+  portrait: {file: media/linter-arthur/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

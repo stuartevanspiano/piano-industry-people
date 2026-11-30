@@ -10,6 +10,8 @@ links:
 - {link: worked with, to: tremper-fred, note: Her husband, source: ptj-1992-10}
 editor_notes:
 - 'Illinois Wesleyan University; Columbia Records publicity department; sang 25 years in the Chicago Lyric Opera Chorus. Teaches adults to read at the MSU Adult Learning Center, Morehead.'
+photos:
+  portrait: {file: media/tremper-phyllis/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

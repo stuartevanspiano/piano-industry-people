@@ -14,6 +14,10 @@ links:
 - {link: member of, to: chicago-chapter, source: ptj-2004-11}
 editor_notes:
 - Named a Guild Sustaining Member (not recorded as an honor). The Jack Greenfield Award is named for him. Author of A History of Mid-Western Piano Manufacture.
+photos:
+  portrait: {file: media/greenfield-jack/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/greenfield-jack/gallery-01.jpg, caption: "2002 Convention", focus: [50, 50]}
 ---
 
 ## Bios

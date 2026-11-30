@@ -5,6 +5,8 @@ initials: JW
 roles: [Concert Technician, Technician]
 links:
 - {link: worked for, to: la-piano-services, as: Founder, when: 1980s, source: namm-wilson-jim}
+photos:
+  portrait: {file: media/wilson-jim/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

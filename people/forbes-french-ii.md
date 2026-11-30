@@ -8,6 +8,8 @@ links:
 - {link: worked for, to: forbes-piano-and-organ-company, note: Founder's grandson; put the company back on track after World War II, source: namm-forbes-french-ii}
 editor_notes:
 - Brought in the Steinway brand in 1958 (per his son's NAMM bio).
+photos:
+  portrait: {file: media/forbes-french-ii/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -24,6 +24,10 @@ links:
 editor_notes:
 - The two bios differ on early details (Brampton/Toronto vs Guelph; St. Joseph vs Joplin) and on when he went out on his own (1924 vs 1930).
 - Birkel Music Company (PTJ) and Birkel-Richardson (posterboard) treated as the same Los Angeles firm.
+photos:
+  portrait: {file: media/jackson-victor/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/jackson-victor/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

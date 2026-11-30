@@ -6,6 +6,8 @@ roles: [Technician]
 country: USA
 links:
 - {link: worked for, to: yamaha, note: 'Yamaha Music Manufacturing, Thomaston, GA; 2.5 years', source: serc-2027}
+photos:
+  portrait: {file: media/cook-chuck/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

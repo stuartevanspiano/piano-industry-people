@@ -12,6 +12,11 @@ links:
 - {link: worked for, to: white-school-of-pianoforte-technology, as: Principal, source: ptj-1959-05}
 editor_notes:
 - Died April 10 (PTJ May 1959); Notion gives 1959. Technical editor of the Piano Trade Magazine. Co-founded the National Piano Technicians Association in the 1920s and led the forming of both organizations that preceded PTG (PTJ June 2015).
+photos:
+  portrait: {file: media/white-william/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/white-william/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/white-william/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

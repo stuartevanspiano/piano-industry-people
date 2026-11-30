@@ -19,6 +19,14 @@ links:
 editor_notes:
 - Apprenticed at Bill Finnegan's Piano Brokers; UCLA Extension course under Leon Levitch; studied tuning privately with Darwin Kristall (no pages).
 - Golden Hammer 2021 agrees with the obituary. In the piano business since 1974 (WESTPAC 2011); emigrated from the USSR in 1973.
+photos:
+  portrait: {file: media/sadigursky-isaac/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/sadigursky-isaac/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/sadigursky-isaac/gallery-02.jpg, caption: "2021 Golden Hammer Award", focus: [50, 50]}
+  - {file: media/sadigursky-isaac/gallery-03.jpg, caption: "2010 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/sadigursky-isaac/gallery-04.jpg, caption: "2004 Member of Note", focus: [50, 50]}
+  - {file: media/sadigursky-isaac/gallery-05.jpg, caption: "2000 Convention", focus: [50, 50]}
 ---
 
 ## Bios

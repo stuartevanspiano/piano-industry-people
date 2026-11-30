@@ -11,6 +11,8 @@ links:
 - {link: member of, to: capt, source: ptj-2023-06}
 editor_notes:
 - Published the CAPT technical newsletter Unisonus for over six years.
+photos:
+  portrait: {file: media/larin-mark/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -20,6 +20,10 @@ links:
 editor_notes:
 - Born 1918 per PTJ January 1982 (Notion has no Born year).
 - Also on the Long Range Planning and Chapter Program Development committees (no pages).
+photos:
+  portrait: {file: media/huether-charles/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/huether-charles/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

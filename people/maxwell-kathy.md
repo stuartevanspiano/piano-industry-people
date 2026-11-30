@@ -8,6 +8,8 @@ honors:
 - {year: 2026, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
 links:
 - {link: worked for, to: ptg, as: Staff, when: from 2000, note: Educational and training programs, source: namm-maxwell-kathy}
+photos:
+  portrait: {file: media/maxwell-kathy/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

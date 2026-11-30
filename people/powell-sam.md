@@ -13,6 +13,8 @@ links:
 editor_notes:
 - 'Examiner for certification candidates for 20 years (exam not named: no examiner link).'
 - Died at 70 (2016 per Notion; no date in the bio).
+photos:
+  portrait: {file: media/powell-sam/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

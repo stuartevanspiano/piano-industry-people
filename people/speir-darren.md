@@ -8,6 +8,8 @@ links:
 - {link: member of, to: ptg, note: RPT, source: scrc-2012}
 editor_notes:
 - No region in Notion.
+photos:
+  portrait: {file: media/speir-darren/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

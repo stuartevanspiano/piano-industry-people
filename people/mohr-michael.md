@@ -5,6 +5,8 @@ initials: MM
 roles: [Manufacturer]
 links:
 - {link: worked for, to: steinway, source: namm-mohr-michael}
+photos:
+  portrait: {file: media/mohr-michael/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -9,6 +9,11 @@ honors:
 - {year: 2000, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 editor_notes:
 - 'No bio in Notion: kept for the award line.'
+photos:
+  portrait: {file: media/weisensteiner-roger/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/weisensteiner-roger/gallery-01.jpg, caption: "Wife Mary Jane at 2000 Convention", focus: [50, 50]}
+  - {file: media/weisensteiner-roger/gallery-02.jpg, caption: "2000 Golden Hammer Award", focus: [50, 50]}
 ---
 
 ## Bios

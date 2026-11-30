@@ -6,6 +6,8 @@ roles: [Manufacturer, Sales / Executive]
 links:
 - {link: worked for, to: steinway, note: 1970s; marketing department, source: namm-steinway-harry}
 - {link: worked with, to: steinway-henry, note: His father, source: namm-steinway-harry}
+photos:
+  portrait: {file: media/steinway-harry/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

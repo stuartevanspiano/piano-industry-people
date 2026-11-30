@@ -9,6 +9,10 @@ links:
 - {link: worked with, to: fine-larry, note: Collaborated on the book Practical Piano Evaluation, source: ptj-2024-01}
 editor_notes:
 - 'Not recorded: consulting for Bechstein, Kurzweil, Samick, Yamaha and Young Chang; contributing editor to Acoustic & Digital Piano Buyer.'
+photos:
+  portrait: {file: media/cohen-steve/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/cohen-steve/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

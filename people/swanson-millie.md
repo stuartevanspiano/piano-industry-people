@@ -8,6 +8,8 @@ roles: [Manufacturer, Sales / Executive]
 country: USA
 links:
 - {link: worked for, to: wurlitzer, as: Assistant to Mr. Wurlitzer, when: from 1931, note: Joined as an office clerk, source: namm-swanson-millie}
+photos:
+  portrait: {file: media/swanson-millie/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

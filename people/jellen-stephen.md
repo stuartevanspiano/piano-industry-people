@@ -23,6 +23,10 @@ editor_notes:
 - Hall of Fame 1978 (award line) was after his death in 1977; the 1999 PTGF article says he received it.
 - 'Built nearly 50 "Stephen S. Jellen" pianos in his own Stafford Springs shop. The PTG Foundation library and historic preservation fund are named for him.'
 - Replaces the stub linked from Errol Crowl.
+photos:
+  portrait: {file: media/jellen-stephen/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/jellen-stephen/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

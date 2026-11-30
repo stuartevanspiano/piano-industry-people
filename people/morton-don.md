@@ -14,6 +14,8 @@ links:
 - {link: worked for, to: pacific-piano-supply, as: Founder, when: from 1946, source: westpac-2015}
 editor_notes:
 - No bio of his own; Pacific Piano Supply facts from Randy Morton's WESTPAC 2015 bio.
+photos:
+  portrait: {file: media/morton-don/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

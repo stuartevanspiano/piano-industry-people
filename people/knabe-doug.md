@@ -7,6 +7,8 @@ country: USA
 links:
 - {link: member of, to: dallas-chapter, when: from 2001, source: scrc-2010}
 - {link: held, to: regional-conference-officer, at: south-central-regional-conference, when: 2002 to 2009, source: scrc-2010}
+photos:
+  portrait: {file: media/knabe-doug/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -20,6 +20,11 @@ links:
 - {link: worked with, to: snyder, note: Wrote his obituary, source: ptj-2009-06}
 editor_notes:
 - Began in 1974 in Philadelphia under Merrill Jackson (no page). Taught piano at Lafayette College (ten years). Wrote the Willis Snyder obituary (Lehigh Valley PA Chapter).
+photos:
+  portrait: {file: media/solliday-chris/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/solliday-chris/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/solliday-chris/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

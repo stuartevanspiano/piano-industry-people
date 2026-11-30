@@ -16,6 +16,8 @@ links:
 editor_notes:
 - 'Served on the committee that developed the tuning exam (committee not named): not recorded.'
 - 'Later author of The Trigger Point Therapy Workbook (massage therapy): not piano trade.'
+photos:
+  portrait: {file: media/davies-clair/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

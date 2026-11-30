@@ -6,6 +6,8 @@ roles: [Manufacturer]
 country: USA
 links:
 - {link: worked for, to: os-kelly, when: from 1978, note: 'Springfield, Ohio plate foundry; bought by Steinway in 1999', source: namm-stacy-ray}
+photos:
+  portrait: {file: media/stacy-ray/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

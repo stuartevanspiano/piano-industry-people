@@ -13,6 +13,11 @@ links:
 - {link: worked with, to: fandrich-del, note: His younger brother, source: namm-fandrich-del}
 editor_notes:
 - '"Steinway concert technician" may mean for local Steinway dealers; the bio does not say.'
+photos:
+  portrait: {file: media/fandrich-darrell/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/fandrich-darrell/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/fandrich-darrell/gallery-02.jpg, caption: "2001 Convention with wife Heather", focus: [50, 50]}
 ---
 
 ## Bios

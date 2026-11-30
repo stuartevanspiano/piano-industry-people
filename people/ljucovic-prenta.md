@@ -10,6 +10,11 @@ links:
 - {link: worked with, to: auriti-sante, source: namm-ljucovic-prenta}
 editor_notes:
 - NAMM 2017 says she started assembling keyboard beds; the Queen of Parts article says case-making from her first day.
+photos:
+  portrait: {file: media/ljucovic-prenta/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/ljucovic-prenta/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/ljucovic-prenta/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

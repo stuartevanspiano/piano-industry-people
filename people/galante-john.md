@@ -7,6 +7,8 @@ died: 2015
 roles: []
 links:
 - {link: worked for, to: story-and-clark, as: Accountant, when: from late 1950s, source: namm-galante-john}
+photos:
+  portrait: {file: media/galante-john/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

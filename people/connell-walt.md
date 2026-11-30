@@ -7,6 +7,8 @@ country: USA
 links:
 - {link: held, to: certified-tuning-examiner, source: scrc-2010}
 - {link: worked for, to: encore-pianos, as: Head of service department, note: 'Willow Bend, Plano, TX', source: scrc-2010}
+photos:
+  portrait: {file: media/connell-walt/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -9,6 +9,10 @@ honors:
 links:
 - {link: worked for, to: james-reeder-piano, as: Founder, note: 'Lansing, Michigan; Steinway, Blüthner and Mason & Hamlin dealer', source: namm-reeder-james}
 - {link: worked with, to: reeder-elmer, note: 'His father, whom he hired', source: namm-reeder-james}
+photos:
+  portrait: {file: media/reeder-james/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/reeder-james/gallery-01.jpg, caption: "2025 Member of Note", focus: [50, 50]}
 ---
 
 ## Bios

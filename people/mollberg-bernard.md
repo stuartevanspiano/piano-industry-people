@@ -6,6 +6,11 @@ roles: [Technician]
 links:
 - {link: worked for, to: mollberg-piano-restoration, as: Owner, source: scrc-2008}
 - {link: member of, to: ptg, when: from mid-1980s, note: Associate member, source: scrc-2008}
+photos:
+  portrait: {file: media/mollberg-bernard/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/mollberg-bernard/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/mollberg-bernard/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

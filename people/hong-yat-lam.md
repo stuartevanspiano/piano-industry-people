@@ -18,6 +18,11 @@ links:
 - {link: member of, to: iapbt, note: Active committee member, source: wmu-2011-hong-yat-lam}
 editor_notes:
 - 'Technical editor of the Journal: no years. Also tuned for the Kalamazoo Symphony and the Gilmore Keyboard Festival.'
+photos:
+  portrait: {file: media/hong-yat-lam/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/hong-yat-lam/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/hong-yat-lam/gallery-02.jpg, caption: "2010 Hall of Fame", focus: [50, 50]}
 ---
 
 ## Bios

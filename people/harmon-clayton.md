@@ -13,6 +13,11 @@ links:
 - {link: member of, to: ptg, note: Sustaining Member, source: ptj-2005-03}
 editor_notes:
 - Learned tuning from his father (not named). Replaces the stub linked from Allen Foote.
+photos:
+  portrait: {file: media/harmon-clayton/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/harmon-clayton/gallery-01.jpg, caption: "2002 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/harmon-clayton/gallery-02.jpg, caption: "1999 Convention", focus: [50, 50]}
 ---
 
 ## Bios

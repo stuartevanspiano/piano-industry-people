@@ -14,6 +14,8 @@ links:
 editor_notes:
 - 'No bio in Notion: kept for the award line.'
 - 'Named in Elizabeth Ward''s bios (Kelly Ward Piano & Organ Store) and in Nolan Zeringue''s (a Louisiana PTG president).'
+photos:
+  portrait: {file: media/ward-kelly/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

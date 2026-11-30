@@ -11,6 +11,8 @@ links:
 - {link: worked for, to: fame-studios, as: Technician, note: 'Muscle Shoals; refinished the "Aretha Piano"', source: namm-lard-jerry}
 editor_notes:
 - Attended a piano technician school in Georgia (not named). Died 2026 per Notion (no date in the bio).
+photos:
+  portrait: {file: media/lard-jerry/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

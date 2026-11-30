@@ -7,6 +7,11 @@ country: Germany
 links:
 - {link: worked for, to: seiler, as: President, source: namm-seiler-ursula}
 - {link: worked with, to: seiler-steffen, note: Her husband, source: ptj-1998-06}
+photos:
+  portrait: {file: media/seiler-ursula/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/seiler-ursula/gallery-01.jpg, caption: "2001 Convention", focus: [50, 50]}
+  - {file: media/seiler-ursula/gallery-02.jpg, caption: "2000 Convention", focus: [50, 50]}
 ---
 
 ## Bios

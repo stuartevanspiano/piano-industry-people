@@ -13,6 +13,10 @@ links:
 - {link: worked with, to: drasche-frederick, note: Husband; traveled with him for Steinway and represented Steinway at its PTG convention booth, source: ptj-2000-02}
 editor_notes:
 - 'The bio heading reads "PTG February 2000"; recorded as the Piano Technicians Journal, February 2000 (as labelled).'
+photos:
+  portrait: {file: media/drasche-mimi/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/drasche-mimi/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

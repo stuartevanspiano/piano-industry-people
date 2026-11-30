@@ -16,6 +16,12 @@ links:
 - {link: worked for, to: harding-piano-service, as: Founder, when: from 1979, note: Houston, source: scrc-2012}
 editor_notes:
 - 'Jimmy Gold Award: named for Jimmy Gold (Texas State Association special service award); no year.'
+photos:
+  portrait: {file: media/harding-claude/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/harding-claude/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/harding-claude/gallery-02.jpg, caption: "2004 Convention", focus: [50, 50]}
+  - {file: media/harding-claude/gallery-03.jpg, caption: "2003 Convention", focus: [50, 50]}
 ---
 
 ## Bios

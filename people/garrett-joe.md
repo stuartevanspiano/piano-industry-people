@@ -16,6 +16,11 @@ links:
 editor_notes:
 - Also served on the hearing concerns and membership application review committees.
 - 'Portland Chapter''s Emil B. Fries Award of Merit: chapter-level, not recorded. No death date in the August 2023 obituary.'
+photos:
+  portrait: {file: media/garrett-joe/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/garrett-joe/gallery-01.jpg, caption: "2006", focus: [50, 50]}
+  - {file: media/garrett-joe/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

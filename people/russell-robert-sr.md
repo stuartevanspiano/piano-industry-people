@@ -28,6 +28,8 @@ links:
 - {link: held, to: awards-committee, at: ptg, source: ptj-1988-03}
 editor_notes:
 - 'Board member of the National Piano Foundation (not recorded). Studied at Case Western Reserve University (no page). Obituary by Charles P. Huether (spelled "Heuther" in the byline).'
+photos:
+  portrait: {file: media/russell-robert-sr/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

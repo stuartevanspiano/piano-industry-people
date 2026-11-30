@@ -20,6 +20,10 @@ links:
 - {link: member of, to: portland-or-chapter, source: ptj-2024-04}
 editor_notes:
 - 'Also received the Emil Fries Merit Award (Portland chapter, 1994), not in the award line. Worked at Korten''s Music, Longview, WA, and tuned for RCA Records.'
+photos:
+  portrait: {file: media/serviss-kenneth/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/serviss-kenneth/gallery-01.jpg, caption: "2000 Convention", focus: [50, 50]}
 ---
 
 ## Bios

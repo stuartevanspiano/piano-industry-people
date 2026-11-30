@@ -7,6 +7,8 @@ country: USA
 links:
 - {link: worked for, to: steinway, as: Chief Concert Technician and Manager of Concert Services, when: from 1975, note: 'Steinway Hall, New York City', source: ptj-1999-10}
 - {link: trained under, to: mohr-franz, source: ptj-1999-10}
+photos:
+  portrait: {file: media/coners-ron/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

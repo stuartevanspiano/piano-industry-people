@@ -13,6 +13,8 @@ links:
 - {link: studied at, to: university-of-missouri-kansas-city, when: from 1974, note: 'Conservatory of Music, piano performance', source: obit-hulme-greg}
 editor_notes:
 - 'His own rebuilding shop in Greenwood, MO, from 1981 (not named).'
+photos:
+  portrait: {file: media/hulme-greg/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

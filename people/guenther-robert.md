@@ -9,6 +9,8 @@ honors:
 - {year: 2023, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
 editor_notes:
 - No bio in Notion.
+photos:
+  portrait: {file: media/guenther-robert/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

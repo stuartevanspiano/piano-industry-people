@@ -7,6 +7,8 @@ died: 2018
 roles: [Manufacturer, Sales / Executive]
 links:
 - {link: worked for, to: yamaha, as: First president of Yamaha Corporation of America, when: from 1961, note: Also set up the first Yamaha office in Mexico (1958), source: namm-kasahara-mitsuo}
+photos:
+  portrait: {file: media/kasahara-mitsuo/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -23,6 +23,12 @@ editor_notes:
 - 'Award line "RVP" has no region or year; SCRC 2025 says he served as RVP.'
 - Replaces the stub linked from Barbara Campbell.
 - Born Christmas Day 1935 per SCRC 2012 (Notion has no Born year).
+photos:
+  portrait: {file: media/geiger-jim/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/geiger-jim/gallery-01.jpg, caption: "2008 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/geiger-jim/gallery-02.jpg, caption: "1999 Convention", focus: [50, 50]}
+  - {file: media/geiger-jim/gallery-03.jpg, focus: [50, 50]}
 ---
 
 ## Bios

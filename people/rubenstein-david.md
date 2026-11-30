@@ -8,6 +8,8 @@ links:
 - {link: worked for, to: south-farms-pottery, as: Founder, note: 'Morris, CT', source: ptj-2022-10}
 editor_notes:
 - 'Designed and built two concert grands, the R-245 and R-371 (from 2001).'
+photos:
+  portrait: {file: media/rubenstein-david/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

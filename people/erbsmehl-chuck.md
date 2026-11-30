@@ -15,6 +15,10 @@ links:
 - {link: member of, to: ptg, source: ptj-2025-07}
 - {link: member of, to: buffalo-chapter, source: ptj-2025-07}
 - {link: held, to: chapter-president, at: buffalo-chapter, source: ptj-2025-07}
+photos:
+  portrait: {file: media/erbsmehl-chuck/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/erbsmehl-chuck/gallery-01.jpg, caption: "2003 PTG Hall of Fame", focus: [50, 50]}
 ---
 
 ## Bios

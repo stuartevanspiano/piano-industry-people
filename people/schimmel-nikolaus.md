@@ -7,6 +7,8 @@ country: Germany
 links:
 - {link: worked for, to: schimmel, as: President, note: Several decades, source: namm-schimmel-nikolaus}
 - {link: worked with, to: schimmel-vogel-hannes, note: His son-in-law and successor, source: namm-schimmel-nikolaus}
+photos:
+  portrait: {file: media/schimmel-nikolaus/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

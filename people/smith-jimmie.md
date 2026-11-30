@@ -7,6 +7,8 @@ country: USA
 links:
 - {link: worked for, to: baldwin, note: 'Designed and built the Trumann, Arkansas factory; also oversaw the Holly Springs Wurlitzer plant', source: namm-smith-jimmie}
 - {link: worked for, to: wurlitzer, note: 'Holly Springs plant, after Baldwin bought Wurlitzer in 1988', source: namm-smith-jimmie}
+photos:
+  portrait: {file: media/smith-jimmie/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

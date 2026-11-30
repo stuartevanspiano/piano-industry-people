@@ -17,6 +17,10 @@ links:
 - {link: trained under, to: sloane-kenneth, source: scrc-2025}
 editor_notes:
 - 'Also studied with John Cavanaugh, Robert Murphy, Jessica Masse, Kent Webb, Dan Harteau, Thomas Malone, Justin Holcombe and Kathie Stewart.'
+photos:
+  portrait: {file: media/sturch-corbin/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/sturch-corbin/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios

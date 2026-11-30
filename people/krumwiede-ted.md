@@ -10,6 +10,8 @@ links:
 - {link: worked for, to: kimball, source: namm-krumwiede-ted}
 - {link: worked for, to: story-and-clark, note: Before its sale to CMI, source: namm-krumwiede-ted}
 - {link: worked for, to: chicago-musical-instruments, note: 'CMI / Norlin Music, keyboard products such as Lowrey Organs', source: namm-krumwiede-ted}
+photos:
+  portrait: {file: media/krumwiede-ted/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -8,6 +8,11 @@ honors:
 - {year: 2024, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
 editor_notes:
 - 'Retired chemical engineer (Corning, Inc.); author of a book on piano behavior. Corning is not piano trade: no link.'
+photos:
+  portrait: {file: media/koenig-david/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/koenig-david/gallery-01.jpg, caption: "2024 Jack Greenfield Award", focus: [50, 50]}
+  - {file: media/koenig-david/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

@@ -12,6 +12,8 @@ editor_notes:
 - 'Also worked with Ulrich Laible (no page for him). The bio spells Thomma "Lother".'
 - Taught piano-building theory at the German piano-building school in Ludwigsburg (1950s and 60s); not linked (school not named).
 - 'The obituary, by Udo Schmidt-Steingraeber, gives no death date.'
+photos:
+  portrait: {file: media/fenner-klaus/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

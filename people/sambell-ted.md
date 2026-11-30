@@ -25,6 +25,12 @@ links:
 editor_notes:
 - Worked with Glenn Gould at the Stratford Festival 1953 to 1969 (PTJ October 2012).
 - 'The bios differ on Western: 1965 to 1977 (PTJ 2012 and 2018) or hired in 1968 (PTJ 2018). George Brown from 1977 (PTJ 2012) or 1978 (PTJ 2018). PTJ 1998 says he started at the university in 1951 and went full time in 1972. Banff Head Technician to 1996 (PTJ 2012) or retired from Banff in 2001 (PTJ 2018).'
+photos:
+  portrait: {file: media/sambell-ted/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/sambell-ted/gallery-01.jpg, caption: "2012 Golden Hammer Recipient", focus: [50, 50]}
+  - {file: media/sambell-ted/gallery-02.jpg, caption: "2007 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/sambell-ted/gallery-03.jpg, caption: "2001 Presidential Citation", focus: [50, 50]}
 ---
 
 ## Bios

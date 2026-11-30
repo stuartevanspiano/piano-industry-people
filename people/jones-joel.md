@@ -15,6 +15,8 @@ links:
 - {link: held, to: chapter-president, at: madison-chapter, note: First president, source: ptj-2023-12}
 editor_notes:
 - 'First director of the first Midwest Regional Conference (Davenport, 2014); also served as director of PTG regional and annual conventions (no years).'
+photos:
+  portrait: {file: media/jones-joel/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -7,6 +7,8 @@ links:
 - {link: worked for, to: kawai-america, as: Vice President/General Manager, when: 1975 to 1995, note: 'Set up the College Loan Program; helped open the Lincolnton, NC assembly plant and acquire the Lowrey Organ Company for Kawai', source: namm-rajcic-john}
 editor_notes:
 - 'A former educator. The bio spells it "Lowery Organ Company".'
+photos:
+  portrait: {file: media/rajcic-john/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

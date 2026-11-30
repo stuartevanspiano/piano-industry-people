@@ -6,6 +6,8 @@ roles: [Sales / Executive, Technician]
 country: USA
 editor_notes:
 - 'Opened his own Steinway store in Bloomington, Illinois in the 1980s (not named).'
+photos:
+  portrait: {file: media/horine-david/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

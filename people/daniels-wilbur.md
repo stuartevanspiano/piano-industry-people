@@ -10,6 +10,8 @@ links:
 - {link: member of, to: ptg, note: Lifetime member; a Guild member for more than 60 years, source: ptj-2022-01}
 editor_notes:
 - Helped coordinate several Guild regional conferences in Fresno; his chapter is not named.
+photos:
+  portrait: {file: media/daniels-wilbur/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

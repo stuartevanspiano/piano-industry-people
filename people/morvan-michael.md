@@ -7,6 +7,8 @@ links:
 - {link: worked for, to: blackstone-valley-piano, as: Owner, source: westpac-2011}
 editor_notes:
 - 'Uses original Pratt & Read keyboard tooling acquired from Frank Stopa.'
+photos:
+  portrait: {file: media/morvan-michael/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -23,6 +23,8 @@ editor_notes:
 - 'ASPT: joined "in the mid-forties" (PTJ August 1986) or 1951 (PTJ July 1997).'
 - 'Portland Chapter Distinguished Service Award (1991) is chapter-level: not recorded.'
 - 'Born 1901 (Notion); the July 1997 President''s Message says he "celebrated his 95th birthday" last February, which would suggest 1902.'
+photos:
+  portrait: {file: media/fries-emil/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

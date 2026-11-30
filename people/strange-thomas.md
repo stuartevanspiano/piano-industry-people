@@ -6,6 +6,8 @@ roles: [Author, Player Piano / Historic]
 country: USA
 links:
 - {link: worked for, to: carolina-music-museum, as: Co-founder, when: '2018', source: ptj-2019-05}
+photos:
+  portrait: {file: media/strange-thomas/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

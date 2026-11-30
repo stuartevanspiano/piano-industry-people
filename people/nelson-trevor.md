@@ -13,6 +13,8 @@ links:
 - {link: studied at, to: bosendorfer, note: 'Several times, Vienna', source: scrc-2012}
 editor_notes:
 - Institute Director for the Central West Regional Convention (not a national office). University technician for 12 years (not named).
+photos:
+  portrait: {file: media/nelson-trevor/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

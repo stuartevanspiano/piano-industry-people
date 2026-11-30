@@ -6,6 +6,8 @@ roles: [Sales / Executive, Technician]
 links:
 - {link: worked for, to: samick-piano, as: Service Manager, source: namm-jones-jane}
 - {link: member of, to: ptg, source: namm-jones-jane}
+photos:
+  portrait: {file: media/jones-jane/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

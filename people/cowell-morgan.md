@@ -7,6 +7,13 @@ honors:
 - {year: 2024, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
 - {year: 2025, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: from 2025, source: award-lines}
+photos:
+  portrait: {file: media/cowell-morgan/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/cowell-morgan/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/cowell-morgan/gallery-02.jpg, caption: "2025- CWRVP", focus: [50, 50]}
+  - {file: media/cowell-morgan/gallery-03.jpg, caption: "2024 Member of Note", focus: [50, 50]}
+  - {file: media/cowell-morgan/gallery-04.jpg, focus: [50, 50]}
 ---
 
 ## Bios

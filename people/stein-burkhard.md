@@ -6,6 +6,8 @@ roles: [Manufacturer, Sales / Executive]
 country: Germany
 links:
 - {link: worked for, to: grotrian, as: Managing Director, source: namm-stein-burkhard}
+photos:
+  portrait: {file: media/stein-burkhard/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

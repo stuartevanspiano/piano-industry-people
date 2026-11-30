@@ -16,6 +16,13 @@ links:
 editor_notes:
 - 'Technical Examiner of the Year (2006): award line only, a variant of Examiner of the Year. Recorded as type Other. Please confirm.'
 - 'Examiner for the RPT exams since 1981: the bio does not say which exam, so no examiner link.'
+photos:
+  portrait: {file: media/carraher-michael/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/carraher-michael/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/carraher-michael/gallery-02.jpg, caption: "2021 PTG Presidential Citation", focus: [50, 50]}
+  - {file: media/carraher-michael/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/carraher-michael/gallery-04.jpg, caption: "2006 Technical Examiner of the Year", focus: [50, 50]}
 ---
 
 ## Bios

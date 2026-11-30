@@ -16,6 +16,14 @@ links:
 - {link: held, to: technical-examiner, note: '"Active as a PTG examiner"', source: westpac-2012}
 editor_notes:
 - Randy Potter convinced him to become a piano technician (no training stated).
+photos:
+  portrait: {file: media/kopp-keith/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/kopp-keith/gallery-01.jpg, caption: "2021 Examiner of the Year", focus: [50, 50]}
+  - {file: media/kopp-keith/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/kopp-keith/gallery-03.jpg, caption: "2017 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/kopp-keith/gallery-04.jpg, caption: "2012 Member of Note", focus: [50, 50]}
+  - {file: media/kopp-keith/gallery-05.jpg, caption: "1999 Convention", focus: [50, 50]}
 ---
 
 ## Bios

@@ -6,6 +6,12 @@ roles: [Technician]
 country: USA
 honors:
 - {year: 2023, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
+photos:
+  portrait: {file: media/fariss-jim/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/fariss-jim/gallery-01.jpg, caption: "2023 PTG Presidential Citation", focus: [50, 50]}
+  - {file: media/fariss-jim/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/fariss-jim/gallery-03.jpg, focus: [50, 50]}
 ---
 
 ## Bios

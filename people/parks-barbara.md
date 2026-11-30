@@ -9,6 +9,11 @@ links:
 - {link: worked for, to: ptg, as: Executive Director, when: from 1984, note: 'Through Martin Fromm & Associates', source: ptj-1984-02}
 editor_notes:
 - 'PTG staff (management firm), not a technician.'
+photos:
+  portrait: {file: media/parks-barbara/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/parks-barbara/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/parks-barbara/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

@@ -16,6 +16,15 @@ links:
 - {link: worked with, to: meyer-chip, note: His son, source: ptj-2017-03}
 editor_notes:
 - 'Born July 21, 1941 (PTJ 1982; Notion agrees). Also a source: NAMM interview with his wife Donna Meyer (2017).'
+photos:
+  portrait: {file: media/meyer-lloyd-ii/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/meyer-lloyd-ii/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/meyer-lloyd-ii/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/meyer-lloyd-ii/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/meyer-lloyd-ii/gallery-04.jpg, caption: "2001 Convention", focus: [50, 50]}
+  - {file: media/meyer-lloyd-ii/gallery-05.jpg, caption: "2000 Convention", focus: [50, 50]}
+  - {file: media/meyer-lloyd-ii/gallery-06.jpg, focus: [50, 50]}
 ---
 
 ## Bios

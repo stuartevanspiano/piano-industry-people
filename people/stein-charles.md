@@ -24,6 +24,8 @@ links:
 - {link: worked with, to: hughes-harry, note: His student at Polk, source: ptj-1968-05}
 editor_notes:
 - 'Man of the Year 1957 (Philadelphia): award line and Kelso Davis''s tribute agree; recorded as type Other. Mildred Stein''s bio says he never accepted an office in the ASPT; his obituary says he was president of the Chicago local chapter.'
+photos:
+  portrait: {file: media/stein-charles/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

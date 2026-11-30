@@ -17,6 +17,8 @@ links:
 - {link: worked with, to: travis-john, note: The two last presidents before PTG, source: ptj-1980-11}
 editor_notes:
 - 'The obituary calls ASPT the "American Society of Piano Tuners" and dates the merger 1957.'
+photos:
+  portrait: {file: media/lockhart-george/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

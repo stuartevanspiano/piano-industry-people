@@ -21,6 +21,13 @@ editor_notes:
 - 'Also trained under Willard Sims, Brian DeTar, Eric Schandall and Terri Otake, and apprenticed with Lynn Hanson (1974).'
 - 'The bios differ on dates: Kawai training 2004 (WESTPAC 2011) or 2010 (SCRC 2022); Steinway 1992 or 1993 to 2002.'
 - 'Region not in Notion: no country.'
+photos:
+  portrait: {file: media/mrykalo-vince/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/mrykalo-vince/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/mrykalo-vince/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/mrykalo-vince/gallery-03.jpg, caption: "2013 PTG Foundation Award", focus: [50, 50]}
+  - {file: media/mrykalo-vince/gallery-04.jpg, caption: "2006 Member of Note", focus: [50, 50]}
 ---
 
 ## Bios

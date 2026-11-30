@@ -8,6 +8,8 @@ roles: [Manufacturer, Sales / Executive]
 country: USA
 links:
 - {link: worked for, to: aeolian-american, as: President, when: from early 1950s, note: Moved the plant from New York to Memphis, source: namm-heller-henry}
+photos:
+  portrait: {file: media/heller-henry/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

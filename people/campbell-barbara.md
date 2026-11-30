@@ -8,6 +8,8 @@ links:
 - {link: member of, to: atlanta-chapter, source: serc-2027}
 - {link: trained under, to: geiger-jim, source: serc-2027}
 - {link: worked for, to: steinway, as: 'Head Steinway Technician, Atlanta', note: 15 years, source: serc-2027}
+photos:
+  portrait: {file: media/campbell-barbara/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

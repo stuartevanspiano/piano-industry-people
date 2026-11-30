@@ -5,6 +5,8 @@ initials: SG
 roles: [Sales / Executive]
 links:
 - {link: worked for, to: bosendorfer, as: Managing Director, when: from 2015, note: Joined in 2008, source: namm-grubmuller-sabine}
+photos:
+  portrait: {file: media/grubmuller-sabine/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

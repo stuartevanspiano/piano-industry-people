@@ -10,6 +10,11 @@ links:
 - {link: worked for, to: aeolian-american, note: Tech department, source: ptj-1989-06}
 editor_notes:
 - 'Earlier at Reidling Music, Albuquerque (no page).'
+photos:
+  portrait: {file: media/vincent-alan/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/vincent-alan/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/vincent-alan/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

@@ -8,6 +8,11 @@ links:
 - {link: worked for, to: ronsen-piano-hammer-company, note: Sold the business to Jordan Bailey in 2025, source: serc-2027}
 editor_notes:
 - 'His father is called Marty Negron (WESTPAC 2011) and Mario Negron (SERC 2027), co-founder or founder of Ronsen.'
+photos:
+  portrait: {file: media/negron-ray/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/negron-ray/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/negron-ray/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

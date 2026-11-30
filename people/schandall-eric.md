@@ -13,6 +13,14 @@ links:
 editor_notes:
 - NBSS Distinguished Alumni Award 2017 per David Betts's bio (PTJ October 2020); not in the award line.
 - 'The Notion page is "Schandall, Eric & Tone Røimål"; the bios are about Eric. University technician in Victoria, BC from 1975 (not named); 26 years as a university technician (SCRC 2004).'
+photos:
+  portrait: {file: media/schandall-eric/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/schandall-eric/gallery-01.jpg, caption: "2012 Convention", focus: [50, 50]}
+  - {file: media/schandall-eric/gallery-02.jpg, focus: [50, 50]}
+  - {file: media/schandall-eric/gallery-03.jpg, focus: [50, 50]}
+  - {file: media/schandall-eric/gallery-04.jpg, focus: [50, 50]}
+  - {file: media/schandall-eric/gallery-05.jpg, caption: "2001 Convention", focus: [50, 50]}
 ---
 
 ## Bios

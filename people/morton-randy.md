@@ -6,6 +6,10 @@ roles: [Sales / Executive]
 links:
 - {link: worked for, to: pacific-piano-supply, as: President, source: westpac-2015}
 - {link: worked with, to: morton-don, note: Founder of the company, source: westpac-2015}
+photos:
+  portrait: {file: media/morton-randy/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/morton-randy/gallery-01.jpg, caption: "2001 Convention", focus: [50, 50]}
 ---
 
 ## Bios

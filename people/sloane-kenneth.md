@@ -13,6 +13,8 @@ links:
 - {link: studied at, to: pennsylvania-state-university, note: Mathematics, source: ptj-2024-05}
 editor_notes:
 - Apprenticed with Rex Rockwell (no page). Studied mathematics at Penn State.
+photos:
+  portrait: {file: media/sloane-kenneth/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

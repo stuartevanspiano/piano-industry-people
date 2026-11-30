@@ -8,6 +8,8 @@ roles: [Sales / Executive]
 country: USA
 links:
 - {link: worked for, to: m-steinert-and-sons, when: from 1947, note: 'Managed the Worcester, MA store; longest-serving employee', source: namm-hanson-george}
+photos:
+  portrait: {file: media/hanson-george/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -8,6 +8,8 @@ roles: [Manufacturer]
 country: Germany
 links:
 - {link: worked for, to: august-forster, note: Family company; managed it through state ownership, source: namm-forster-wolfgang}
+photos:
+  portrait: {file: media/forster-wolfgang/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

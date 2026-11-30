@@ -9,6 +9,8 @@ links:
 - {link: studied at, to: kawai-america, note: 'Shigeru Kawai Technical Academy (spelled "Shiguru" in the bio)', source: westpac-2014}
 - {link: member of, to: ptg, note: 36 years, source: westpac-2014}
 - {link: worked with, to: gravagne, note: Manufacture of new soundboards, source: westpac-2014}
+photos:
+  portrait: {file: media/gravagne-peggy/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

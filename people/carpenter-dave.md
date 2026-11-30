@@ -9,6 +9,12 @@ links:
 - {link: member of, to: chicago-chapter, source: westpac-2011}
 - {link: held, to: chapter-president, at: chicago-chapter, source: westpac-2011}
 - {link: worked for, to: veritune, as: President, note: Lead designer of the Verituner electronic tuning devices, source: westpac-2011}
+photos:
+  portrait: {file: media/carpenter-dave/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/carpenter-dave/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/carpenter-dave/gallery-02.jpg, caption: "2001 Convention", focus: [50, 50]}
+  - {file: media/carpenter-dave/gallery-03.jpg, caption: "2000 Convention", focus: [50, 50]}
 ---
 
 ## Bios

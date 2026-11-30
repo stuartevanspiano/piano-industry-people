@@ -14,6 +14,8 @@ links:
 - {link: worked with, to: pollard-ruth, note: His wife, source: ptj-1993-12}
 editor_notes:
 - The PTJ January 1958 piece does not name him; it is on his Notion page.
+photos:
+  portrait: {file: media/pollard-allan/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

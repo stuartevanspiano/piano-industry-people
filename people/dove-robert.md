@@ -19,6 +19,11 @@ links:
 editor_notes:
 - 'PMAI president: no year.'
 - 'The second bio is labelled "Other" in Notion (a list of positions).'
+photos:
+  portrait: {file: media/dove-robert/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/dove-robert/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/dove-robert/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

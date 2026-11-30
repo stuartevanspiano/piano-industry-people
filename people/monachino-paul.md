@@ -15,6 +15,13 @@ links:
 - {link: member of, to: ptg, source: ptj-2016-10}
 editor_notes:
 - 'NAMM 2013 says he was hired by the American Piano Company in 1946 (Mason & Hamlin''s parent).'
+photos:
+  portrait: {file: media/monachino-paul/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/monachino-paul/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/monachino-paul/gallery-02.jpg, caption: "2006 Convention", focus: [50, 50]}
+  - {file: media/monachino-paul/gallery-03.jpg, caption: "2005 Convention", focus: [50, 50]}
+  - {file: media/monachino-paul/gallery-04.jpg, caption: "2001 Convention", focus: [50, 50]}
 ---
 
 ## Bios

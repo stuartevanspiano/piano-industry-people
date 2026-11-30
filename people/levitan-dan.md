@@ -13,6 +13,12 @@ links:
 - {link: studied at, to: north-bennet-street-school, when: '1975', note: Graduate, source: westpac-2014}
 editor_notes:
 - Author of The Craft of Piano Tuning.
+photos:
+  portrait: {file: media/levitan-dan/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/levitan-dan/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/levitan-dan/gallery-02.jpg, caption: "2008 Jack Greenfield Award", focus: [50, 50]}
+  - {file: media/levitan-dan/gallery-03.jpg, caption: "1999 Convention", focus: [50, 50]}
 ---
 
 ## Bios

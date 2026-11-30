@@ -9,6 +9,8 @@ roles: [Author]
 country: USA
 editor_notes:
 - 'Author of Giraffes, Black Dragons and Other Pianos.'
+photos:
+  portrait: {file: media/good-ted/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

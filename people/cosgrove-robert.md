@@ -10,6 +10,8 @@ links:
 - {link: worked for, to: baldwin, as: Vice President of Sales, note: Hired after World War II; sales manager in the early 1960s, source: namm-cosgrove-robert}
 editor_notes:
 - 'Served on the AMC board in the 1950s alongside Henry Steinway (NAMM 2004): not recorded.'
+photos:
+  portrait: {file: media/cosgrove-robert/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

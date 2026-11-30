@@ -6,6 +6,8 @@ roles: [Educator, Sales / Executive]
 country: USA
 links:
 - {link: worked for, to: living-pianos, as: Founder, when: from 2006, source: namm-estrin-robert}
+photos:
+  portrait: {file: media/estrin-robert/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

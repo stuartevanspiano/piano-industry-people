@@ -18,6 +18,12 @@ links:
 - {link: held, to: council-delegate, source: ptj-2003-03}
 editor_notes:
 - '"Ran the institute at numerous annual conventions" (no years): not recorded as Institute Director. Built pianos in Israel before emigrating.'
+photos:
+  portrait: {file: media/juhn-ernie/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/juhn-ernie/gallery-01.jpg, caption: "2000 Convention", focus: [50, 50]}
+  - {file: media/juhn-ernie/gallery-02.jpg, caption: "1999 Convention", focus: [50, 50]}
+  - {file: media/juhn-ernie/gallery-03.jpg, caption: "1999 Convention", focus: [50, 50]}
 ---
 
 ## Bios

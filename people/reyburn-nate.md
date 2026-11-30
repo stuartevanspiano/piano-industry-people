@@ -11,6 +11,11 @@ links:
 - {link: member of, to: ptg, note: RPT 2008, source: westpac-2011}
 editor_notes:
 - 'Makes the Reyburn CyberHammer and the PTG Golden Hammer award (from 2013, MRCO 2026).'
+photos:
+  portrait: {file: media/reyburn-nate/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/reyburn-nate/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/reyburn-nate/gallery-02.jpg, focus: [50, 50]}
 ---
 
 ## Bios

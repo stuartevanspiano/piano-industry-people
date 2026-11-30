@@ -17,6 +17,13 @@ links:
 - {link: member of, to: ptg, note: RPT, source: westpac-2011}
 editor_notes:
 - Primary Boston-area Steinway concert technician for the Steinway dealership (not named).
+photos:
+  portrait: {file: media/stein-israel/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/stein-israel/gallery-01.jpg, caption: "2014 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/stein-israel/gallery-02.jpg, caption: "2009 Convention", focus: [50, 50]}
+  - {file: media/stein-israel/gallery-03.jpg, caption: "2008 Presidential Citation", focus: [50, 50]}
+  - {file: media/stein-israel/gallery-04.jpg, focus: [50, 50]}
 ---
 
 ## Bios

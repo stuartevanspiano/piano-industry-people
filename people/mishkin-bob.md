@@ -9,6 +9,8 @@ service:
 - {year: 2003, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, source: award-lines}
 editor_notes:
 - 'No bio or roles in Notion: kept for the award line.'
+photos:
+  portrait: {file: media/mishkin-bob/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

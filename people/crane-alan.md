@@ -10,6 +10,12 @@ honors:
 links:
 - {link: held, to: certified-tuning-examiner, when: from 1987, source: scrc-2004}
 - {link: worked for, to: wichita-state-university, as: Technician, note: 'School of Music, full time', source: scrc-2004}
+photos:
+  portrait: {file: media/crane-alan/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/crane-alan/gallery-01.jpg, caption: "2017 Examiner of the Year", focus: [50, 50]}
+  - {file: media/crane-alan/gallery-02.jpg, caption: "2003 Examiner of the Year", focus: [50, 50]}
+  - {file: media/crane-alan/gallery-03.jpg, focus: [50, 50]}
 ---
 
 ## Bios

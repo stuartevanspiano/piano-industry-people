@@ -10,6 +10,8 @@ links:
 - {link: worked with, to: steinway-harry, note: His son, source: namm-steinway-harry}
 editor_notes:
 - First president of the NAMM Foundation's Museum of Making Music board (not a piano-trade office; not recorded).
+photos:
+  portrait: {file: media/steinway-henry/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

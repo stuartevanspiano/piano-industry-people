@@ -10,6 +10,8 @@ links:
 - {link: worked for, to: pianodisc, as: 'National Sales Rep for Mason & Hamlin', when: from 1996, source: namm-ramirez-cecil}
 editor_notes:
 - 'Worked in retail at the Music Box in Lodi, California, and later at a Sacramento-area piano store (not named); also a film composer.'
+photos:
+  portrait: {file: media/ramirez-cecil/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

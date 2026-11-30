@@ -17,6 +17,14 @@ links:
 editor_notes:
 - Started his own piano service business in 1979 (not named).
 - 'Initiated a Council delegate training program and got PTG to join the National Piano Foundation (PTJ June 1990): not recorded.'
+photos:
+  portrait: {file: media/dornfeld-bruce/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/dornfeld-bruce/gallery-01.jpg, focus: [50, 50]}
+  - {file: media/dornfeld-bruce/gallery-02.jpg, caption: "2017 PTG Foundation Award", focus: [50, 50]}
+  - {file: media/dornfeld-bruce/gallery-03.jpg, caption: "2013 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/dornfeld-bruce/gallery-04.jpg, caption: "2011 Convention", focus: [50, 50]}
+  - {file: media/dornfeld-bruce/gallery-05.jpg, focus: [50, 50]}
 ---
 
 ## Bios

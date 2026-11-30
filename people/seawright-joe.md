@@ -8,6 +8,8 @@ roles: [Manufacturer]
 country: USA
 links:
 - {link: worked for, to: baldwin, as: Piano designer and engineer, when: from early 1970s, note: 'Greenwood, Mississippi factory', source: namm-seawright-joe}
+photos:
+  portrait: {file: media/seawright-joe/portrait.jpg, focus: [50, 35]}
 ---
 
 ## Bios

@@ -19,6 +19,15 @@ links:
 - {link: member of, to: ptg, when: from 1975, note: 50-year pin in 2026, source: ptj-2026-10}
 editor_notes:
 - 'Founded Susan''s Circle, a women''s group within PTG.'
+photos:
+  portrait: {file: media/meekins-joyce/portrait.jpg, focus: [50, 35]}
+  gallery:
+  - {file: media/meekins-joyce/gallery-01.jpg, caption: "2026 Golden Hammer", focus: [50, 50]}
+  - {file: media/meekins-joyce/gallery-02.jpg, caption: "2024 PTG Hall of Fame", focus: [50, 50]}
+  - {file: media/meekins-joyce/gallery-03.jpg, caption: "2016 Member of Note", focus: [50, 50]}
+  - {file: media/meekins-joyce/gallery-04.jpg, caption: "2015 PTG Foundation Award", focus: [50, 50]}
+  - {file: media/meekins-joyce/gallery-05.jpg, focus: [50, 50]}
+  - {file: media/meekins-joyce/gallery-06.jpg, focus: [50, 50]}
 ---
 
 ## Bios
