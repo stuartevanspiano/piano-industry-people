@@ -10,23 +10,23 @@
 - {id: ptj-2024-10, title: "Piano Technicians Journal, October 2024", note: "Golden Hammer speech for Jack Stebbins, by Rick Baldassin"}
 - {id: ptj-2026-06, title: "Piano Technicians Journal, June 2026", note: "Obituary of Nick Gravagne, by Michael Spreeman"}
 - {id: scrc-2019, title: "SCRC 2019 biography", note: "Jack Stebbins; Wim Blees"}
-- {id: serc-2027, title: "SERC 2027 biography", note: "Jack Stebbins; George Buss; John Butler; Barbara Campbell; Dave Conte; Chuck Cook; Allan L. Gilreath"}
-- {id: westpac-2011, title: "WESTPAC 2011 biography", note: "Nick Gravagne; Rick Baldassin; Timothy Barnes; Christian Bolduc; Keith Bowman; Steve Brady; Jack Brand; Melanie Brooks; Chris Brown; Dave Carpenter; Michael Carraher; Jim Coleman Jr.; Debbie Cyr; Richard Davenport; Dale Erwin; Anne Garee; Horace Greeley"}
+- {id: serc-2027, title: "SERC 2027 biography", note: "Jack Stebbins; George Buss; John Butler; Barbara Campbell; Dave Conte; Chuck Cook; Allan L. Gilreath; Tobias Hamilton"}
+- {id: westpac-2011, title: "WESTPAC 2011 biography", note: "Nick Gravagne; Rick Baldassin; Timothy Barnes; Christian Bolduc; Keith Bowman; Steve Brady; Jack Brand; Melanie Brooks; Chris Brown; Dave Carpenter; Michael Carraher; Jim Coleman Jr.; Debbie Cyr; Richard Davenport; Dale Erwin; Anne Garee; Horace Greeley; Zhi Wei Huang"}
 - {id: award-lines, title: "PTG Website", note: "Plain award lines and photo captions from the original Notable People page. Per Stuart (11/29): Golden Hammer, Member of Note, Hall of Fame and Man of Note, Examiner of the Year and Jack Greenfield Award from 2006 on, and Presidential Citations from 2016 on, come from the PTG website"}
-- {id: westpac-2014, title: "WESTPAC 2014 biography", note: "Alexander Abel; Norbert Abel; Wim Blees; Mark Burgett; Bruce Clark; Peggy Gravagne"}
+- {id: westpac-2014, title: "WESTPAC 2014 biography", note: "Alexander Abel; Norbert Abel; Wim Blees; Mark Burgett; Bruce Clark; Peggy Gravagne; Jeff Hickey"}
 - {id: westpac-2015, title: "WESTPAC 2015 biography", note: "David Andersen; Sue Babcock; LaRoy Edwards; Ken Eschete"}
 - {id: namm-abel-norbert, title: "NAMM Oral History Interview, July 17, 2015", note: "Norbert Abel (namm.org)"}
 - {id: namm-adams-paul, title: "NAMM Oral History Interview, July 17, 2015", note: "Paul Adams (namm.org)"}
 - {id: namm-anderson-scott, title: "NAMM Oral History Interview, August 9, 2003", note: "Scott Anderson (namm.org)"}
 - {id: ptj-2005-12, title: "Piano Technicians Journal, December 2005", note: "James Arledge"}
-- {id: ptj-2009-05, title: "Piano Technicians Journal, May 2009", note: "Obituary of Durrell Armstrong"}
+- {id: ptj-2009-05, title: "Piano Technicians Journal, May 2009", note: "Obituary of Durrell Armstrong; Lois Heindselman"}
 - {id: ptj-2020-04, title: "Piano Technicians Journal, April 2020", note: "Obituary of Kenneth J. Amend, by Matt Hirschfelder"}
 - {id: ptj-2021-08, title: "Piano Technicians Journal, August 2021", note: "Jim Anderson"}
 - {id: ptj-2021-10, title: "Piano Technicians Journal, October 2021", note: "Obituary of David Andersen, by the family"}
 - {id: ptj-2022-02, title: "Piano Technicians Journal, February 2022", note: "Anne Acker"}
 - {id: scrc-2006, title: "SCRC 2006 biography", note: "James Arledge; Wally Brooks; David Campbell; Delwin D. “Del” Fandrich"}
 - {id: scrc-2010, title: "SCRC 2010 biography", note: "Paul Adams; Charles Ball; Keith Bowman; Chris Brown; Walt Connell; Dave Conte; Gerry Cousins"}
-- {id: mrco-2026, title: "MRCO 2026 biography", note: "Scott Andrews; Seymour Apregilio; Christian Bolduc; Ben Cross; Josi Davis; Debi Gould"}
+- {id: mrco-2026, title: "MRCO 2026 biography", note: "Scott Andrews; Seymour Apregilio; Christian Bolduc; Ben Cross; Josi Davis; Debi Gould; Marta Hansen"}
 - {id: steinway-auriti, title: "Steinway & Sons article", note: "I Build the World's Best Piano: Santé Auriti (steinway.com)"}
 - {id: arledge-website, title: "Arledge Music Wire website (pianostrings.com)", note: "About Arledge Music Wire; read 2026-11-25"}
 - {id: namm-baldassin-rick, title: "NAMM Oral History Interview, July 17, 2015", note: "Rick Baldassin (namm.org)"}
@@ -41,19 +41,19 @@
 - {id: ptj-1991-03, title: "Piano Technicians Journal, March 1991", note: "Meet Your Board Members: CERVP Richard Bittner, by Lisa Gray; eulogy for James H. Burton, by Jack Caskey"}
 - {id: ptj-2010-02, title: "Piano Technicians Journal, February 2010", note: "Obituary of Richard Bittinger"}
 - {id: ptj-2014-10, title: "Piano Technicians Journal, October 2014", note: "Golden Hammer remarks for Rick Baldassin, by Kent Swafford"}
-- {id: ptj-2017-01, title: "Piano Technicians Journal, January 2017", note: "Timothy Barnes"}
+- {id: ptj-2017-01, title: "Piano Technicians Journal, January 2017", note: "Timothy Barnes; David Hayes"}
 - {id: ptj-2020-10, title: "Piano Technicians Journal, October 2020", note: "Longtime PTG Member Recognized: David Betts"}
 - {id: ptj-2023-02, title: "Piano Technicians Journal, February 2023", note: "Obituary of David Betts, from North Bennet Street School"}
 - {id: nbss-2023, title: "North Bennet Street School website, 2023", note: "Obituary of David Charles Betts"}
 - {id: scrc-2016, title: "SCRC 2016 biography", note: "Timothy Barnes; David Brown; Gary Bruce"}
 - {id: europiano-2027, title: "Europiano 2027 biography", note: "Jaume Barmona; Leonard Colom; Paul Corbin; Wim Feldhaus"}
 - {id: editor-2026-11-28, title: "Editor (Sean), November 28, 2026", note: "Birmingham Steinway purchase 1985; Baldassin Burton Award 2007"}
-- {id: scrc-2025, title: "SCRC 2025 biography", note: "Wim Blees; Kenny Brown; Jim Geiger"}
-- {id: scrc-2022, title: "SCRC 2022 biography", note: "Melanie Brooks"}
+- {id: scrc-2025, title: "SCRC 2025 biography", note: "Wim Blees; Kenny Brown; Jim Geiger; Zackery Hardy"}
+- {id: scrc-2022, title: "SCRC 2022 biography", note: "Melanie Brooks; Kelly Hollifield"}
 - {id: westpac-2012, title: "WESTPAC 2012 biography", note: "André Bolduc; Bill Brandom; Jim Busby; Alan Eder; Rick Florence; Ward Guthrie"}
 - {id: westpac-2013, title: "WESTPAC 2013 biography", note: "Bill Brandom; Wally Brooks; Jim Coleman Sr.; David P. Durben"}
 - {id: ptj-1985-03, title: "Piano Technicians Journal, March 1985", note: "Bill Brandom Named Yamaha Service Manager"}
-- {id: ptj-1990-05, title: "Piano Technicians Journal, May 1990", note: "Meet Your Board Members: Steve Brady"}
+- {id: ptj-1990-05, title: "Piano Technicians Journal, May 1990", note: "Meet Your Board Members: Steve Brady; Achielle Hamilton; Fern L. Henry"}
 - {id: ptj-1990-06, title: "Piano Technicians Journal, June 1990", note: "Meet Your Board Members: Danny Boone; Bruce Dornfeld"}
 - {id: ptj-1994-12, title: "Piano Technicians Journal, December 1994", note: "Obituary of Danny Boone, by Randy Potter"}
 - {id: ptj-2006-09, title: "Piano Technicians Journal, September 2006", note: "Upon Receiving the Golden Hammer: Vivian and Wally Brooks"}
@@ -91,7 +91,7 @@
 - {id: ptj-2025-08, title: "Piano Technicians Journal, August 2025", note: "Jason Cassel"}
 - {id: ptj-1993-08, title: "Piano Technicians Journal, August 1993", note: "Ray Chandler"}
 - {id: ptj-1984-07, title: "Piano Technicians Journal, July 1984", note: "Ray Chandler"}
-- {id: ptj-2022-09, title: "Piano Technicians Journal, September 2022", note: "Gay Chastain"}
+- {id: ptj-2022-09, title: "Piano Technicians Journal, September 2022", note: "Gay Chastain; Glen Hart"}
 - {id: ptj-2012-01, title: "Piano Technicians Journal, January 2012", note: "Thomas Cobble"}
 - {id: ptj-2024-01, title: "Piano Technicians Journal, January 2024", note: "Steve Cohen"}
 - {id: ptj-2023-10, title: "Piano Technicians Journal, October 2023", note: "Steve Cohen; Delwin D. “Del” Fandrich; Larry Fine"}
@@ -114,8 +114,8 @@
 - {id: cyr-website, title: "Website bio", note: "Debbie Cyr (site not named in Notion)"}
 - {id: other-corey-bud, title: "Biography labelled \"Other\" in Notion", note: "Bud Corey"}
 - {id: ptj-2022-01, title: "Piano Technicians Journal, January 2022", note: "Wilbur Daniels"}
-- {id: ptj-2022-10, title: "Piano Technicians Journal, October 2022", note: "Richard Davenport"}
-- {id: ptj-1958-01, title: "Piano Technicians Journal, January 1958", note: "F. Kelso Davis; Hannah Grover"}
+- {id: ptj-2022-10, title: "Piano Technicians Journal, October 2022", note: "Richard Davenport; Bob Hohf"}
+- {id: ptj-1958-01, title: "Piano Technicians Journal, January 1958", note: "F. Kelso Davis; Hannah Grover; Leslie Hoskins"}
 - {id: namm-dawe-steve, title: "NAMM Oral History Interview, September 26, 2021", note: "Steve Dawe (namm.org)"}
 - {id: namm-de-forest-edith, title: "NAMM Oral History Interview, March 24, 2009", note: "Edith De Forest (namm.org)"}
 - {id: ptj-1990-08, title: "Piano Technicians Journal, August 1990", note: "George Defebaugh"}
@@ -133,7 +133,7 @@
 - {id: ptj-2012-08, title: "Piano Technicians Journal, August 2012", note: "Wendell Eaton"}
 - {id: ptj-1999-09, title: "Piano Technicians Journal, September 1999", note: "LaRoy Edwards; Jimmy Gold"}
 - {id: ptj-2022-11, title: "Piano Technicians Journal, November 2022", note: "LaRoy Edwards"}
-- {id: aptta-2027, title: "APTTA 2027 biography", note: "Nathan Ehresman; Phil C. Glenn"}
+- {id: aptta-2027, title: "APTTA 2027 biography", note: "Nathan Ehresman; Phil C. Glenn; Kevin Hanna; Wytze Hoekstra"}
 - {id: ptj-2018-04, title: "Piano Technicians Journal, April 2018", note: "James Ellis"}
 - {id: intro-ellison-ryan, title: "Introduction line in Notion", note: "Ryan Ellison"}
 - {id: scrc-2014, title: "SCRC 2014 biography", note: "Joshua Ello"}
@@ -152,7 +152,7 @@
 - {id: namm-faust-sara, title: "NAMM Oral History Interview, March 17, 2016", note: "Sara Faust (namm.org)"}
 - {id: namm-fazioli-paolo, title: "NAMM Oral History Interview, January 20, 2007", note: "Paolo Fazioli (namm.org)"}
 - {id: ptj-2023-12, title: "Piano Technicians Journal, December 2023", note: "Ann Fell"}
-- {id: ptj-1982-04, title: "Piano Technicians Journal, April 1982", note: "Richard A. Flegle Sr."}
+- {id: ptj-1982-04, title: "Piano Technicians Journal, April 1982", note: "Richard A. Flegle Sr.; Marshall B. Hawkins"}
 - {id: ptj-1993-12, title: "Piano Technicians Journal, December 1993", note: "Donn G. Foli"}
 - {id: ptj-2001-02, title: "Piano Technicians Journal, February 2001", note: "Allen Foote"}
 - {id: namm-forbes-french-ii, title: "NAMM Oral History Interview, March 26, 2003", note: "French Forbes II (namm.org)"}
@@ -160,7 +160,7 @@
 - {id: ptj-1975-06, title: "Piano Technicians Journal, June 1975", note: "Warren Forgey"}
 - {id: namm-forrest-kayoko, title: "NAMM Oral History Interview, August 6, 2022", note: "Kayoko Forrest (namm.org)"}
 - {id: ptj-2004-05, title: "Piano Technicians Journal, May 2004", note: "Dan Franklin"}
-- {id: ptj-2016-01, title: "Piano Technicians Journal, January 2016", note: "Richard “Dick” Frederick"}
+- {id: ptj-2016-01, title: "Piano Technicians Journal, January 2016", note: "Richard “Dick” Frederick; Francis Patrick “Frank” Hennessy"}
 - {id: ptj-1959-04, title: "Piano Technicians Journal, April 1959", note: "Francis X. Friedel"}
 - {id: ptj-1997-07, title: "Piano Technicians Journal, July 1997", note: "Emil Fries"}
 - {id: ptj-1997-10, title: "Piano Technicians Journal, October 1997", note: "Emil Fries"}
@@ -173,8 +173,8 @@
 - {id: ptj-2023-08, title: "Piano Technicians Journal, August 2023", note: "Joe Garrett"}
 - {id: ptj-1961-03, title: "Piano Technicians Journal, March 1961", note: "Percival Gatz"}
 - {id: ptj-1958-08, title: "Piano Technicians Journal, August 1958", note: "Henry J. Gearman"}
-- {id: ptj-2003-03, title: "Piano Technicians Journal, March 2003", note: "Cliff Geers (as labelled; obituary for a death in 2006)"}
-- {id: scrc-2012, title: "SCRC 2012 biography", note: "Jim Geiger"}
+- {id: ptj-2003-03, title: "Piano Technicians Journal, March 2003", note: "Cliff Geers (as labelled; obituary for a death in 2006); Newton Hunt"}
+- {id: scrc-2012, title: "SCRC 2012 biography", note: "Jim Geiger; Claude Harding"}
 - {id: namm-geiger-vic, title: "NAMM Oral History Interview, March 20, 2017", note: "Vic Geiger (namm.org)"}
 - {id: ptj-1998-08, title: "Piano Technicians Journal, August 1998", note: "Ulrich Gerhartz"}
 - {id: namm-gertz-wilhelm, title: "NAMM Oral History Interview, September 13, 2005", note: "Wilhelm Gertz (namm.org)"}
@@ -197,3 +197,28 @@
 - {id: ptj-2021-05, title: "Piano Technicians Journal, May 2021", note: "Mark Greisen"}
 - {id: namm-grimes-gary, title: "NAMM Oral History Interview, February 5, 2004", note: "Gary Grimes (namm.org)"}
 - {id: namm-grubmuller-sabine, title: "NAMM Oral History Interview, January 25, 2019", note: "Sabine Grubmüller (namm.org)"}
+- {id: namm-hanson-george, title: "NAMM Oral History Interview, April 24, 2008", note: "George Hanson (namm.org)"}
+- {id: ptj-1993-11, title: "Piano Technicians Journal, November 1993", note: "Keith Hardesty"}
+- {id: ptj-2005-03, title: "Piano Technicians Journal, March 2005", note: "Clayton Harmon"}
+- {id: ptj-1993-01, title: "Piano Technicians Journal, January 1993", note: "Wendell D. Hart"}
+- {id: ptj-2003-08, title: "Piano Technicians Journal, August 2003", note: "Richard Hassig"}
+- {id: ptj-2025-11, title: "Piano Technicians Journal, November 2025", note: "Marshall B. Hawkins"}
+- {id: ptj-1973-11, title: "Piano Technicians Journal, November 1973", note: "Robert “Bob” Hayward"}
+- {id: namm-heller-bob, title: "NAMM Oral History Interview, June 25, 2008", note: "Bob Heller (namm.org)"}
+- {id: namm-heller-henry, title: "NAMM Oral History Interview, March 25, 2004", note: "Henry Heller (namm.org)"}
+- {id: ptj-2024-12, title: "Piano Technicians Journal, December 2024", note: "Fern L. Henry"}
+- {id: ptj-1978-09, title: "Piano Technicians Journal, September 1978", note: "Jack Hoffman"}
+- {id: obit-hong-yat-lam, title: "Obituary (in Notion)", note: "Yat-Lam Hong"}
+- {id: wmu-2011-hong-yat-lam, title: "Western Michigan University, Pitch Perfect Magazine, 2011", note: "Yat-Lam Hong: Hall of Fame feature"}
+- {id: ptj-2008-09, title: "Piano Technicians Journal, September 2008", note: "Margaret F. Hood"}
+- {id: ptj-2020-06, title: "Piano Technicians Journal, June 2020", note: "Raymond Alfred “Ray” Hopland"}
+- {id: ptj-2019-01, title: "Piano Technicians Journal, January 2019", note: "Steve Hornbeck"}
+- {id: ptj-1979-07, title: "Piano Technicians Journal, July 1979", note: "Leslie Hoskins"}
+- {id: namm-howard-glenn, title: "NAMM Oral History Interview, December 7, 2006", note: "Glenn Howard (namm.org)"}
+- {id: ptj-1958-04, title: "Piano Technicians Journal, April 1958", note: "Alfred H. Howe"}
+- {id: ptj-1982-01, title: "Piano Technicians Journal, January 1982", note: "Charles P. Huether"}
+- {id: ptj-2022-07, title: "Piano Technicians Journal, July 2022", note: "David Hughes"}
+- {id: ptj-1969-03, title: "Piano Technicians Journal, March 1969", note: "Harry W. Hughes"}
+- {id: obit-hulme-greg, title: "Obituary (in Notion)", note: "Greg Hulme"}
+- {id: ptj-2020-01, title: "Piano Technicians Journal, January 2020", note: "Greg Hulme"}
+- {id: namm-hut-lucien, title: "NAMM Oral History Interview, July 15, 2012", note: "Lucien Hut (namm.org)"}
