@@ -1,0 +1,26 @@
+---
+name: Rick Florence
+sort: Florence, Rick
+initials: RF
+roles: [Technician]
+country: USA
+service:
+- {year: 2006, type: Institute Director, title: Institute Director, position: national-institute-director, note: Rochester, source: award-lines}
+links:
+- {link: member of, to: ptg, when: from 1986, source: westpac-2012}
+- {link: held, to: assistant-institute-director, when: 2003 to 2005, source: westpac-2012}
+- {link: held, to: state-seminar-director, when: '1991', note: Utah State Seminar, source: westpac-2012}
+- {link: held, to: state-seminar-director, when: 1994 to 2001, note: Arizona State Seminar, source: westpac-2012}
+- {link: worked for, to: arizona-state-university, as: Senior Piano Technician, note: 19 years as of 2012, source: westpac-2012}
+editor_notes:
+- Apprenticed in his grandfather Carl Swendsen's shop in Calgary (no page for him); training with Terry Nimi at Yamaha.
+- 'Institute Director 2006: award line and WESTPAC 2012 agree.'
+---
+
+## Bios
+
+### WESTPAC 2012
+
+Rick is a third generation piano technician, having apprenticed in his grandfather’s (Carl Swendsen) shop in Calgary, Canada. He has since received training at Yamaha USA (Disklavier, Little Red School House, and advanced training with Terry Nimi), and factory training at Steinway, Schimmel and Bösendorfer. Rick is the Senior Piano Technician at Arizona State University. In his 19 years as ASU, Rick has prepared pianos for over 4700 concerts, collaborating with students, faculty, and some of the great musicians of our time. Rick joined PTG in 1986 and his service includes local offices, Director of the Utah State Seminar (1991), Director of the Arizona State Seminar (1994-2001), Assistant Institute Director (2003-2005) and Institute Director (Rochester, 2006).
+
+## Links
