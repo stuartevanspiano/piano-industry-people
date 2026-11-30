@@ -1,7 +1,7 @@
 ---
 name: D. W. Caffey
 sort: Caffey, D. W.
-initials: D.
+initials: DC
 born: 1925
 died: 2015
 roles: [Educator, Technician]

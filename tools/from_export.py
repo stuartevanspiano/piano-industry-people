@@ -63,9 +63,14 @@ def display_name(heading):
     return f'{first} {last}{suffix}', heading
 
 
-def initials(name):
-    parts = [w for w in re.sub(r'[“”"]', '', name).split() if w[0].isalpha() and w[0].isupper() and not w.endswith('.') or len(w) > 2]
-    return (parts[0][0] + parts[-1][0]).upper() if len(parts) > 1 else name[:2].upper()
+def initials(name, sort=None):
+    """First letter of the called name (a nickname in quotes, else the first word that is not an initial) + the surname's first letter."""
+    m = re.search(r'[“"](.+?)[”"]', name)
+    words = [w for w in name.split() if w.rstrip('.') not in ('Dr', 'Rev', 'Mr', 'Mrs')]
+    non = [w for w in words if not re.fullmatch(r'[A-Z]\.?', w)]
+    first = m.group(1) if m else (non[0] if non else words[0])
+    last = sort.split(',')[0].strip() if sort else [w for w in words if w.rstrip('.') not in ('Jr', 'Sr', 'II', 'III')][-1]
+    return (first[0] + last[0]).upper()
 
 
 def award_rows(s):
@@ -123,7 +128,7 @@ def main():
         if f.exists() and not force and 'stub: true' not in f.read_text():
             print('SKIP (exists):', pid); continue
         roles = [r.strip() for r in props.get('Roles', '').split(',') if r.strip() in WORK]
-        fm = [f'name: {disp}', f'sort: {sort}', f'initials: {initials(disp)}']
+        fm = [f'name: {disp}', f'sort: {sort}', f'initials: {initials(disp, sort)}']
         for k in ('Born', 'Died'):
             if props.get(k): fm.append(f'{k.lower()}: {int(float(props[k]))}')
         fm.append('roles: [' + ', '.join(roles) + ']')

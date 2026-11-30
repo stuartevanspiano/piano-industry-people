@@ -1,7 +1,7 @@
 ---
 name: Jim Coleman Sr.
 sort: Coleman, Jim Sr.
-initials: JS
+initials: JC
 born: 1925
 died: 2024
 roles: [Educator, Manufacturer, Technician]

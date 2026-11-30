@@ -1,7 +1,7 @@
 ---
 name: Edwin M. “Ted” Good
 sort: Good, Edwin M. “Ted”
-initials: EG
+initials: TG
 born: 1928
 died: 2014
 died_on: {date: '2014-09-12', source: ptj-2015-02}

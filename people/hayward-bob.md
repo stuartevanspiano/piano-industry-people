@@ -1,7 +1,7 @@
 ---
 name: Robert “Bob” Hayward
 sort: Hayward, Robert “Bob”
-initials: RH
+initials: BH
 died: 1973
 died_on: {date: '1973-09-30', source: ptj-1973-11}
 roles: [Author, Educator]

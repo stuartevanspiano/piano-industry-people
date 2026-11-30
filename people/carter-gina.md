@@ -1,7 +1,7 @@
 ---
 name: Eugenia Jones “Gina” Carter
 sort: Carter, Eugenia Jones “Gina”
-initials: EC
+initials: GC
 born: 1942
 died: 2004
 died_on: {date: '2004-02-04', source: ptj-2004-04}

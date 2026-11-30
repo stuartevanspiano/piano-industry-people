@@ -1,7 +1,7 @@
 ---
 name: Edith De Forest
 sort: De Forest, Edith
-initials: EF
+initials: ED
 born: 1915
 died: 2010
 roles: [Manufacturer]

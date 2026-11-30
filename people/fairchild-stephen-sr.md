@@ -1,7 +1,7 @@
 ---
 name: Stephen Fairchild Sr.
 sort: Fairchild, Stephen Sr.
-initials: SS
+initials: SF
 born: 1932
 died: 2006
 died_on: {date: '2006-03-07', source: ptj-2006-07}

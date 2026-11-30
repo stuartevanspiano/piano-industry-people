@@ -1,7 +1,7 @@
 ---
 name: Robert E. Johnson Sr.
 sort: Johnson, Robert E. Sr.
-initials: RS
+initials: RJ
 born: 1890
 died: 1973
 died_on: {date: '1973-12-04', source: ptj-1974-02}

@@ -1,0 +1,4 @@
+---
+name: Gulbransen
+kind: Company
+---
