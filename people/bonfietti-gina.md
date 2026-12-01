@@ -13,6 +13,7 @@ timeline:
 - {year: 1990, text: Becomes a full-time technician, source: ptj-2023-06}
 editor_notes:
 - 'NERVP: the award line has no year; the June 2023 bio says she is "currently" Northeast RVP, so 2023 is used (rule for current offices).'
+- 'PTJ board lists give Northeast Regional Vice President 2022–2024; the existing row (2023, ptj-2023-06) was kept. Please check.'
 photos:
   portrait: {file: media/bonfietti-gina/portrait.jpg, focus: [50, 35]}
   gallery:

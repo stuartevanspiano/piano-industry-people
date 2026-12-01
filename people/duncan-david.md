@@ -12,6 +12,7 @@ links:
 - {link: trained under, to: willis-aubrey, note: Correspondence course, source: ptj-1996-04}
 editor_notes:
 - 'Former client: the University of North Carolina School of Music in Greensboro (not recorded).'
+- 'PTJ board lists give Southeast Regional Vice President 1995–1996; the existing row (1996, ptj-1996-04) was kept. Please check.'
 ---
 
 ## Bios

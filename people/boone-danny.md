@@ -37,6 +37,7 @@ editor_notes:
 - 'Minister of music in Baptist churches for 22 years (PTJ 1994) or 20 years (PTJ 1990): not piano work, no link.'
 - 'Compiled the Journal''s 1989 Annual Index and 1984 to 1989 Cumulative Index; was working on an 11-year index. Left in the bios.'
 - 'Became a Registered Tuner-Technician in 1968: a credential, not recorded (like RPT).'
+- 'PTJ board lists give South Central Regional Vice President 1988–1991; the existing row (1988 to 1990, ptj-1994-12) was kept. Please check.'
 photos:
   portrait: {file: media/boone-danny/portrait.jpg, focus: [50, 35]}
 ---

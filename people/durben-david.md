@@ -5,9 +5,9 @@ initials: DD
 roles: [Educator, Technician]
 country: USA
 service:
-- {year: 1994, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 1994 to 1996, source: award-lines}
-- {year: 1996, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1996 to 1998, source: award-lines}
-- {year: 1998, type: PTG President, title: 'PTG President, 1998 to 2000', position: ptg-president, when: 1998 to 2000, source: award-lines}
+- {year: 1994, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 1994 to 1996, source: ptj-board-lists}
+- {year: 1996, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1996 to 1998, source: ptj-board-lists}
+- {year: 1998, type: PTG President, title: 'PTG President, 1998 to 2000', position: ptg-president, when: 1998 to 2000, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, note: Joined more than 17 years before 1996, source: ptj-1996-05}
 - {link: member of, to: minnkota-chapter, source: ptj-1996-05}

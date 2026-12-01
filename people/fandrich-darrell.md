@@ -6,6 +6,8 @@ born: 1942
 died: 2019
 roles: [Author, Concert Technician, Educator, Manufacturer, Technician]
 country: USA
+service:
+- {year: 1976, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1976 to 1978, source: ptj-board-lists}
 links:
 - {link: studied at, to: mcphail-center-for-the-arts, note: 'Trained at the McPhail School of Music in Minneapolis, from age 16', source: ptj-2019-11}
 - {link: worked for, to: steinway, as: Concert technician, when: from 1966, note: '22 years; Portland, OR, then Seattle from 1972', source: ptj-2019-11}

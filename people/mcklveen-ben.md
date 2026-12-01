@@ -13,6 +13,7 @@ honors:
 - {year: 1997, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 2011, type: Other, title: Special Award for service to PTG's visually impaired members, award: visually-impaired-service-award, source: award-lines}
 service:
+- {year: 1958, type: PTG Board, title: Central Regional Vice President, position: ptg-regional-vice-president, org: central-region, when: 1958 to 1958, source: ptj-board-lists}
 - {year: 1982, type: Institute Director, title: Institute Director, position: national-institute-director, note: Directed five institutes from 1982 (years not given), source: ptj-2011-11}
 links:
 - {link: studied at, to: cincinnati-conservatory-of-music, when: 1948 to 1949, source: ptj-2011-11}

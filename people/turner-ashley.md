@@ -6,6 +6,8 @@ roles: [Technician]
 country: USA
 honors:
 - {year: 2021, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
+service:
+- {year: 2021, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 2021 to 2024, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, note: RPT, source: mrco-2026}
 editor_notes:

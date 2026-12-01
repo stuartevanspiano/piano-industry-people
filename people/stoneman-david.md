@@ -5,6 +5,9 @@ initials: DS
 roles: [Technician]
 country: USA
 service:
+- {year: 2019, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 2019 to 2021, source: ptj-board-lists}
+- {year: 2021, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 2021 to 2023, source: ptj-board-lists}
+- {year: 2023, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2023 to 2025, source: ptj-board-lists}
 - {year: 2026, type: PTG President, title: PTG President, position: ptg-president, source: award-lines}
 - {type: PTG Board, title: PTG Board of Directors, position: ptg-board-member, note: Before his election as president (2025), source: ptj-2025-10}
 links:
@@ -16,6 +19,8 @@ links:
 - {link: worked with, to: edwards-laroy, note: Taught at his first regional convention, source: ptj-2025-10}
 - {link: studied at, to: university-of-southern-california, note: Master's in vocal performance, source: ptj-2025-10}
 - {link: worked with, to: andersen-david, note: Presented at his first chapter meeting, source: ptj-2025-10}
+editor_notes:
+- 'PTJ board lists give President, 2025 to 2026 2025–2026; the existing row (2026, award-lines) was kept. Please check.'
 photos:
   portrait: {file: media/stoneman-david/portrait.jpg, focus: [50, 35]}
   gallery:

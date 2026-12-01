@@ -10,8 +10,11 @@ honors:
 service:
 - {year: 2003, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, source: award-lines}
 - {year: 2012, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, source: award-lines}
+- {year: 2015, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 2015 to 2018, source: ptj-board-lists}
 editor_notes:
 - 'Western RVP has two award lines (2003, 2012). Presidential Citation 2003 is before 2016, so not from the PTG website list.'
+- 'PTJ board lists give Western Regional Vice President 1999–2003; the existing row (2003, award-lines) was kept. Please check.'
+- 'PTJ board lists give Western Regional Vice President 2009–2015; the existing row (2003, award-lines) was kept. Please check.'
 photos:
   portrait: {file: media/messerly-larry/portrait.jpg, focus: [50, 35]}
   gallery:

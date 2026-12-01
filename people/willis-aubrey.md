@@ -10,6 +10,7 @@ honors:
 - {year: 1969, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 - {year: 1976, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
+- {year: 1965, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1965 to 1966, source: ptj-board-lists}
 - {type: Other, title: International Field Secretary, position: international-field-secretary, note: Traveled all 50 states and Canada, source: ptj-1981-04}
 links:
 - {link: worked with, to: cunningham, note: Wrote a tribute, source: ptj-1981-04}

@@ -16,6 +16,7 @@ links:
 editor_notes:
 - 'Born 1925 in Toledo, Ohio (PTJ April 1982); Notion has no Born year.'
 - 'Tuned for the Minneapolis Baldwin dealer in the early 1960s (not named), then self-employed.'
+- 'PTJ board lists give Central West Regional Vice President 1981–1984; the existing row (1982, ptj-1982-04) was kept. Please check.'
 photos:
   portrait: {file: media/flegle-richard-sr/portrait.jpg, focus: [50, 35]}
 ---

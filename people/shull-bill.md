@@ -3,6 +3,8 @@ name: Bill Shull
 sort: Shull, Bill
 initials: BS
 roles: []
+service:
+- {year: 2007, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 2007 to 2009, source: ptj-board-lists}
 editor_notes:
 - 'No bio, awards or roles in Notion.'
 photos:

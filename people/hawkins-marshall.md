@@ -11,9 +11,10 @@ honors:
 - {year: 1991, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 1996, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1981, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, note: '"Last year" elected, per PTJ April 1982; the award line has no year', source: ptj-1982-04}
-- {year: 1986, type: PTG President, title: 'PTG President, 1986 to 1988', position: ptg-president, when: 1986 to 1988, source: award-lines}
-- {year: 1996, type: PTG President, title: 'PTG President, 1996 to 1998', position: ptg-president, when: 1996 to 1998, source: award-lines}
+- {year: 1981, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1981 to 1984, source: ptj-board-lists, note: '"Last year" elected, per PTJ April 1982; the award line has no year'}
+- {year: 1984, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1984 to 1986, source: ptj-board-lists}
+- {year: 1986, type: PTG President, title: 'PTG President, 1986 to 1988', position: ptg-president, when: 1986 to 1988, source: ptj-board-lists}
+- {year: 1996, type: PTG President, title: 'PTG President, 1996 to 1998', position: ptg-president, when: 1996 to 1998, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, source: ptj-2025-11}
 - {link: member of, to: washington-dc-chapter, source: ptj-2025-11}

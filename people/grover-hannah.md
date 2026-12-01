@@ -7,6 +7,8 @@ country: USA
 honors:
 - {year: 1974, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 1983, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
+service:
+- {year: 1965, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 1965 to 1969, source: ptj-board-lists}
 links:
 - {link: member of, to: boston-chapter, source: ptj-1958-01}
 editor_notes:

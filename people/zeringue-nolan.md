@@ -12,10 +12,10 @@ honors:
 - {year: 2005, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 - {year: 2017, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award, source: award-lines}
 service:
-- {year: 1984, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 1984 to 1988, source: award-lines}
-- {year: 1988, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1988 to 1990, source: award-lines}
-- {year: 1990, type: PTG President, title: 'PTG President, 1990 to 1992', position: ptg-president, when: 1990 to 1992, source: award-lines}
-- {year: 2001, type: PTG President, title: 'PTG President, 2001 to 2003', position: ptg-president, when: 2001 to 2003, source: award-lines}
+- {year: 1984, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 1984 to 1988, note: Confirmed Oct 1984, source: ptj-board-lists}
+- {year: 1988, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1988 to 1990, source: ptj-board-lists}
+- {year: 1990, type: PTG President, title: 'PTG President, 1990 to 1992', position: ptg-president, when: 1990 to 1992, source: ptj-board-lists}
+- {year: 2001, type: PTG President, title: 'PTG President, 2001 to 2003', position: ptg-president, when: 2001 to 2003, source: ptj-board-lists}
 - {type: Other, title: IAPBT President, position: iapbt-president, note: In 2005, source: ptj-2005-09}
 - {type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation-director, source: ptj-2005-09}
 - {type: PTG Foundation, title: PTG Foundation Director Emeritus, position: ptg-foundation-director, source: ptj-2022-12}

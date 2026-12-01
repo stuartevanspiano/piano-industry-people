@@ -7,7 +7,7 @@ died_on: {date: '1981-01-24', source: ptj-1981-04}
 roles: [Technician]
 country: USA
 service:
-- {year: 1974, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1974 to 1975, source: award-lines}
+- {year: 1974, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1974 to 1975, source: ptj-board-lists}
 links:
 - {link: member of, to: aspt, source: ptj-1981-04}
 - {link: member of, to: ptg, when: from 1966, source: ptj-1981-04}

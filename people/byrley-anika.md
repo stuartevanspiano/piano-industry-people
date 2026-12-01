@@ -5,7 +5,7 @@ initials: AB
 roles: [Technician]
 country: USA
 service:
-- {year: 2025, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: from 2025, source: award-lines}
+- {year: 2025, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 2025 to 2026, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, source: ptj-2018-10}
 editor_notes:

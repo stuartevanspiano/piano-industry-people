@@ -5,7 +5,7 @@ initials: LK
 roles: [Technician]
 country: USA
 service:
-- {year: 1995, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, source: award-lines}
+- {year: 1995, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1995 to 1997, source: ptj-board-lists}
 links:
 - {link: worked for, to: a-joyful-sound, source: ptj-1996-02}
 - {link: trained under, to: tremper-fred, note: 'Tuning class, April to September 1985', source: ptj-1996-02}

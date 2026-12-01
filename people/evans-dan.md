@@ -17,6 +17,7 @@ links:
 editor_notes:
 - 'The obituary (died April 13, 2000) is labelled "PTJ June 2006".'
 - Born Daniel Albert Blankenhorn; the family took his mother's maiden name.
+- 'PTJ board lists give Western Regional Vice President 1979–1983; the existing row (1982, ptj-1982-02) was kept. Please check.'
 photos:
   portrait: {file: media/evans-dan/portrait.jpg, focus: [50, 35]}
 ---

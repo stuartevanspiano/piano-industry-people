@@ -12,8 +12,9 @@ honors:
 - {year: 2002, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: ptj-2014-11}
 - {year: 2003, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: ptj-2014-11}
 service:
-- {year: 1978, type: PTG Board, title: Western Region Vice President, position: ptg-regional-vice-president, org: western-region, when: from June 1978, source: ptj-1981-10}
-- {year: 1981, type: PTG President, title: 'PTG President, 1981 to 1982', position: ptg-president, when: 1981 to 1982, source: ptj-2014-11, note: The bio gives 1981; the end year comes from the existing award line.}
+- {year: 1978, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1978 to 1979, source: ptj-board-lists}
+- {year: 1979, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1979 to 1981, source: ptj-board-lists}
+- {year: 1981, type: PTG President, title: 'PTG President, 1981 to 1982', position: ptg-president, when: 1981 to 1982, source: ptj-board-lists}
 facts:
 - Earned a Bronze Star in World War II, later graduated from Berkeley Baptist Divinity School (1951) and became a minister.
 - Elected Western Region vice president in June 1978, and PTG president in 1981.

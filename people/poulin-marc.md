@@ -9,8 +9,10 @@ honors:
 - {year: 2014, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
 - {year: 2011, type: Institute Director, title: Institute Director, position: national-institute-director, source: award-lines}
-- {year: 2015, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, source: award-lines}
-- {year: 2021, type: PTG President, title: 'PTG President, 2021 to 2023', position: ptg-president, when: 2021 to 2023, source: award-lines}
+- {year: 2015, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 2015 to 2017, source: ptj-board-lists}
+- {year: 2017, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 2017 to 2019, source: ptj-board-lists}
+- {year: 2019, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2019 to 2021, source: ptj-board-lists}
+- {year: 2021, type: PTG President, title: 'PTG President, 2021 to 2023', position: ptg-president, when: 2021 to 2023, source: ptj-board-lists}
 links:
 - {link: studied at, to: north-bennet-street-school, source: ptj-2021-08}
 - {link: member of, to: ptg, when: from 1996, source: ptj-2021-08}

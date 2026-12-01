@@ -8,8 +8,8 @@ died_on: {date: '1969-10-31', source: ptj-1970-01}
 roles: [Technician]
 country: USA
 service:
-- {type: PTG Board, title: PTG Recording Secretary, position: ptg-recording-secretary, source: ptj-1970-01}
-- {type: PTG Board, title: PTG Vice President, position: ptg-vice-president, note: In office at his death, source: ptj-1970-01}
+- {year: 1966, type: PTG Board, title: PTG Recording Secretary, position: ptg-recording-secretary, when: 1966 to 1968, source: ptj-board-lists}
+- {year: 1968, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1968 to 1970, source: ptj-board-lists, note: In office at his death}
 links:
 - {link: member of, to: los-angeles-chapter, source: ptj-1970-01}
 - {link: held, to: chapter-president, at: los-angeles-chapter, source: ptj-1970-01}

@@ -18,6 +18,7 @@ links:
 - {link: held, to: council-delegate, source: mrco-2026}
 editor_notes:
 - Regional Vice President for 5 years (MRCO 2026); the award line gives 2013.
+- 'PTJ board lists give Central West Regional Vice President 2012–2017; the existing row (2013, award-lines) was kept. Please check.'
 photos:
   portrait: {file: media/powell-malinda/portrait.jpg, focus: [50, 35]}
   gallery:

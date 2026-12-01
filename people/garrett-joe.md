@@ -16,6 +16,7 @@ links:
 editor_notes:
 - Also served on the hearing concerns and membership application review committees.
 - 'Portland Chapter''s Emil B. Fries Award of Merit: chapter-level, not recorded. No death date in the August 2023 obituary.'
+- 'PTJ board lists give Pacific Northwest Regional Vice President 2005–2007; the existing row (2006, award-lines) was kept. Please check.'
 photos:
   portrait: {file: media/garrett-joe/portrait.jpg, focus: [50, 35]}
   gallery:

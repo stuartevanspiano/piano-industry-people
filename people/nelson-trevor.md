@@ -13,6 +13,7 @@ links:
 - {link: studied at, to: bosendorfer, note: 'Several times, Vienna', source: scrc-2012}
 editor_notes:
 - Institute Director for the Central West Regional Convention (not a national office). University technician for 12 years (not named).
+- 'PTJ board lists give Central West Regional Vice President 2007–2012; the existing row (2011, award-lines) was kept. Please check.'
 photos:
   portrait: {file: media/nelson-trevor/portrait.jpg, focus: [50, 35]}
 ---

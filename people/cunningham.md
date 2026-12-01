@@ -14,7 +14,7 @@ honors:
 service:
 - {year: 1966, type: PTG Board, title: Southwest Regional Vice President, position: ptg-regional-vice-president, org: southwest-region, when: 1966 to 1969, approx: true, source: ptj-1998-02, note: Worked out from "two years later" (after joining in 1964) and "SWRVP ... for three years" (to November 1969).}
 - {year: 1969, type: PTG Board, title: Vice President, position: ptg-vice-president, when: '1969', source: ptj-1998-02}
-- {year: 1970, type: PTG President, title: 'PTG President, 1970 to 1972', position: ptg-president, when: 1970 to 1972, source: ptj-1998-02}
+- {year: 1970, type: PTG President, title: 'PTG President, 1970 to 1972', position: ptg-president, when: 1970 to 1972, source: ptj-board-lists}
 facts:
 - Joined PTG on July 4, 1964, and formed the first Louisiana chapter 22 days later with 17 recruits.
 - Traveled with Aubrey Willis and formed 14 new chapters across the Southwest region.
@@ -32,6 +32,7 @@ links:
 - {link: held, to: membership-chairman, at: ptg, year: 1967, when: 1967 to 1969, approx: true, note: The first membership chairman, appointed by President Erwin Otto, source: ptj-1998-02}
 editor_notes:
 - 'Birth year not recorded: the bio gives only his age, 79, at his death on December 23, 1997 (Sean, 11/21).'
+- 'PTJ board lists give Southwest Regional Vice President 1966–1970; the existing row (1966 to 1969, ptj-1998-02) was kept. Please check.'
 ---
 
 ## Bios
