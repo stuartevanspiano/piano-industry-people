@@ -9,6 +9,7 @@ links:
 - {link: studied at, to: ludwigsburg-piano-technology-school, note: Two years, to finish his apprenticeship as a German Klavierbaumeister, source: westpac-2014}
 - {link: worked with, to: abel-norbert, note: His father, source: editor-2026-11-30}
 - {link: worked with, to: abel-helmut, note: His grandfather, source: editor-2026-11-30}
+- {link: worked with, to: abel-frank, note: His uncle, source: ppp-2015-02-abel}
 editor_notes:
 - 'The school is named in the bio only as "the Ludwigsburg school for piano technology"; the page name is that wording in title case.'
 photos:
