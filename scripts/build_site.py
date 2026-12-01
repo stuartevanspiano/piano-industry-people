@@ -178,7 +178,7 @@ def active_text(p):
 def card_tags(p):
     t = []
     for r in sorted(p['honors'], key=lambda r: -(r.get('year') or 0)):
-        name = g.awards[r['award']]['name']
+        name = g.awards[r['award']]['name'] if r.get('award') else r['title']
         t.append(('hon', f'{name} {r["year"]}' if r.get('year') else name))
     for r in p['service']:
         label = g.positions[r['position']]['name']
@@ -306,9 +306,12 @@ def person_page(p, imgs):
     # honors and service (kept as data so the timeline can reuse them)
     hon = []
     for r in sorted(p['honors'], key=lambda r: (ykey(r) is None, ykey(r) or 0)):
+        at = (' · at ' + link('events', r['at'], d)) if r.get('at') else ''
+        if not r.get('award'):   # non-PTG awards have no award page: plain text on the person's page (Sean 11/30)
+            hon.append((r, honor_icon(r), f'{e(r["title"])}{at}', r['source']))
+            continue
         nm = g.awards[r['award']]['name']
         extra = '' if r['title'] in (nm, nm + ' Award') else ' · ' + e(r['title'])
-        at = (' · at ' + link('events', r['at'], d)) if r.get('at') else ''
         hon.append((r, honor_icon(r), f'{link("awards", r["award"], d)}{extra}{at}', r['source']))
     svc = []
     for r in p['service']:
@@ -539,7 +542,7 @@ def org_page(o):
 def event_page(ev):
     d = 1
     items = ''.join(f'<li><span class="when">{when_html(r)}</span><span>{link("people", p["id"], d)} · '
-                    f'{link("awards", r["award"], d) if r.get("award") else e(r.get("link", ""))} {chip(r["source"])}</span></li>'
+                    f'{link("awards", r["award"], d) if r.get("award") else e(r.get("title") or r.get("link", ""))} {chip(r["source"])}</span></li>'
                     for p, r in g.event_people(ev['id']))
     body = f'''<div style="display:flex;flex-direction:column;gap:10px"><a class="back" href="index.html">← Events</a>
 <span class="tags"><span class="tag evt">Event</span></span><h1>{e(ev["name"])}</h1>

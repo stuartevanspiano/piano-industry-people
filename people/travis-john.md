@@ -32,7 +32,7 @@ photos:
 
 ### PTJ May 1996
 
-<toggle> Obituary
+Obituary
 
 John William Travis, 81, one of the first co-presidents of the Piano Technicians Guild, died April 2, 1996, at Shady Grove Adventist Hospital.
 
@@ -50,9 +50,9 @@ Mr. Travis is survived by his wife of 52 years, Genevieve R. Travis; three sons,
 
 Services for Mr. Travis were held at Wallace Memorial Presbyterian Church in Hyattsville, MD, April 5, and he was interred at Parklawn Memorial Park.
 
-Memorials are suggested to the Piano Technicians Guild Foundation or the Wallace Memorial Deacon's Fund. </toggle>
+Memorials are suggested to the Piano Technicians Guild Foundation or the Wallace Memorial Deacon's Fund.
 
-<toggle> By Wendell Eaton
+By Wendell Eaton
 
 I have known John Travis for almost half a century — John was a dedicated piano technician — he lived to tune pianos.
 
@@ -62,7 +62,7 @@ The piano technicians field will certainly miss John, whose dedication, love, an
 
 To you who are piano technicians, as you go out each day to service pianos, remember John Travis' devotion, love, and dedication to the profession, and it possibly could make a better technician of you. John, we will miss you.
 
-— Wendell E. Eaton, RPT Washington DC Chapter </toggle>
+— Wendell E. Eaton, RPT Washington DC Chapter
 
 ### PTJ June 1996
 

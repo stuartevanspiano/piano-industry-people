@@ -11,7 +11,7 @@ honors:
 - {year: 1989, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 1994, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 - {type: Presidential Citation, title: Presidential Citation, award: presidential-citation, note: No year given, source: award-lines}
-- {year: 2010, type: Other, title: Louis Renner Award of Excellence, award: louis-renner-award-of-excellence, source: award-lines}
+- {year: 2010, type: Other, title: Louis Renner Award of Excellence, source: award-lines}
 links:
 - {link: worked for, to: university-of-southern-california, as: Head piano technician, note: 40 years, source: ptj-2011-09}
 - {link: worked for, to: warner-brothers, as: Piano technician, note: 63 years, source: ptj-2011-09}

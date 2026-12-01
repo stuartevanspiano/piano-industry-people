@@ -8,8 +8,8 @@ roles: [Manufacturer]
 honors:
 - {year: 1974, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 1976, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
-- {type: Other, title: M.B.E. (Order of the British Empire), award: mbe, source: award-lines}
-- {type: Other, title: O.B.E. (Order of the British Empire), award: obe, source: award-lines}
+- {type: Other, title: M.B.E. (Order of the British Empire), source: award-lines}
+- {type: Other, title: O.B.E. (Order of the British Empire), source: award-lines}
 links:
 - {link: member of, to: los-angeles-chapter, note: Craftsman member, source: ptj-1974-10}
 - {link: worked for, to: knight-pianos, note: 'England; "his factory"', source: ptj-1974-11}

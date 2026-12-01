@@ -9,7 +9,7 @@ roles: [Manufacturer, Technician]
 country: USA
 honors:
 - {year: 2010, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
-- {year: 2006, type: Other, title: Guangdong Friendship Award, award: guangdong-friendship-award, source: ptj-2006-04}
+- {year: 2006, type: Other, title: Guangdong Friendship Award, source: ptj-2006-04}
 links:
 - {link: member of, to: richmond-va-chapter, source: ptj-2024-08}
 - {link: worked for, to: kimball, as: Engineer and project manager, when: early 1970s, source: scrc-2006}

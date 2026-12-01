@@ -8,7 +8,7 @@ honors:
 - {year: 2010, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2013, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 2018, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
-- {year: 2010, type: Other, title: Master Piano Artisan (Kawai), award: kawai-master-piano-artisan, note: First North American MPA, source: ptj-2010-05}
+- {year: 2010, type: Other, title: Master Piano Artisan (Kawai), note: First North American MPA, source: ptj-2010-05}
 links:
 - {link: worked for, to: young-chang-america, as: National service manager, when: from 1991, source: ptj-1991-03}
 - {link: worked for, to: kawai-america, as: Manager of Technical Support, when: from 1995, source: ptj-1995-12}

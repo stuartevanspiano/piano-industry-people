@@ -29,7 +29,7 @@ editor_notes:
 
 ### PTJ March 1995
 
-<toggle> By Jewel Sprinkle
+By Jewel Sprinkle
 
 Jack W. Sprinkle, 62, died January 25, 1995. Being a charter member of the Piano Technicians Guild was his greatest joy. He served as President of the Washington, DC, Chapter of the American Society of Piano Technicians before it merged with the National Association of Piano Tuners to become PTG. He was the youngest member of the organization at that time, 26 years of age.
 
@@ -47,9 +47,9 @@ Through the years he gathered many, many friends and was very proud of his Craft
 
 We wish to thank all of you for your prayers, encouragement, and love we received throughout Jack's illness and transition. He enjoyed hearing from all of you.
 
-— Jewel Sprinkle </toggle>
+— Jewel Sprinkle
 
-<toggle> By Ernie Preuitt
+By Ernie Preuitt
 
 **No One Will Fill The Void...**
 
@@ -59,6 +59,6 @@ His tuning concerts were the highlight of several conventions, and yes, I'll mis
 
 And who will take his place? Someone who will be around to sit in Council, teach, or just be fun to be around? No one will fill the void left by his passing.
 
-— Ernie Preuitt </toggle>
+— Ernie Preuitt
 
 ## Links
