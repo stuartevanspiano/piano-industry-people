@@ -7,7 +7,7 @@ died_on: {date: '1989-10-20', source: ptj-1989-12}
 roles: [Technician]
 country: USA
 service:
-- {type: Other, title: National Convention Chairman, position: national-convention-director, note: 'Twice, for Detroit conventions', source: ptj-1989-12}
+- {type: Institute Director, title: Institute Director, position: national-institute-director, note: 'Twice, for Detroit conventions; printed as National Convention Chairman', source: ptj-1989-12}
 links:
 - {link: worked with, to: snyder, note: Grand action regulation team, source: ptj-1989-12}
 - {link: worked with, to: welton-scotty, note: Grand action regulation team, source: ptj-1989-12}
