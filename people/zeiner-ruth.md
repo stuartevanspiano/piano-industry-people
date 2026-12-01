@@ -1,9 +1,11 @@
 ---
-name: Ruth Zeiner
+name: Ruth (Phillips) Zeiner
 sort: Zeiner, Ruth
 initials: RZ
 roles: [Sales / Executive, Technician]
 country: USA
+service:
+- {year: 1998, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 1998 to 2001, note: Printed as Ruth B. Phillips, source: ptj-board-lists}
 honors:
 - {year: 2002, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2003, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
