@@ -7,8 +7,9 @@ country: Germany
 links:
 - {link: worked for, to: abel-hammer-company, note: Third generation to produce hammerheads in the company, source: westpac-2014}
 - {link: studied at, to: ludwigsburg-piano-technology-school, note: Two years, to finish his apprenticeship as a German Klavierbaumeister, source: westpac-2014}
+- {link: worked with, to: abel-norbert, note: His father, source: editor-2026-11-30}
+- {link: worked with, to: abel-helmut, note: His grandfather, source: editor-2026-11-30}
 editor_notes:
-- 'Possibly related to Norbert Abel: the bio says only that he is the "third generation" in the company. There is no link type for family.'
 - 'The school is named in the bio only as "the Ludwigsburg school for piano technology"; the page name is that wording in title case.'
 photos:
   portrait: {file: media/abel-alexander/portrait.jpg, focus: [50, 35]}

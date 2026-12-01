@@ -6,15 +6,16 @@ roles: [Manufacturer, Educator]
 country: Germany
 links:
 - {link: worked for, to: abel-hammer-company, when: from 1982, as: Co-founder, note: Formed the company with his father, source: namm-abel-norbert}
+- {link: trained under, to: abel-helmut, note: His father; learned hammer making from him, source: westpac-2014}
+- {link: worked with, to: abel-alexander, note: His son, source: editor-2026-11-30}
 timeline:
 - {year: 2003, when: 2003 to 2006, text: Takes part in a felt research project sponsored by the European community; the result is Abel Natural Felt, source: westpac-2014}
 editor_notes:
 - 'Exhibited and taught classes at PTG events (NAMM bio), but no bio says he was a PTG member: no "member of" link.'
-- 'Learned hammer making from his father Helmut, who has no entry: no "trained under" link.'
 photos:
   portrait: {file: media/abel-norbert/portrait.jpg, focus: [50, 35]}
   gallery:
-  - {file: media/abel-norbert/gallery-01.jpg, focus: [61, 50]}
+  - {file: media/abel-norbert/gallery-01.jpg, focus: [50, 50]}
 ---
 
 ## Bios
