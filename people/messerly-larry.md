@@ -8,8 +8,9 @@ honors:
 - {year: 2018, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
 - {year: 2022, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
 service:
-- {year: 2003, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, source: award-lines}
-- {year: 2012, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, source: award-lines}
+- {year: 1999, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1999 to 2003, source: ptj-board-lists}
+- {year: 2009, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 2009 to 2015, source: ptj-board-lists}
+- {year: 2015, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 2015 to 2018, source: ptj-board-lists}
 editor_notes:
 - 'Western RVP has two award lines (2003, 2012). Presidential Citation 2003 is before 2016, so not from the PTG website list.'
 photos:

@@ -8,7 +8,8 @@ honors:
 - {year: 2003, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
 - {year: 2024, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
 service:
-- {year: 2013, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, source: award-lines}
+- {year: 2001, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 2001 to 2003, source: ptj-board-lists}
+- {year: 2012, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 2012 to 2015, source: ptj-board-lists}
 links:
 - {link: worked for, to: draine-piano-services, as: Founder, note: Greater Boston area, source: namm-draine-patrick}
 - {link: member of, to: ptg, note: Joined the local chapter in the late 1970s, source: namm-draine-patrick}

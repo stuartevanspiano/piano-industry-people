@@ -10,9 +10,9 @@ country: USA
 honors:
 - {year: 1995, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
-- {year: 1990, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, note: In office in May 1990 (Meet Your Board Members); no start year, source: ptj-1990-05}
-- {type: PTG Board, title: PTG Vice President, position: ptg-vice-president, note: No year given, source: ptj-2024-12}
-- {year: 1992, type: PTG President, title: 'PTG President, 1992 to 1994', position: ptg-president, when: 1992 to 1994, source: award-lines}
+- {year: 1989, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1989 to 1991, source: ptj-board-lists, note: In office in May 1990 (Meet Your Board Members); no start year}
+- {year: 1991, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1991 to 1992, source: ptj-board-lists, note: No year given}
+- {year: 1992, type: PTG President, title: 'PTG President, 1992 to 1994', position: ptg-president, when: 1992 to 1994, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, source: ptj-1990-05}
 - {link: member of, to: sacramento-chapter, when: from 1977, note: Sacramento Valley Chapter, source: ptj-1990-05}

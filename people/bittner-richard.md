@@ -5,7 +5,10 @@ initials: RB
 roles: [Technician]
 country: USA
 service:
-- {year: 1990, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1990 to 1991, note: 'Elected in Dallas, summer 1990; award line 1991', source: ptj-1991-03}
+- {year: 1990, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1990 to 1993, source: ptj-board-lists, note: 'Elected in Dallas, summer 1990; award line 1991'}
+- {year: 1999, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 1999 to 2000, source: ptj-board-lists}
+- {year: 2000, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2000 to 2001, source: ptj-board-lists}
+- {year: 2004, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 2004 to 2013, source: ptj-board-lists}
 honors:
 - {year: 1999, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 links:

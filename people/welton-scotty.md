@@ -7,7 +7,7 @@ died_on: {date: '1989-09-26', source: ptj-1989-05}
 roles: [Technician]
 country: USA
 service:
-- {year: 1973, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 1973 to 1974, source: award-lines}
+- {year: 1973, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 1973 to 1974, source: ptj-board-lists}
 links:
 - {link: member of, to: aspt, when: from 1953, source: ptj-1989-05}
 - {link: member of, to: new-york-chapter, when: '1953', note: ASPT New York Chapter, source: ptj-1989-05}

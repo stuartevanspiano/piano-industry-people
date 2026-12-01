@@ -8,6 +8,9 @@ died_on: {date: '2021-10-12', source: obit-smit-robert}
 roles: [Technician]
 honors:
 - {year: 1990, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
+service:
+- {year: 1981, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 1981 to 1984, source: ptj-board-lists}
+- {year: 1986, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 1986 to 1990, note: 'Printed "Secretary-Treasurer"', source: ptj-board-lists}
 editor_notes:
 - No region in Notion.
 photos:

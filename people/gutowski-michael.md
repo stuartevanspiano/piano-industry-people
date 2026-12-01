@@ -6,6 +6,8 @@ roles: [Technician]
 honors:
 - {year: 2023, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2024, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: award-lines}
+service:
+- {year: 2018, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 2018 to 2023, source: ptj-board-lists}
 editor_notes:
 - No bio in Notion.
 photos:

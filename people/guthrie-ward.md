@@ -13,7 +13,7 @@ honors:
 - {type: Other, title: PTG Cog Award (Pacific Northwest Region), award: ptg-cog-award-pnw, source: award-lines}
 - {type: Other, title: James H. Burton Award (Pacific Northwest Region), award: james-h-burton-award, source: award-lines}
 service:
-- {year: 1995, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, source: award-lines}
+- {year: 1995, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, when: 1995 to 1998, source: ptj-board-lists}
 - {year: 2009, type: Institute Director, title: Institute Director, position: national-institute-director, note: Grand Rapids, source: award-lines}
 - {year: 2012, type: Institute Director, title: Institute Director, position: national-institute-director, note: Seattle, source: award-lines}
 links:

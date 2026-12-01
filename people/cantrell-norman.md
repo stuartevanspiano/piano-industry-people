@@ -8,8 +8,11 @@ honors:
 - {year: 2011, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2017, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 2013, type: PTG President, title: 'PTG President, 2013 to 2015', position: ptg-president, when: 2013 to 2015, source: award-lines}
-- {year: 2023, type: PTG President, title: 'PTG President, 2023 to 2025', position: ptg-president, when: 2023 to 2025, source: award-lines}
+- {year: 2007, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 2007 to 2011, source: ptj-board-lists}
+- {year: 2011, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 2011 to 2012, source: ptj-board-lists}
+- {year: 2012, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2012 to 2013, source: ptj-board-lists}
+- {year: 2013, type: PTG President, title: 'PTG President, 2013 to 2015', position: ptg-president, when: 2013 to 2015, source: ptj-board-lists}
+- {year: 2023, type: PTG President, title: 'PTG President, 2023 to 2025', position: ptg-president, when: 2023 to 2025, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, source: namm-cantrell-norman}
 - {link: held, to: certified-tuning-examiner, source: scrc-2004}

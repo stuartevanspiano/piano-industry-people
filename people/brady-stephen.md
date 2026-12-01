@@ -10,9 +10,9 @@ honors:
 - {year: 2012, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: ptj-2016-10}
 - {year: 2016, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: ptj-2016-10}
 service:
-- {year: 1989, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, note: Elected at the Portland convention, source: award-lines}
-- {type: Institute Director, title: Institute Director, position: national-institute-director, note: One of three years on the Institute committee, source: ptj-2016-10}
+- {year: 1989, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, when: 1989 to 1992, source: ptj-board-lists, note: Elected at the Portland convention}
 - {year: 1995, type: Other, title: 'PTJ Editor, 1995 to 2001', position: ptj-editor, when: 1995 to 2001, source: westpac-2011}
+- {type: Institute Director, title: Institute Director, position: national-institute-director, note: One of three years on the Institute committee, source: ptj-2016-10}
 links:
 - {link: studied at, to: brigham-young-university, note: Degree in piano technology, source: ptj-1990-05}
 - {link: member of, to: ptg, when: from 1973, source: ptj-1990-05}

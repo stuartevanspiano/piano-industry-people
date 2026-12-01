@@ -8,6 +8,8 @@ roles: [Author, Educator, Technician]
 country: USA
 honors:
 - {year: 1997, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
+service:
+- {year: 1984, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1984 to 1987, note: Confirmed Oct 1984, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, when: from 1979, note: Joined at the Craftsman level, source: ptj-2018-04}
 - {link: member of, to: knoxville-chapter, source: ptj-2018-04}

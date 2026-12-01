@@ -4,7 +4,11 @@ sort: Birch, Jim
 initials: JB
 roles: [Technician]
 service:
-- {year: 2003, type: PTG President, title: 'PTG President, 2003 to 2005', position: ptg-president, when: 2003 to 2005, source: award-lines}
+- {year: 1990, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 1990 to 1994, source: ptj-board-lists}
+- {year: 1996, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 1996 to 1998, source: ptj-board-lists}
+- {year: 1998, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1998 to 1999, source: ptj-board-lists}
+- {year: 2001, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2001 to 2003, source: ptj-board-lists}
+- {year: 2003, type: PTG President, title: 'PTG President, 2003 to 2005', position: ptg-president, when: 2003 to 2005, source: ptj-board-lists}
 honors:
 - {year: 2006, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 photos:

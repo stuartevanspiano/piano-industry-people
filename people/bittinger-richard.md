@@ -12,7 +12,7 @@ honors:
 - {year: 2009, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: ptj-2010-02}
 service:
-- {year: 1978, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 1978 to 1981, source: ptj-2010-02}
+- {year: 1978, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 1978 to 1981, source: ptj-board-lists}
 - {type: Institute Director, title: Institute Director, position: national-institute-director, note: Three annual conventions, source: ptj-2010-02}
 - {type: PTG Foundation, title: PTG Foundation Director, position: ptg-foundation-director, note: Three years, source: ptj-2010-02}
 links:

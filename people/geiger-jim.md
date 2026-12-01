@@ -9,6 +9,7 @@ honors:
 - {year: 1995, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2008, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
+- {year: 2014, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 2014 to 2015, source: ptj-board-lists}
 - {type: PTG Board, title: Regional Vice President, position: ptg-regional-vice-president, note: Region and years not given, source: scrc-2025}
 links:
 - {link: studied at, to: yamaha, note: Yamaha Little Red Schoolhouse, source: scrc-2025}
