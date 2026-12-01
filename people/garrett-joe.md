@@ -8,7 +8,7 @@ country: USA
 honors:
 - {year: 2008, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
-- {year: 2006, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, source: award-lines}
+- {year: 2005, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, when: 2005 to 2007, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, note: 37 years, source: ptj-2023-08}
 - {link: member of, to: portland-or-chapter, source: ptj-2023-08}
@@ -16,7 +16,6 @@ links:
 editor_notes:
 - Also served on the hearing concerns and membership application review committees.
 - 'Portland Chapter''s Emil B. Fries Award of Merit: chapter-level, not recorded. No death date in the August 2023 obituary.'
-- 'PTJ board lists give Pacific Northwest Regional Vice President 2005–2007; the existing row (2006, award-lines) was kept. Please check.'
 photos:
   portrait: {file: media/garrett-joe/portrait.jpg, focus: [50, 35]}
   gallery:

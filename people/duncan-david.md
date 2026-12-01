@@ -5,14 +5,13 @@ initials: DD
 roles: [Educator, Technician]
 country: USA
 service:
-- {year: 1996, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, note: The award line has no year; PTJ April 1996 calls him the current Southeast RVP, source: ptj-1996-04}
+- {year: 1995, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1995 to 1996, source: ptj-board-lists, note: The award line has no year; PTJ April 1996 calls him the current Southeast RVP}
 links:
 - {link: member of, to: ptg, note: Joined more than 19 years before 1996, source: ptj-1996-04}
 - {link: worked for, to: duncan-piano-service, as: Owner, note: 'Family business in High Point, NC', source: ptj-1996-04}
 - {link: trained under, to: willis-aubrey, note: Correspondence course, source: ptj-1996-04}
 editor_notes:
 - 'Former client: the University of North Carolina School of Music in Greensboro (not recorded).'
-- 'PTJ board lists give Southeast Regional Vice President 1995–1996; the existing row (1996, ptj-1996-04) was kept. Please check.'
 ---
 
 ## Bios

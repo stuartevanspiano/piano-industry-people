@@ -10,7 +10,7 @@ country: USA
 honors:
 - {year: 1995, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
-- {year: 1990, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, note: In office in May 1990 (Meet Your Board Members); no start year, source: ptj-1990-05}
+- {year: 1989, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1989 to 1991, source: ptj-board-lists, note: In office in May 1990 (Meet Your Board Members); no start year}
 - {year: 1991, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1991 to 1992, source: ptj-board-lists, note: No year given}
 - {year: 1992, type: PTG President, title: 'PTG President, 1992 to 1994', position: ptg-president, when: 1992 to 1994, source: ptj-board-lists}
 links:
@@ -22,7 +22,6 @@ links:
 editor_notes:
 - 'The award line "WRVP" has no year; PTJ December 2024 adds that she was PTG Vice President (no year). First woman PTG president (obituary site).'
 - 'Committees: Teacher Relations and Marketing (no pages).'
-- 'PTJ board lists give Western Regional Vice President 1989–1991; the existing row (1990, ptj-1990-05) was kept. Please check.'
 photos:
   portrait: {file: media/henry-fern/portrait.jpg, focus: [50, 35]}
   gallery:

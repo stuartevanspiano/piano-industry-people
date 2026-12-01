@@ -11,7 +11,7 @@ honors:
 - {year: 1994, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 1996, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1988, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 1988 to 1990, source: ptj-1994-12}
+- {year: 1988, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 1988 to 1991, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, when: from 1967, source: ptj-1994-12}
 - {link: member of, to: dallas-fort-worth-chapter, when: 1967 to 1974, source: ptj-1994-12}
@@ -37,7 +37,6 @@ editor_notes:
 - 'Minister of music in Baptist churches for 22 years (PTJ 1994) or 20 years (PTJ 1990): not piano work, no link.'
 - 'Compiled the Journal''s 1989 Annual Index and 1984 to 1989 Cumulative Index; was working on an 11-year index. Left in the bios.'
 - 'Became a Registered Tuner-Technician in 1968: a credential, not recorded (like RPT).'
-- 'PTJ board lists give South Central Regional Vice President 1988–1991; the existing row (1988 to 1990, ptj-1994-12) was kept. Please check.'
 photos:
   portrait: {file: media/boone-danny/portrait.jpg, focus: [50, 35]}
 ---

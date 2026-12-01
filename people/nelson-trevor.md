@@ -4,7 +4,7 @@ sort: Nelson, Trevor
 initials: TN
 roles: [Concert Technician, Technician]
 service:
-- {year: 2011, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, source: award-lines}
+- {year: 2007, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 2007 to 2012, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, note: 25 years in 2012, source: scrc-2012}
 - {link: held, to: chapter-president, source: scrc-2012}
@@ -13,7 +13,6 @@ links:
 - {link: studied at, to: bosendorfer, note: 'Several times, Vienna', source: scrc-2012}
 editor_notes:
 - Institute Director for the Central West Regional Convention (not a national office). University technician for 12 years (not named).
-- 'PTJ board lists give Central West Regional Vice President 2007–2012; the existing row (2011, award-lines) was kept. Please check.'
 photos:
   portrait: {file: media/nelson-trevor/portrait.jpg, focus: [50, 35]}
 ---

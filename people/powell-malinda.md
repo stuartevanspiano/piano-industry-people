@@ -8,7 +8,7 @@ honors:
 - {year: 2018, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
 - {year: 2007, type: Institute Director, title: Institute Director, position: national-institute-director, source: award-lines}
-- {year: 2013, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, source: award-lines}
+- {year: 2012, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 2012 to 2017, source: ptj-board-lists}
 links:
 - {link: studied at, to: university-of-wisconsin-river-falls, source: mrco-2026}
 - {link: trained under, to: drost-michael, source: mrco-2026}
@@ -18,7 +18,6 @@ links:
 - {link: held, to: council-delegate, source: mrco-2026}
 editor_notes:
 - Regional Vice President for 5 years (MRCO 2026); the award line gives 2013.
-- 'PTJ board lists give Central West Regional Vice President 2012–2017; the existing row (2013, award-lines) was kept. Please check.'
 photos:
   portrait: {file: media/powell-malinda/portrait.jpg, focus: [50, 35]}
   gallery:

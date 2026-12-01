@@ -8,7 +8,7 @@ died_on: {date: '2000-04-13', source: ptj-2006-06}
 roles: [Technician]
 country: USA
 service:
-- {year: 1982, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, note: The award line has no year; PTJ February 1982 introduces him as the current Western RVP, source: ptj-1982-02}
+- {year: 1979, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1979 to 1983, source: ptj-board-lists, note: The award line has no year; PTJ February 1982 introduces him as the current Western RVP}
 links:
 - {link: member of, to: ptg, source: ptj-1982-02}
 - {link: member of, to: los-angeles-chapter, source: ptj-1982-02}
@@ -17,7 +17,6 @@ links:
 editor_notes:
 - 'The obituary (died April 13, 2000) is labelled "PTJ June 2006".'
 - Born Daniel Albert Blankenhorn; the family took his mother's maiden name.
-- 'PTJ board lists give Western Regional Vice President 1979–1983; the existing row (1982, ptj-1982-02) was kept. Please check.'
 photos:
   portrait: {file: media/evans-dan/portrait.jpg, focus: [50, 35]}
 ---

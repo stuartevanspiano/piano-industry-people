@@ -12,8 +12,8 @@ service:
 - {year: 1997, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1997 to 1999, source: ptj-board-lists}
 - {year: 2004, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 2004 to 2007, source: ptj-board-lists}
 - {year: 2006, type: PTG Board, title: 'PTG Secretary-Treasurer, 2006 to 2009', position: ptg-secretary-treasurer, when: 2006 to 2009, source: westpac-2011}
+- {year: 2009, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2009 to 2011, source: ptj-board-lists, note: '"Currently the Vice President" in WESTPAC 2011'}
 - {year: 2011, type: PTG President, title: 'PTG President, 2011 to 2013', position: ptg-president, when: 2011 to 2013, source: ptj-board-lists}
-- {year: 2011, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: from 2011, note: '"Currently the Vice President" in WESTPAC 2011', source: westpac-2011}
 - {year: 2019, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 2019 to 2021, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, when: from 1975, source: westpac-2011}
@@ -26,7 +26,6 @@ editor_notes:
 - 'PTG membership: WESTPAC 2011 says he joined in 1975; PTJ February 1992 says he became an official member in 1974. Recorded as 1975 (his own bio).'
 - 'Vice President: WESTPAC 2011 says "currently", so the year is that bio''s.'
 - 'Not recorded: technician for the Baldwin dealer in Phoenix at 19 (dealer, not Baldwin).'
-- 'PTJ board lists give Vice President 2009–2011; the existing row (from 2011, westpac-2011) was kept. Please check.'
 - 'PTJ board lists give Secretary-Treasurer 1995–1997; the existing row (1994 to 1996, westpac-2011) was kept. Please check.'
 - 'PTJ board lists give Secretary-Treasurer 2007–2009; the existing row (2006 to 2009, westpac-2011) was kept. Please check.'
 photos:

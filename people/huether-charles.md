@@ -11,7 +11,7 @@ honors:
 - {year: 1995, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 service:
 - {year: 1975, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 1975 to 1979, note: 'Printed "Treasurer/Recording Secretary"; "Treasurer-Recording Secretary" in 1978', source: ptj-board-lists}
-- {year: 1982, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, note: '"Currently serving his seventh term" in January 1982; the award line has no year', source: ptj-1982-01}
+- {year: 1979, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 1979 to 1982, note: 'Printed "Secretary/Treasurer"', source: ptj-board-lists}
 - {year: 1982, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1982 to 1984, source: ptj-board-lists}
 - {year: 1984, type: PTG President, title: 'PTG President, 1984 to 1986', position: ptg-president, when: 1984 to 1986, source: ptj-board-lists}
 links:
@@ -22,7 +22,6 @@ links:
 editor_notes:
 - Born 1918 per PTJ January 1982 (Notion has no Born year).
 - Also on the Long Range Planning and Chapter Program Development committees (no pages).
-- 'PTJ board lists give Secretary-Treasurer 1979–1982; the existing row (1982, ptj-1982-01) was kept. Please check.'
 photos:
   portrait: {file: media/huether-charles/portrait.jpg, focus: [50, 35]}
   gallery:
