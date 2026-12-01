@@ -11,7 +11,7 @@ honors:
 - {year: 1976, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 - {year: 1976, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {type: Pre-PTG, title: ASPT President, position: aspt-president, note: One of the last two presidents before PTG, source: award-lines}
+- {type: Pre-PTG, title: ASPT President, position: aspt-president, note: One of the last two presidents before PTG, source: ptj-1980-11}
 links:
 - {link: member of, to: aspt, source: ptj-1980-11}
 - {link: worked with, to: travis-john, note: The two last presidents before PTG, source: ptj-1980-11}

@@ -11,7 +11,7 @@ honors:
 - {year: 1970, type: Member of Note, title: Member of Note, award: member-of-note, note: 'Called the "Man of Note Award" in the obituary', source: award-lines}
 - {year: 1974, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 service:
-- {type: Pre-PTG, title: ASPT Executive Secretary, position: aspt-executive-secretary, source: award-lines}
+- {type: Pre-PTG, title: ASPT Executive Secretary, position: aspt-executive-secretary, source: ptj-1979-07}
 links:
 - {link: member of, to: aspt, source: ptj-1958-01}
 - {link: member of, to: napt, source: ptj-1958-01}

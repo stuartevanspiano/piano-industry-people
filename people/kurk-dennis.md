@@ -6,7 +6,7 @@ died: 2020
 roles: [Author, Educator, Technician]
 country: USA
 service:
-- {year: 1979, type: Institute Director, title: Institute Director, position: national-institute-director, note: Minneapolis, source: award-lines}
+- {year: 1979, type: Institute Director, title: Institute Director, position: national-institute-director, note: Minneapolis, source: ptj-2022-04}
 links:
 - {link: studied at, to: mcphail-center-for-the-arts, when: '1946', note: McPhail School of Music, source: ptj-2022-04}
 - {link: member of, to: twin-cities-chapter, note: Charter member, source: ptj-2022-04}

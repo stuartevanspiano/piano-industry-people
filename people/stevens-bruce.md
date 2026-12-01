@@ -9,8 +9,8 @@ honors:
 - {year: 2015, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 2025, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 - {year: 2026, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
-- {year: 2002, type: Other, title: Sid Stone Service Award, award: sid-stone-service-award, note: Western Region, source: award-lines}
-- {year: 2009, type: Other, title: James H. Burton Award, award: james-h-burton-award, note: Pacific Northwest, source: award-lines}
+- {year: 2002, type: Other, title: Sid Stone Service Award, award: sid-stone-service-award, note: Western Region, source: ptj-2025-10}
+- {year: 2009, type: Other, title: James H. Burton Award, award: james-h-burton-award, note: Pacific Northwest, source: ptj-2025-10}
 links:
 - {link: worked with, to: stevens-jeff, note: His son, source: westpac-2015}
 - {link: member of, to: ptg, when: from 1981, note: RPT 1982, source: ptj-2025-10}

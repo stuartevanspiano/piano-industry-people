@@ -5,10 +5,10 @@ initials: MP
 roles: [Educator, Technician]
 country: USA
 honors:
-- {year: 1999, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: award-lines}
+- {year: 1999, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: ptj-photo-captions}
 - {year: 2014, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
-- {year: 2011, type: Institute Director, title: Institute Director, position: national-institute-director, source: award-lines}
+- {year: 2011, type: Institute Director, title: Institute Director, position: national-institute-director, source: ptj-2021-08}
 - {year: 2015, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 2015 to 2017, source: ptj-board-lists}
 - {year: 2017, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 2017 to 2019, source: ptj-board-lists}
 - {year: 2019, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2019 to 2021, source: ptj-board-lists}

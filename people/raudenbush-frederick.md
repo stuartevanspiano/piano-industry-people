@@ -7,7 +7,7 @@ died_on: {date: '2022-09-02', source: ptj-2022-12}
 roles: [Technician]
 country: USA
 honors:
-- {year: 2009, type: PTG Foundation, title: PTG Foundation Lifetime Achievement Award, award: ptg-foundation-lifetime-achievement-award, source: award-lines}
+- {year: 2009, type: PTG Foundation, title: PTG Foundation Lifetime Achievement Award, award: ptg-foundation-lifetime-achievement-award, source: ptj-photo-captions}
 links:
 - {link: member of, to: southeastern-pa-chapter, note: An original member, source: ptj-2022-12}
 editor_notes:

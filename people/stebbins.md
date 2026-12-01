@@ -6,8 +6,8 @@ roles: [Technician, Educator]
 country: USA
 active: [1981, null]
 honors:
-- {year: 2001, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: award-lines}
-- {year: 2002, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: award-lines}
+- {year: 2001, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: ptj-photo-captions}
+- {year: 2002, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: ptj-photo-captions}
 - {year: 2009, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: award-lines}
 - {year: 2012, type: Member of Note, title: Member of Note, award: member-of-note, source: ptj-2024-10}
 - {year: 2014, type: Other, title: Lifetime Achievement Award (NEECSO), award: lifetime-achievement-neecso, at: neecso-2014, source: ptj-2024-10}

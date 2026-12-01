@@ -7,7 +7,7 @@ died: 2019
 roles: [Author, Educator, Technician]
 country: USA
 honors:
-- {year: 2005, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
+- {year: 2005, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: westpac-2011}
 service:
 - {year: 2001, type: Other, title: 'PTJ Editor, 2001 to 2005', position: ptj-editor, when: 2001 to 2005, source: westpac-2011}
 links:

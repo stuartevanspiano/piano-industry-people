@@ -7,7 +7,7 @@ died_on: {date: '2023-09-27', source: ptj-2023-12}
 roles: [Educator, Technician]
 country: USA
 service:
-- {year: 2005, type: Institute Director, title: Institute Director, position: national-institute-director, source: award-lines}
+- {year: 2005, type: Institute Director, title: Institute Director, position: national-institute-director}
 links:
 - {link: worked for, to: bowling-green-state-university, as: Technician, when: from 1970, source: ptj-2023-12}
 - {link: worked for, to: university-of-wisconsin-madison, when: from 1974, note: A position in the School of Music; ran a piano technology program, source: ptj-2023-12}
@@ -15,6 +15,7 @@ links:
 - {link: held, to: chapter-president, at: madison-chapter, note: First president, source: ptj-2023-12}
 editor_notes:
 - 'First director of the first Midwest Regional Conference (Davenport, 2014); also served as director of PTG regional and annual conventions (no years).'
+- 'Source missing for: Institute Director (2005).'
 photos:
   portrait: {file: media/jones-joel/portrait.jpg, focus: [50, 35]}
 ---

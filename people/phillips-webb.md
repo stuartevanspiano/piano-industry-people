@@ -10,9 +10,9 @@ country: USA
 honors:
 - {year: 1995, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2000, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
-- {year: 2004, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
+- {year: 2004, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: ptj-photo-captions}
 - {year: 2010, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, note: 'Shared with his wife, Ruth Phillips', source: award-lines}
-- {type: Presidential Citation, title: Presidential Citation, award: presidential-citation, note: No year given, source: award-lines}
+- {type: Presidential Citation, title: Presidential Citation, award: presidential-citation, note: No year given, source: ptj-2010-10}
 links:
 - {link: worked for, to: allied-piano-company, as: Co-founder, source: namm-phillips-webb}
 - {link: worked for, to: estey-piano, as: Superintendent of finishing and woodworking, source: ptj-2010-10}

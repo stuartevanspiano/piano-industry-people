@@ -7,10 +7,10 @@ died: 2018
 roles: [Author, Educator, Technician]
 country: Canada
 honors:
-- {year: 2001, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
+- {year: 2001, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: ptj-photo-captions}
 - {year: 2007, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 2012, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
-- {type: Other, title: James H. Burton Award, award: james-h-burton-award, note: Pacific Northwest Region; no year given, source: award-lines}
+- {type: Other, title: James H. Burton Award, award: james-h-burton-award, note: Pacific Northwest Region; no year given, source: ptj-2012-10}
 links:
 - {link: worked for, to: heintzman, as: Piano technician, source: ptj-2012-10}
 - {link: worked for, to: western-university, as: Piano technician, when: 1965 to 1977, source: ptj-2012-10}

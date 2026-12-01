@@ -6,16 +6,16 @@ roles: [Educator, Technician]
 country: USA
 honors:
 - {year: 2007, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
-- {year: 2012, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
+- {year: 2012, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: ptj-photo-captions}
 - {year: 2021, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
-- {type: Presidential Citation, title: Presidential Citation, award: presidential-citation, note: A second citation; the award line has no year, source: award-lines}
-- {type: Other, title: Outstanding Leadership Award (Pacific Northwest Region), award: outstanding-leadership-award-pnw, source: award-lines}
-- {type: Other, title: PTG Cog Award (Pacific Northwest Region), award: ptg-cog-award-pnw, source: award-lines}
-- {type: Other, title: James H. Burton Award (Pacific Northwest Region), award: james-h-burton-award, source: award-lines}
+- {type: Presidential Citation, title: Presidential Citation, award: presidential-citation, note: A second citation; the award line has no year}
+- {type: Other, title: Outstanding Leadership Award (Pacific Northwest Region), award: outstanding-leadership-award-pnw, source: westpac-2012}
+- {type: Other, title: PTG Cog Award (Pacific Northwest Region), award: ptg-cog-award-pnw, source: westpac-2012}
+- {type: Other, title: James H. Burton Award (Pacific Northwest Region), award: james-h-burton-award, source: westpac-2012}
 service:
 - {year: 1995, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, when: 1995 to 1998, source: ptj-board-lists}
-- {year: 2009, type: Institute Director, title: Institute Director, position: national-institute-director, note: Grand Rapids, source: award-lines}
-- {year: 2012, type: Institute Director, title: Institute Director, position: national-institute-director, note: Seattle, source: award-lines}
+- {year: 2009, type: Institute Director, title: Institute Director, position: national-institute-director, note: Grand Rapids, source: ptj-photo-captions}
+- {year: 2012, type: Institute Director, title: Institute Director, position: national-institute-director, note: Seattle}
 links:
 - {link: member of, to: ptg, when: from 1974, source: westpac-2012}
 - {link: member of, to: montana-chapter, source: ptj-1996-03}
@@ -23,6 +23,7 @@ links:
 editor_notes:
 - 'WESTPAC 2012 credits his two Presidential Citations to presidents "Leon Spier" (Speir) and Marshall Hawkins, which does not match the 2012 award line (Hawkins served 1996 to 1998 per the award lines); the second citation has no year.'
 - 'Pacific Northwest regional awards: no years; recorded as type Other.'
+- 'Source missing for: Presidential Citation; Institute Director (2012).'
 photos:
   portrait: {file: media/guthrie-ward/portrait.jpg, focus: [50, 35]}
   gallery:

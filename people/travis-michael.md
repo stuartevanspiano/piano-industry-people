@@ -8,7 +8,7 @@ honors:
 - {year: 1992, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2007, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 2013, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
-- {type: Presidential Citation, title: Presidential Citation, award: presidential-citation, note: No year given, source: award-lines}
+- {type: Presidential Citation, title: Presidential Citation, award: presidential-citation, note: No year given, source: ptj-2013-10}
 service:
 - {year: 1996, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1996 to 1998, source: ptj-board-lists}
 links:

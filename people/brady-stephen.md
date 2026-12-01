@@ -6,7 +6,7 @@ roles: [Author, Concert Technician, Educator, Technician]
 country: USA
 honors:
 - {year: 1996, type: Member of Note, title: Member of Note, award: member-of-note, source: ptj-2016-10}
-- {year: 2001, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
+- {year: 2001, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: ptj-photo-captions}
 - {year: 2012, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: ptj-2016-10}
 - {year: 2016, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: ptj-2016-10}
 service:

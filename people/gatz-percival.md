@@ -8,7 +8,7 @@ died_on: {date: '1961-02-11', source: ptj-1961-03}
 roles: [Author, Educator, Technician]
 country: USA
 service:
-- {year: 1949, type: Pre-PTG, title: ASPT President, position: aspt-president, note: One term, source: award-lines}
+- {year: 1949, type: Pre-PTG, title: ASPT President, position: aspt-president, note: One term, source: ptj-1961-03}
 links:
 - {link: studied at, to: wolverine-college, when: '1920', note: 'Piano technology, under Mr. Farmer of Grinnell Brothers', source: ptj-1961-03}
 - {link: studied at, to: danquard-school, source: ptj-1961-03}

@@ -7,7 +7,7 @@ died_on: {date: '1969-12-18', source: ptj-1970-01}
 roles: [Educator, Technician]
 country: USA
 service:
-- {year: 1947, type: Pre-PTG, title: ASPT President, position: aspt-president, when: 1947 to 1948, source: award-lines}
+- {year: 1947, type: Pre-PTG, title: ASPT President, position: aspt-president, when: 1947 to 1948, source: ptj-1970-01}
 links:
 - {link: member of, to: chicago-chapter, note: Life member, source: ptj-1970-01}
 - {link: held, to: chapter-president, at: chicago-chapter, source: ptj-1970-01}

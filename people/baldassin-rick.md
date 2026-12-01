@@ -9,7 +9,7 @@ honors:
 - {year: 1991, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 1999, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 2014, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: ptj-2014-10}
-- {year: 2022, type: Other, title: Louis Renner Award of Excellence, source: award-lines}
+- {year: 2022, type: Other, title: Louis Renner Award of Excellence, source: ptj-photo-captions}
 - {year: 2007, type: Other, title: James H. Burton Award (Pacific Northwest), award: james-h-burton-award, source: editor-2026-11-28}
 service:
 - {year: 1987, type: Other, title: 'PTG Tuning Editor, 1987 to 1991', position: ptg-tuning-editor, when: 1987 to 1991, source: westpac-2011}

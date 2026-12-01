@@ -7,8 +7,8 @@ died_on: {date: '1975-05-04', source: ptj-1976-06}
 roles: [Technician]
 country: USA
 service:
-- {type: Pre-PTG, title: NAPT President, position: napt-president, note: No year given, source: award-lines}
-- {type: Pre-PTG, title: ASPT President, position: aspt-president, note: No year given, source: award-lines}
+- {type: Pre-PTG, title: NAPT President, position: napt-president, note: No year given, source: ptj-1976-06}
+- {type: Pre-PTG, title: ASPT President, position: aspt-president, note: No year given, source: ptj-1976-06}
 links:
 - {link: held, to: chapter-president, note: First president of the ASPT Wisconsin division, source: ptj-1976-06}
 - {link: worked for, to: smith-barnes-strohber, note: 'Action, key fitting and damper departments', source: ptj-1976-06}

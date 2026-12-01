@@ -7,7 +7,7 @@ roles: [Technician]
 country: USA
 honors:
 - {year: 1992, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
-- {year: 1993, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: award-lines}
+- {year: 1993, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: ptj-2025-07}
 - {year: 2023, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
 - {year: 1994, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 1994 to 1996, source: ptj-board-lists}

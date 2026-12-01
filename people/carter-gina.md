@@ -8,9 +8,9 @@ died_on: {date: '2004-02-04', source: ptj-2004-04}
 roles: [Technician]
 country: USA
 honors:
-- {year: 1999, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
+- {year: 1999, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: ptj-photo-captions}
 - {year: 2001, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
-- {year: 2001, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
+- {year: 2001, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award}
 service:
 - {year: 1992, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1992 to 1995, source: ptj-board-lists}
 - {year: 1995, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1995 to 1996, source: ptj-board-lists, note: 'Called "National Vice President" in the obituary'}
@@ -21,6 +21,7 @@ links:
 - {link: studied at, to: grayson-college, source: ptj-2004-04}
 editor_notes:
 - 'Regional Vice President and Vice President: no years in the obituary or the award lines.'
+- 'Source missing for: Jack Greenfield Award (2001).'
 photos:
   portrait: {file: media/carter-gina/portrait.jpg, focus: [50, 35]}
   gallery:

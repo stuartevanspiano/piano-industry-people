@@ -7,7 +7,7 @@ died: 1998
 roles: [Educator, Technician]
 country: USA
 honors:
-- {year: 1966, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
+- {year: 1966, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: ptj-1998-11}
 links:
 - {link: worked with, to: huether-charles, note: Signed his Presidential Citation, source: ptj-1998-11}
 - {link: studied at, to: university-of-utah, source: ptj-1998-11}

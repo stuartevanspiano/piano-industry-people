@@ -5,7 +5,7 @@ initials: AC
 roles: [Technician]
 country: USA
 honors:
-- {year: 2003, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: award-lines}
+- {year: 2003, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: ptj-photo-captions}
 - {year: 2017, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: award-lines}
 links:
 - {link: held, to: certified-tuning-examiner, when: from 1987, source: scrc-2004}

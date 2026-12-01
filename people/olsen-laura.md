@@ -4,16 +4,16 @@ sort: Olsen, Laura
 initials: LO
 roles: [Technician]
 honors:
-- {year: 1996, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
-- {year: 1997, type: Other, title: Service Award, award: ptg-service-award, source: award-lines}
-- {year: 1999, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award, note: 'Her My.ptg list calls it "Special Service Award, PTGF"', source: award-lines}
+- {year: 1996, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: myptg-olsen-laura}
+- {year: 1997, type: Other, title: Service Award, award: ptg-service-award, source: myptg-olsen-laura}
+- {year: 1999, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award, note: 'Her My.ptg list calls it "Special Service Award, PTGF"', source: myptg-olsen-laura}
 - {year: 2002, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
-- {year: 2006, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award, note: 'Her My.ptg list calls it "Special Service Award, PTGF"', source: award-lines}
+- {year: 2006, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award, note: 'Her My.ptg list calls it "Special Service Award, PTGF"', source: myptg-olsen-laura}
 - {year: 2011, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1994, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1994 to 1996, source: award-lines}
-- {year: 2001, type: Institute Director, title: Institute Director, position: national-institute-director, source: award-lines}
-- {year: 2004, type: PTG Foundation, title: PTG Foundation President, position: ptg-foundation-president, source: award-lines}
+- {year: 1994, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1994 to 1996, source: myptg-olsen-laura}
+- {year: 2001, type: Institute Director, title: Institute Director, position: national-institute-director, source: myptg-olsen-laura}
+- {year: 2004, type: PTG Foundation, title: PTG Foundation President, position: ptg-foundation-president, source: ptj-photo-captions}
 - {year: 1995, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation-director, when: from 1995, note: 'President, vice president or director most years', source: myptg-olsen-laura}
 links:
 - {link: worked for, to: a-joyful-sound, as: Owner, when: from 1985, source: myptg-olsen-laura}

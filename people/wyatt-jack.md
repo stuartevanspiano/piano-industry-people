@@ -8,9 +8,9 @@ roles: [Educator, Technician]
 country: USA
 honors:
 - {year: 2003, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
-- {year: 2004, type: PTG Foundation, title: PTG Foundation Certificate of Appreciation, award: certificate-of-appreciation, source: award-lines}
+- {year: 2004, type: PTG Foundation, title: PTG Foundation Certificate of Appreciation, award: certificate-of-appreciation, source: ptj-photo-captions}
 - {year: 2004, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
-- {year: 2005, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
+- {year: 2005, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: ptj-photo-captions}
 - {year: 2007, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 service:
 - {year: 1995, type: PTG Board, title: Regional Vice President, position: ptg-regional-vice-president, note: Elected 1995, source: ptj-1996-06}

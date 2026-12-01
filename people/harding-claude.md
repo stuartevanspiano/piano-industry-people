@@ -6,10 +6,10 @@ roles: [Technician]
 country: USA
 honors:
 - {year: 2003, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
-- {year: 2004, type: Other, title: Certificate of Appreciation, award: certificate-of-appreciation, source: award-lines}
-- {type: Other, title: Jimmy Gold Award (TSA/SCRC), award: jimmy-gold-award, source: award-lines}
+- {year: 2004, type: Other, title: Certificate of Appreciation, award: certificate-of-appreciation}
+- {type: Other, title: Jimmy Gold Award (TSA/SCRC), award: jimmy-gold-award, source: scrc-2012}
 service:
-- {year: 2004, type: Institute Director, title: Institute Director, position: national-institute-director, note: Nashville, source: award-lines}
+- {year: 2004, type: Institute Director, title: Institute Director, position: national-institute-director, note: Nashville, source: scrc-2012}
 - {year: 2005, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 2005 to 2007, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, when: from 1975, source: scrc-2012}
@@ -17,6 +17,7 @@ links:
 - {link: worked for, to: harding-piano-service, as: Founder, when: from 1979, note: Houston, source: scrc-2012}
 editor_notes:
 - 'Jimmy Gold Award: named for Jimmy Gold (Texas State Association special service award); no year.'
+- 'Source missing for: Certificate of Appreciation (2004).'
 photos:
   portrait: {file: media/harding-claude/portrait.jpg, focus: [50, 35]}
   gallery:
