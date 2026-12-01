@@ -9,7 +9,7 @@ from graph import load, LINK_TARGET, WORK_ROLES
 vocab = load_vocab()
 HONOR = set(vocab['honors']) | set(vocab['either'])
 SERVICE = set(vocab['service']) | set(vocab['either'])
-KNOWN_SOURCES = r'^(PTJ|WESTPAC|SCRC|MRCO|NAMM Oral History Interview|Steinway|SERC|APTTA|Europiano|My\.ptg Bio|Website|NBSS)\b'
+KNOWN_SOURCES = r'^(PTJ|WESTPAC|SCRC|MRCO|NAMM Oral History Interview|Steinway|SERC|APTTA|Europiano|My\.ptg Bio|Website|NBSS|Obituary|Notion note|Introduction|Kawai Bio|Posterboard Bio|Tribute|Personal Website|Other|Feature in|Laura Lee Smith Article|Queen of Parts Article)\b'
 errors, warnings = [], []
 
 
@@ -83,7 +83,10 @@ for p in g.people.values():
                 err(where, f'type "{row.get("type")}" is not allowed in {key} (see schema/award-types.yml)')
             if not row.get('title'):
                 err(where, 'missing title')
-            if row.get(ref) not in getattr(g, folder):
+            if key == 'honors' and not row.get(ref):
+                if row.get('type') != 'Other':
+                    err(where, 'PTG honors need an award file (only non-PTG awards of type Other go without one)')
+            elif row.get(ref) not in getattr(g, folder):
                 err(where, f'{ref} "{row.get(ref)}" has no file in {folder}/')
             if 'year' in row and not year_ok(row['year']):
                 err(where, 'year must be a four-digit year (leave it out if unknown)')

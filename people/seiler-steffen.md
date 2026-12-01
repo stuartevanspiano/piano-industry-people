@@ -7,7 +7,7 @@ died: 1998
 roles: [Manufacturer, Sales / Executive]
 country: Germany
 honors:
-- {year: 1989, type: Other, title: German Service Cross with Ribbon, award: german-service-cross, source: award-lines}
+- {year: 1989, type: Other, title: German Service Cross with Ribbon, source: award-lines}
 links:
 - {link: worked for, to: seiler, as: Head of the firm, note: Refounded Seiler in Denmark (1954) and Germany (1956); Kitzingen from 1962, source: ptj-1998-06}
 - {link: worked with, to: seiler-ursula, note: His wife; shared the management, source: ptj-1998-06}

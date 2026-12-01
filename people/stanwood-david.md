@@ -7,7 +7,7 @@ country: USA
 honors:
 - {year: 2009, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2019, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
-- {year: 2007, type: Other, title: NBSS Distinguished Alumni Award, award: nbss-distinguished-alumni-award, source: ptj-2007-06}
+- {year: 2007, type: Other, title: NBSS Distinguished Alumni Award, source: ptj-2007-06}
 links:
 - {link: studied at, to: north-bennet-street-school, when: '1979', source: ptj-2007-06}
 - {link: worked for, to: precision-touch-design-academy, as: Founder, note: Precision Touch Design method, source: ptj-2023-06}

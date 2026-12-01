@@ -7,7 +7,7 @@ died: 2018
 roles: [Sales / Executive]
 country: USA
 honors:
-- {year: 2007, type: Other, title: NPTA Lifetime Achievement Award, award: npta-lifetime-achievement-award, source: award-lines}
+- {year: 2007, type: Other, title: NPTA Lifetime Achievement Award, source: award-lines}
 links:
 - {link: worked for, to: pa-stark, as: Salesman, when: from 1950s, source: namm-wellborn-bill}
 - {link: worked for, to: story-and-clark, as: Salesman, source: namm-wellborn-bill}

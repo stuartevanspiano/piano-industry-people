@@ -6,7 +6,7 @@ roles: [Educator, Manufacturer, Technician]
 country: Canada
 honors:
 - {year: 2001, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
-- {year: 2000, type: Other, title: Outstanding Achievement Award (Canadian Association of Piano Technicians), award: capt-outstanding-achievement-award, source: award-lines}
+- {year: 2000, type: Other, title: Outstanding Achievement Award (Canadian Association of Piano Technicians), source: award-lines}
 links:
 - {link: worked for, to: samick-piano, as: Director of Product Development, note: Knabe and JP Pramberger grands, source: westpac-2012}
 - {link: worked for, to: university-of-saskatchewan, as: Contract rebuilder and concert technician, source: westpac-2012}

@@ -7,7 +7,7 @@ died: 2016
 died_on: {date: '2016-07-05', source: ptj-2016-10}
 roles: [Manufacturer]
 honors:
-- {year: 2004, type: Other, title: 'Lifetime Achievement Award (Mason & Hamlin)', award: mason-hamlin-lifetime-achievement-award, source: ptj-2004-02}
+- {year: 2004, type: Other, title: 'Lifetime Achievement Award (Mason & Hamlin)', source: ptj-2004-02}
 service:
 - {type: PTG Foundation, title: PTG Foundation Director, position: ptg-foundation-director, note: No years given, source: ptj-2016-10}
 links:

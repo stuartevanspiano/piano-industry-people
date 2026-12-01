@@ -4,7 +4,7 @@ sort: Bowman, Keith A.
 initials: KB
 roles: [Author, Educator, Technician]
 honors:
-- {year: 1993, type: Other, title: Citation (National Coalition for Music Education), award: ncme-citation, source: scrc-2010}
+- {year: 1993, type: Other, title: Citation (National Coalition for Music Education), source: scrc-2010}
 - {year: 1996, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2021, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
 service:

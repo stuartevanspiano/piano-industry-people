@@ -58,7 +58,7 @@ Mr. Stein lives quietly with his wife in LaGrange, Ill. Aside from his work and 
 
 ### PTJ May 1968
 
-<toggle> Obituary
+Obituary
 
 Charles Frederick Stein ended a long and industrious career in the piano industry at the age of 86. He died Thursday, March 14, 1968, in his home at 42 N. Park Road, LaGrange, Ill.
 
@@ -74,9 +74,9 @@ Seeming to never tire of helping others with their problems, he remarked one tim
 
 He was "Charlie" to everybody. He was respected, admired and loved by all the piano technicians.
 
-He leaves his widow, Mildred, and daughter, Albertine Nagel; a brother, four sisters, two grandchildren, and one great-grandson. </toggle>
+He leaves his widow, Mildred, and daughter, Albertine Nagel; a brother, four sisters, two grandchildren, and one great-grandson.
 
-<toggle> By F. Kelso Davis
+By F. Kelso Davis
 
 There were two ways we used to greet our great friend and co-worker, Charles Frederick Stein. One was "Mr. President"; this came from his patented method of making pianos by the knock-down method and we called him "president of the pull-apart piano factory." The other was "Professor," which was a mixed acclaim for his teaching ability and a sharp knock at his dictatorial ways of getting us to work a 60-hour week when we were under his charge.
 
@@ -110,9 +110,9 @@ Some years ago the old ASPT had a regional meeting in Detroit. The salesman of a
 
 Charlie was a charter member of PTG and one of its greatest boosters. For many years your organization wanted to make him an honorary member but he fought it because he said "I like it enough to pay for it as long as I can." Last year he took pride in accepting this honor. He was still earning a full salary but he took this as a complement to the great honor of being our "Man of the Year" in Philadelphia in 1957.
 
-We will always remember our great friend saying, "Look, fellows, build, don't knock; teach, and if you're too old to share your knowledge, throw in the sponge." He never did. </toggle>
+We will always remember our great friend saying, "Look, fellows, build, don't knock; teach, and if you're too old to share your knowledge, throw in the sponge." He never did.
 
-<toggle> By Harry Hughes
+By Harry Hughes
 
 "Mr. Charley" Charles Frederick Stein has passed on. Elsewhere in this Journal will be recorded eulogies, tributes and thanks far better than the editor of the Technical Forum can offer, but none more sincere or appreciative.
 
@@ -126,6 +126,6 @@ His great contributions on sound boards, actions and regulatory routines ranged 
 
 Our debt to him is boundless, and we tender our sympathy to his beloved wife Millie and family, to Guild member Kelso Davis and the other personnel of Pratt, Read & Company, and to his fellow members of the Chicago Chapter.
 
-My eyes are very damp as I say "Vale, 'Mr. Charley,' we shall miss you very much, but we know that you also loved all of us. Requiescat en pace, our dear friend." </toggle>
+My eyes are very damp as I say "Vale, 'Mr. Charley,' we shall miss you very much, but we know that you also loved all of us. Requiescat en pace, our dear friend."
 
 ## Links

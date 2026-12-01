@@ -6,7 +6,7 @@ born: 1925
 died: 2014
 roles: [Sales / Executive]
 honors:
-- {year: 2000, type: Other, title: NPTA Lifetime Achievement Award, award: npta-lifetime-achievement-award, source: namm-syckes-wilton}
+- {year: 2000, type: Other, title: NPTA Lifetime Achievement Award, source: namm-syckes-wilton}
 service:
 - {type: Other, title: NPTA President, position: npta-president, note: Former president, source: namm-syckes-wilton}
 links:

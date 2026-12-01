@@ -11,7 +11,7 @@ honors:
 - {year: 1974, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 1987, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 - {year: 1997, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
-- {year: 1999, type: Other, title: Yamaha Lifetime Achievement Award, award: yamaha-lifetime-achievement-award, note: First given to an individual employed by Yamaha, source: ptj-1999-09}
+- {year: 1999, type: Other, title: Yamaha Lifetime Achievement Award, note: First given to an individual employed by Yamaha, source: ptj-1999-09}
 service:
 - {year: 1965, type: PTG Board, title: PTG Recording Secretary, position: ptg-recording-secretary, when: 1965 to 1966, source: ptj-board-lists}
 links:

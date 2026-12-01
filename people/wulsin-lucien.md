@@ -1,6 +1,6 @@
 ---
-name: Lucien Wulsin Sr.
-sort: Wulsin, Lucien Sr.
+name: Lucien Wulsin
+sort: Wulsin, Lucien
 initials: LW
 died: 1962
 roles: [Manufacturer, Sales / Executive]
@@ -10,16 +10,14 @@ service:
 links:
 - {link: worked for, to: baldwin, as: 'President, then board chairman', when: 1926 to 1962, source: ptj-1962-02}
 - {link: studied at, to: harvard-university, source: ptj-1962-02}
+- {link: worked with, to: wulsin-lucien-iii, note: His son (by the NAMM interview), source: namm-wulsin-lucien-iii}
 editor_notes:
-- 'The Notion page is "Wulsin, Lucien Sr." but its two bios are about different men: the PTJ 1962 obituary is for Lucien Wulsin (president 1926 to 1962, whose father Lucien Sr. died in 1912), and the NAMM 2005 bio is for Lucien Wulsin III (president in the 1960s, interviewed at 89). Kept together as in Notion; needs splitting.'
+- 'The Notion page is "Wulsin, Lucien Sr.", but by his obituary his father Lucien Wulsin Sr. died in 1912; he is listed here without the "Sr." His son Lucien Wulsin III has his own page (the NAMM 2005 interview on the same Notion page is about the son).'
 - Also board chairman of the Cincinnati Symphony and president of the Ohio Historical and Philosophical Society (not recorded).
 ---
 
 ## Bios
 
-### NAMM Oral History Interview 2005
-
-**Lucien Wulsin**’s grandfather was taught the piano business by D. W. Baldwin, the founder of the world-famous piano company. What he learned was passed down to his son, who, like his father, became president of the company. Lucien III carried on the family tradition and served as President of Baldwin Piano Company during the turbulent 1960s. The piano business needed to compete with the home organ products, which were on the rise. Lucien created company goals to seek new markets and under his leadership the company sold more pianos to public schools than any other company of the era. When Lucien was interviewed in June 2005, at the age of 89, he reflected on his life and career and ended the interview by giving me a hug to thank NAMM for the honor of being included in the Oral History program.
 
 ### PTJ February 1962
 
@@ -39,4 +37,3 @@ Besides his son, Lucien Wulsin, Jr., President of the Company, he is survived by
 
 ## Links
 
-- [NAMM Oral History Interview with Lucien III, June 6, 2005](https://www.namm.org/library/oral-history/lucien-wulsin)

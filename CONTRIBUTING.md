@@ -61,6 +61,7 @@ Each row has a `year` (leave it out if the source gives none; the checker will f
 - Regional awards named in bios are kept with the region in brackets: "Outstanding Leadership Award (Pacific Northwest Region)", type Other.
 - Chapter-level awards are **not** recorded. Neither are RPT, CTE, TEC, Life Membership, Guild Sustaining Member, or Lifetime Achievement unless the maintainer asks.
 - An unfamiliar award gets type `Other` and a line in `editor_notes`.
+- Only PTG-related awards (national, PTG Foundation, and PTG regional or state awards) have a file in `awards/` and their own page. Other awards (government honors, company, school and other-association awards) are type `Other` with no `award` field: they show as plain text in the person's honors (Sean 11/30).
 
 ### What counts as service
 

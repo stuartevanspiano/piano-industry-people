@@ -24,7 +24,7 @@ editor_notes:
 
 ### PTJ March 1999
 
-<toggle> By Anita Sullivan, Journal Feature Writer
+By Anita Sullivan, Journal Feature Writer
 
 **Joe Sciortino — The Gift for Invention**
 
@@ -66,19 +66,19 @@ But then, you go out to your shop to put theory into practice, and as you are ti
 
 "Da Vinci must have worked like this," muses Sciortino. And he reminds me again that persistence is the greater part of invention. And I think to myself yes, but not dogged persistence, more like enlightened persistence.
 
-Just recently he invented a new tool, sort of like the Insta-Coiler, only it's for hitch pins. And the "System 10+" — which he introduced just last year — a complicated apparatus (Sciortino doesn't like the term "jig," and chooses to call his tool a "system" instead) which lends support to both upright and grand actions during various processes such as hammer hanging, spoon regulating, damper removal and regulation — well, the System 10+ is "up to about fourteen-plus now!" admits its inventor, almost sheepishly, over the phone. Guess the order form will have to be revised again. Probably the drawing on the front of the form, too. It's hard to keep up with an 82-year-old inventor with a lightbulb in his head, which keeps going on. </toggle>
+Just recently he invented a new tool, sort of like the Insta-Coiler, only it's for hitch pins. And the "System 10+" — which he introduced just last year — a complicated apparatus (Sciortino doesn't like the term "jig," and chooses to call his tool a "system" instead) which lends support to both upright and grand actions during various processes such as hammer hanging, spoon regulating, damper removal and regulation — well, the System 10+ is "up to about fourteen-plus now!" admits its inventor, almost sheepishly, over the phone. Guess the order form will have to be revised again. Probably the drawing on the front of the form, too. It's hard to keep up with an 82-year-old inventor with a lightbulb in his head, which keeps going on.
 
-<toggle> By LaRoy Edwards
+By LaRoy Edwards
 
-What can I say about Joe Sciortino in one paragraph? We could all talk about his near genius in creating tools, systems, and techniques for piano service work, but we all know about that. I doubt that there is one technician who has not benefited from his teaching or tools in one way or another. We could talk about his quality approach to work and life, but that is a given as well. We all know what a great guy he is, how much fun he is to be around, how sincere and dedicated he is. Thanks for asking me to write a tribute to Joe, but I just can't think of a thing to say other than I consider him one of my best friends. </toggle>
+What can I say about Joe Sciortino in one paragraph? We could all talk about his near genius in creating tools, systems, and techniques for piano service work, but we all know about that. I doubt that there is one technician who has not benefited from his teaching or tools in one way or another. We could talk about his quality approach to work and life, but that is a given as well. We all know what a great guy he is, how much fun he is to be around, how sincere and dedicated he is. Thanks for asking me to write a tribute to Joe, but I just can't think of a thing to say other than I consider him one of my best friends.
 
-<toggle> By Ernie Juhn
+By Ernie Juhn
 
-I have known Joe since he joined the Guild. It is impossible for me to name all his inventions without filling up a couple of pages. I had the privilege of being the first Institute Director to have Joe teach a class at a PTG convention (1971, Cleveland). Even now he is active and just introduced his brand new "jiffy jig." In all my years I have never met a more "inventive inventor" with practicality as his main objective. </toggle>
+I have known Joe since he joined the Guild. It is impossible for me to name all his inventions without filling up a couple of pages. I had the privilege of being the first Institute Director to have Joe teach a class at a PTG convention (1971, Cleveland). Even now he is active and just introduced his brand new "jiffy jig." In all my years I have never met a more "inventive inventor" with practicality as his main objective.
 
-<toggle> By Steve Fairchild
+By Steve Fairchild
 
-Joe Sciortino, a man for all seasons. It's been more than 30 years since we first met. He is a tireless supporter of PTG, and as the whole country knows, a brilliant innovator of new tools, such as the Sciortino "Insta-Coiler." Even now, at the young age of 82, he still can invent something new, such as the "Multi-Hammer Installer and Regulator." To add to all his talent, you couldn't find a nicer or warmer human being. He'd take the shirt off his back to help anyone in trouble. The Suffolk County Chapter and PTG were fortunate when Joe Sciortino became a part of us. </toggle>
+Joe Sciortino, a man for all seasons. It's been more than 30 years since we first met. He is a tireless supporter of PTG, and as the whole country knows, a brilliant innovator of new tools, such as the Sciortino "Insta-Coiler." Even now, at the young age of 82, he still can invent something new, such as the "Multi-Hammer Installer and Regulator." To add to all his talent, you couldn't find a nicer or warmer human being. He'd take the shirt off his back to help anyone in trouble. The Suffolk County Chapter and PTG were fortunate when Joe Sciortino became a part of us.
 
 ### PTJ April 2002
 

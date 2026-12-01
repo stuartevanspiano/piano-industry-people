@@ -5,7 +5,7 @@ initials: FE
 roles: [Manufacturer, Technician]
 country: USA
 honors:
-- {type: Other, title: Friendship Medal (China), award: friendship-medal, note: China's highest honor to foreign experts, source: namm-emerson-frank}
+- {type: Other, title: Friendship Medal (China), note: China's highest honor to foreign experts, source: namm-emerson-frank}
 links:
 - {link: worked for, to: baldwin, as: Piano designer, when: 1970s, source: namm-emerson-frank}
 - {link: worked for, to: hailun-piano, as: Piano designer, source: namm-emerson-frank}

@@ -9,8 +9,8 @@ roles: [Educator, Technician]
 country: USA
 honors:
 - {year: 2002, type: Member of Note, title: Member of Note, award: member-of-note, source: ptj-2023-02}
-- {year: 2020, type: Other, title: NBSS Distinguished Alumni Award, award: nbss-distinguished-alumni-award, source: ptj-2020-10}
-- {year: 2020, type: Other, title: Honorary Diploma in Advanced Piano Technology, award: nbss-honorary-diploma, source: ptj-2020-10}
+- {year: 2020, type: Other, title: NBSS Distinguished Alumni Award, source: ptj-2020-10}
+- {year: 2020, type: Other, title: Honorary Diploma in Advanced Piano Technology, source: ptj-2020-10}
 - {year: 2022, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: ptj-2023-02}
 links:
 - {link: studied at, to: north-bennet-street-school, when: to 1972, note: Graduated from what is now the Basic Piano Technology program, source: ptj-2023-02}
