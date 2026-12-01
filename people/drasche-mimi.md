@@ -11,8 +11,6 @@ honors:
 - {year: 1992, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, note: 'Given jointly with her husband, Fred (per her obituary, PTJ February 2000)', source: award-lines}
 links:
 - {link: worked with, to: drasche-frederick, note: Husband; traveled with him for Steinway and represented Steinway at its PTG convention booth, source: ptj-2000-02}
-editor_notes:
-- 'The bio heading reads "PTG February 2000"; recorded as the Piano Technicians Journal, February 2000 (as labelled).'
 photos:
   portrait: {file: media/drasche-mimi/portrait.jpg, focus: [50, 35]}
   gallery:
@@ -21,7 +19,7 @@ photos:
 
 ## Bios
 
-### PTG February 2000
+### PTJ February 2000
 
 With great sadness we note the death of Mimi Drasche on Sunday, December 12, 1999, at Memorial Hospital, Ormond Beach, FL. Her funeral service was at Grace Lutheran Church where she and Fred had been members since moving from New York 23 years ago. Her husband, Fred, and two nephews, Allen Wild of Reston, VA, and Raymond Drasche of Hicksville, NY, several great nieces and several great, great nieces and nephews, survive her.
 
