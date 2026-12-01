@@ -9,7 +9,7 @@ roles: [Educator, Manufacturer]
 country: USA
 honors:
 - {year: 1976, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
-- {year: 1957, type: Other, title: Man of the Year, award: man-of-the-year, note: In Philadelphia (PTJ May 1968)}
+- {year: 1957, type: Other, title: Man of the Year, award: man-of-the-year, note: In Philadelphia (PTJ May 1968), source: award-lines}
 links:
 - {link: worked for, to: kimball, note: As a teenager, source: ptj-1965-08}
 - {link: worked for, to: charles-frederick-stein-piano-company, as: Founder, when: 1922 to 1944, source: ptj-1968-05}
@@ -24,7 +24,6 @@ links:
 - {link: worked with, to: hughes-harry, note: His student at Polk, source: ptj-1968-05}
 editor_notes:
 - 'Man of the Year 1957 (Philadelphia): award line and Kelso Davis''s tribute agree; recorded as type Other. Mildred Stein''s bio says he never accepted an office in the ASPT; his obituary says he was president of the Chicago local chapter.'
-- 'Source missing for: Man of the Year (1957).'
 photos:
   portrait: {file: media/stein-charles/portrait.jpg, focus: [50, 35]}
 ---

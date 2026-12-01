@@ -8,7 +8,7 @@ roles: [Manufacturer]
 country: USA
 honors:
 - {year: 1988, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
-- {year: 1968, type: Other, title: Man of the Year, award: man-of-the-year, note: Named at the PTG annual convention as a generous sponsor}
+- {year: 1968, type: Other, title: Man of the Year, award: man-of-the-year, note: Named at the PTG annual convention as a generous sponsor, source: award-lines}
 links:
 - {link: worked for, to: dampp-chaser, as: Founder and inventor, when: 1947 to 1986, source: ptj-2001-02}
 - {link: worked with, to: harmon-clayton, note: Tested the Dampp-Chaser, source: ptj-2001-02}
@@ -16,7 +16,6 @@ links:
 editor_notes:
 - 'Man of the Year (1968): award line and obituary agree; recorded as type Other.'
 - 'Death date: "Dec. 13" in the February 2001 issue, year 2000 from Notion.'
-- 'Source missing for: Man of the Year (1968).'
 photos:
   portrait: {file: media/foote-allen/portrait.jpg, focus: [50, 35]}
 ---

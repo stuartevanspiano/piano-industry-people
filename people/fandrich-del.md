@@ -8,7 +8,7 @@ honors:
 - {year: 2010, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2018, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 2023, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
-- {year: 2004, type: Other, title: James H. Burton Award (Pacific Northwest), award: james-h-burton-award}
+- {year: 2004, type: Other, title: James H. Burton Award (Pacific Northwest), award: james-h-burton-award, source: ptj-2023-10}
 links:
 - {link: member of, to: ptg, when: from 1972, note: Joined as a Registered Piano Technician, source: ptj-2023-10}
 - {link: held, to: chapter-officer, note: 'President, vice president, secretary and newsletter editor of two chapters (not named)', source: ptj-2023-10}
@@ -22,7 +22,6 @@ editor_notes:
 - 'Piano Service Manager for the Portland, Oregon Steinway dealership (not named).'
 - Honorary Professor of Technology at the Beijing Light Industry Institute (2001); patent for a soundboard design (1994).
 - 'His own design and remanufacturing plant in Centralia, Washington, and the Fandrich 122 / 48" vertical piano: company not named.'
-- 'Source missing for: James H. Burton Award (Pacific Northwest) (2004).'
 photos:
   portrait: {file: media/fandrich-del/portrait.jpg, focus: [50, 35]}
   gallery:
