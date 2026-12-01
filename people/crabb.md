@@ -9,7 +9,7 @@ honors:
 - {year: 2006, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: ptj-2017-10}
 - {year: 2017, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: ptj-2017-10}
 service:
-- {type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, source: ptj-2017-10}
+- {year: 1987, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1987 to 1989, source: ptj-board-lists}
 - {type: Other, title: IAPBT Secretary-Treasurer, position: iapbt-secretary-treasurer, org: iapbt, source: ptj-2017-10}
 facts:
 - Has lectured in 12 countries, from Australia to Switzerland.

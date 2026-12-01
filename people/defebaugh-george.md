@@ -12,7 +12,8 @@ honors:
 - {year: 1985, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 1988, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 service:
-- {type: PTG Board, title: PTG National Recording Secretary, position: ptg-recording-secretary, note: Six years, source: ptj-1990-08}
+- {year: 1969, type: PTG Board, title: PTG Recording Secretary, position: ptg-recording-secretary, when: 1969 to 1970, note: 1969 start not checked by screenshot, source: ptj-board-lists}
+- {year: 1970, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 1970 to 1975, note: 'Printed "Treasurer / Recording Secretary"', source: ptj-board-lists}
 links:
 - {link: member of, to: aspt, when: from 1954, note: Los Angeles Chapter, source: ptj-1990-08}
 - {link: member of, to: ptg, note: Charter member, source: ptj-1990-08}

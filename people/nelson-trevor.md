@@ -4,7 +4,7 @@ sort: Nelson, Trevor
 initials: TN
 roles: [Concert Technician, Technician]
 service:
-- {year: 2011, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, source: award-lines}
+- {year: 2007, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 2007 to 2012, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, note: 25 years in 2012, source: scrc-2012}
 - {link: held, to: chapter-president, source: scrc-2012}

@@ -8,7 +8,7 @@ country: USA
 honors:
 - {year: 2008, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
-- {year: 2006, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, source: award-lines}
+- {year: 2005, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, when: 2005 to 2007, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, note: 37 years, source: ptj-2023-08}
 - {link: member of, to: portland-or-chapter, source: ptj-2023-08}

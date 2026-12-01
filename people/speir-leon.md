@@ -8,7 +8,9 @@ honors:
 - {year: 2003, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2006, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1994, type: PTG President, title: 'PTG President, 1994 to 1996', position: ptg-president, when: 1994 to 1996, source: award-lines}
+- {year: 1991, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 1991 to 1992, source: ptj-board-lists}
+- {year: 1992, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1992 to 1994, source: ptj-board-lists}
+- {year: 1994, type: PTG President, title: 'PTG President, 1994 to 1996', position: ptg-president, when: 1994 to 1996, source: ptj-board-lists}
 links:
 - {link: member of, to: texas-state-association, source: scrc-2004}
 - {link: member of, to: ptg, source: scrc-2004}

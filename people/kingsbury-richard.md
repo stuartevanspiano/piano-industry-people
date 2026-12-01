@@ -7,7 +7,7 @@ died_on: {date: '2018-11-05', source: ptj-2019-02}
 roles: [Technician]
 country: USA
 service:
-- {year: 1977, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1977 to 1978, source: award-lines}
+- {year: 1977, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1977 to 1978, note: 'Confirmed Sep 1977, Pewaukee, Wisconsin; the change to Peters falls between then and Dec 1978; possibly the same person as Ralph A. Kingsbury, the 1968 President from Wauwatosa, Wisconsin; check', source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, note: Nearly 50 years, source: ptj-2019-02}
 - {link: member of, to: milwaukee-chapter, source: ptj-2019-02}

@@ -12,9 +12,9 @@ honors:
 - {year: 1977, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: ptj-1998-02}
 - {year: 1997, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: ptj-1998-02}
 service:
-- {year: 1966, type: PTG Board, title: Southwest Regional Vice President, position: ptg-regional-vice-president, org: southwest-region, when: 1966 to 1969, approx: true, source: ptj-1998-02, note: Worked out from "two years later" (after joining in 1964) and "SWRVP ... for three years" (to November 1969).}
+- {year: 1966, type: PTG Board, title: Southwest Regional Vice President, position: ptg-regional-vice-president, org: southwest-region, when: 1966 to 1970, note: 'Printed "Southwestern" in Sep 1968, New Orleans; confirmed Oct 1967 and Sep 1968', source: ptj-board-lists}
 - {year: 1969, type: PTG Board, title: Vice President, position: ptg-vice-president, when: '1969', source: ptj-1998-02}
-- {year: 1970, type: PTG President, title: 'PTG President, 1970 to 1972', position: ptg-president, when: 1970 to 1972, source: ptj-1998-02}
+- {year: 1970, type: PTG President, title: 'PTG President, 1970 to 1972', position: ptg-president, when: 1970 to 1972, source: ptj-board-lists}
 facts:
 - Joined PTG on July 4, 1964, and formed the first Louisiana chapter 22 days later with 17 recruits.
 - Traveled with Aubrey Willis and formed 14 new chapters across the Southwest region.

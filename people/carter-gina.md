@@ -12,8 +12,9 @@ honors:
 - {year: 2001, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2001, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
 service:
+- {year: 1992, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1992 to 1995, source: ptj-board-lists}
+- {year: 1995, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1995 to 1996, source: ptj-board-lists, note: 'Called "National Vice President" in the obituary'}
 - {type: PTG Board, title: Regional Vice President, position: ptg-regional-vice-president, source: ptj-2004-04}
-- {type: PTG Board, title: PTG Vice President, position: ptg-vice-president, note: 'Called "National Vice President" in the obituary', source: ptj-2004-04}
 links:
 - {link: member of, to: ptg, source: ptj-2004-04}
 - {link: member of, to: charlotte-chapter, note: Co-founder, source: ptj-2004-04}

@@ -9,6 +9,7 @@ country: USA
 honors:
 - {type: Member of Note, title: Member of Note, award: member-of-note, note: '"The Man Of Note" award; no year', source: award-lines}
 service:
+- {year: 1962, type: PTG Board, title: Southwest Regional Vice President, position: ptg-regional-vice-president, org: southwest-region, when: 1962 to 1966, source: ptj-board-lists}
 - {type: PTG Board, title: Regional Vice President, position: ptg-regional-vice-president, note: '"For several years"; region not given', source: award-lines}
 links:
 - {link: member of, to: aspt, when: from 1946, source: ptj-1981-10}

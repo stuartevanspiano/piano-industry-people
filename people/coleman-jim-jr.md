@@ -7,11 +7,14 @@ country: USA
 honors:
 - {year: 2014, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
-- {year: 2011, type: PTG President, title: 'PTG President, 2011 to 2013', position: ptg-president, when: 2011 to 2013, source: award-lines}
-- {year: 1991, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, source: award-lines}
-- {year: 1994, type: PTG Board, title: 'PTG Secretary-Treasurer, 1994 to 1996', position: ptg-secretary-treasurer, when: 1994 to 1996, source: westpac-2011}
-- {year: 2006, type: PTG Board, title: 'PTG Secretary-Treasurer, 2006 to 2009', position: ptg-secretary-treasurer, when: 2006 to 2009, source: westpac-2011}
-- {year: 2011, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: from 2011, note: '"Currently the Vice President" in WESTPAC 2011', source: westpac-2011}
+- {year: 1991, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1991 to 1994, source: ptj-board-lists}
+- {year: 1995, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 1995 to 1997, source: ptj-board-lists}
+- {year: 1997, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1997 to 1999, source: ptj-board-lists}
+- {year: 2004, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 2004 to 2007, source: ptj-board-lists}
+- {year: 2007, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 2007 to 2009, source: ptj-board-lists}
+- {year: 2009, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2009 to 2011, source: ptj-board-lists, note: '"Currently the Vice President" in WESTPAC 2011'}
+- {year: 2011, type: PTG President, title: 'PTG President, 2011 to 2013', position: ptg-president, when: 2011 to 2013, source: ptj-board-lists}
+- {year: 2019, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 2019 to 2021, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, when: from 1975, source: westpac-2011}
 - {link: worked for, to: c-g-conn, as: Quality Control Engineer, when: 1966 to 1968, note: Piano division, source: westpac-2011}

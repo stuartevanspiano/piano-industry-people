@@ -10,6 +10,7 @@ honors:
 - {type: Other, title: Jimmy Gold Award (TSA/SCRC), award: jimmy-gold-award, source: award-lines}
 service:
 - {year: 2004, type: Institute Director, title: Institute Director, position: national-institute-director, note: Nashville, source: award-lines}
+- {year: 2005, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 2005 to 2007, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, when: from 1975, source: scrc-2012}
 - {link: member of, to: houston-chapter, when: from 1975, source: scrc-2012}

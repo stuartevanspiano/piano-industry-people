@@ -9,9 +9,9 @@ honors:
 - {year: 1991, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 1999, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 service:
-- {year: 1975, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 1975 to 1981, note: Six years before becoming Vice President, source: ptj-1981-11}
-- {year: 1981, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, note: Newly elected in 1981, source: ptj-1981-11}
-- {year: 1982, type: PTG President, title: 'PTG President, 1982 to 1984', position: ptg-president, when: 1982 to 1984, source: award-lines}
+- {year: 1975, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 1975 to 1981, source: ptj-board-lists, note: Six years before becoming Vice President}
+- {year: 1981, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1981 to 1982, source: ptj-board-lists, note: Newly elected in 1981}
+- {year: 1982, type: PTG President, title: 'PTG President, 1982 to 1984', position: ptg-president, when: 1982 to 1984, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, when: from 1963, source: ptj-1981-11}
 - {link: member of, to: kansas-city-chapter, note: A founder, source: ptj-2011-01}

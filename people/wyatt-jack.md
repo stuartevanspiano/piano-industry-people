@@ -14,6 +14,7 @@ honors:
 - {year: 2007, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 service:
 - {year: 1995, type: PTG Board, title: Regional Vice President, position: ptg-regional-vice-president, note: Elected 1995, source: ptj-1996-06}
+- {year: 1995, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 1995 to 2001, source: ptj-board-lists}
 - {type: Other, title: Texas State Association President, position: state-association-president, note: Two years; also vice president, source: ptj-1996-06}
 links:
 - {link: member of, to: texas-state-association, source: ptj-1996-06}

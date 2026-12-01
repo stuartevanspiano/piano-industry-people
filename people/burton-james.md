@@ -11,6 +11,7 @@ honors:
 - {year: 1977, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 1978, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 service:
+- {year: 1963, type: PTG Board, title: West Coastal Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1963 to 1964, source: ptj-board-lists}
 - {year: 1964, approx: true, type: Other, title: PTG Executive Secretary, position: executive-secretary, note: Chosen under President Chuck Burbach, source: ptj-1991-03}
 - {year: 1964, approx: true, type: Other, title: PTJ Editor, position: ptj-editor, note: Came with the Executive Secretary job, source: ptj-1991-03}
 links:
