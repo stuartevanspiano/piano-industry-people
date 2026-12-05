@@ -4,6 +4,11 @@ sort: Cassaday, Barbara
 initials: BC
 roles: []
 country: USA
+service:
+- {year: 2002, type: Other, title: PTG Finance and Administration Manager, position: ptg-staff, source: ptj-staff-lists}
+- {year: 2002, type: Other, title: PTG Interim Director of Operations, position: ptg-staff, source: ptj-staff-lists}
+- {year: 2002, type: Other, title: 'PTG Executive Director, 2002 to 2003', position: ptg-staff, when: 2002 to 2003, source: ptj-staff-lists}
+- {year: 2003, type: Other, title: 'PTG Publisher/Executive Director, 2003 to 2025', position: ptg-staff, when: 2003 to 2025, source: ptj-staff-lists}
 links:
 - {link: worked for, to: ptg, when: from 2000, as: Finance/Administration Manager, source: ptj-2002-09}
 - {link: worked for, to: ptg, when: from 2002, as: Executive Director, source: ptj-2002-09}

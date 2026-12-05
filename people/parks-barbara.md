@@ -4,6 +4,8 @@ sort: Parks, Barbara
 initials: BP
 roles: []
 country: USA
+service:
+- {year: 1984, type: Other, title: 'PTG Executive Director, 1984 to 1987', position: ptg-staff, when: 1984 to 1987, note: Confirmed October 1984 and January 1987, source: ptj-staff-lists}
 links:
 - {link: worked for, to: martin-fromm-and-associates, note: 15 years by 1984, source: ptj-1984-02}
 - {link: worked for, to: ptg, as: Executive Director, when: from 1984, note: 'Through Martin Fromm & Associates', source: ptj-1984-02}

@@ -15,6 +15,7 @@ honors:
 service:
 - {year: 1958, type: PTG Board, title: Central Regional Vice President, position: ptg-regional-vice-president, org: central-region, when: 1958 to 1958, source: ptj-board-lists}
 - {year: 1982, type: Institute Director, title: Institute Director, position: national-institute-director, note: Directed five institutes from 1982 (years not given), source: ptj-2011-11}
+- {year: 2006, type: Other, title: 'PTG Audio Recorder for the Visually Impaired, 2006 to 2013', position: ptg-staff, when: 2006 to 2013, source: ptj-staff-lists}
 links:
 - {link: studied at, to: cincinnati-conservatory-of-music, when: 1948 to 1949, source: ptj-2011-11}
 - {link: taught at, to: cincinnati-conservatory-of-music, when: 1952 to 1956, source: ptj-2011-11}

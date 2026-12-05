@@ -3,6 +3,8 @@ name: Dan Hall
 sort: Hall, Dan
 initials: DH
 roles: []
+service:
+- {year: 1999, type: Other, title: 'PTG Publisher/Executive Director, 1999 to 2002', position: ptg-staff, when: 1999 to 2002, source: ptj-staff-lists}
 editor_notes:
 - 'No bio, awards or roles in Notion.'
 photos:
