@@ -10,7 +10,7 @@ honors:
 - {year: 2023, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 - {year: 2004, type: Other, title: James H. Burton Award (Pacific Northwest), award: james-h-burton-award, source: ptj-2023-10}
 service:
-- {year: 1995, type: Other, title: 'PTJ Contributing Editor, 1995 to 1998', position: ptj-contributing-editor, when: 1995 to 1998, source: ptj-staff-lists}
+- {year: 1995, type: Other, title: 'PTJ Contributing Editor, 1995 to 1998', position: ptj-editorial, when: 1995 to 1998, source: ptj-staff-lists}
 links:
 - {link: member of, to: ptg, when: from 1972, note: Joined as a Registered Piano Technician, source: ptj-2023-10}
 - {link: held, to: chapter-officer, note: 'President, vice president, secretary and newsletter editor of two chapters (not named)', source: ptj-2023-10}

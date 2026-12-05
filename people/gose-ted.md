@@ -12,8 +12,8 @@ honors:
 service:
 - {year: 1946, type: Pre-PTG, title: 'ASPT President, 1946 to 1948', position: aspt-president, when: 1946 to 1948, note: Fourth national president}
 - {type: Pre-PTG, title: ASPT National Secretary, position: aspt-national-secretary, note: First national secretary, source: ptj-1969-11}
-- {year: 1958, type: Other, title: 'PTJ Editor, 1958 to 1961', position: ptj-editor, when: 1958 to 1961, note: Printed as Editor / Technical Editor, source: ptj-staff-lists}
-- {year: 1963, type: Other, title: 'PTJ Editor Emeritus, 1963 to 1964', position: ptj-editor-emeritus, when: 1963 to 1964, note: Technical Forum, source: ptj-staff-lists}
+- {year: 1958, type: Other, title: 'PTJ Editor, 1958 to 1961', position: ptj-editorial, when: 1958 to 1961, note: Printed as Editor / Technical Editor, source: ptj-staff-lists}
+- {year: 1963, type: Other, title: 'PTJ Editor Emeritus, 1963 to 1964', position: ptj-editorial, when: 1963 to 1964, note: Technical Forum, source: ptj-staff-lists}
 links:
 - {link: member of, to: napt, when: from 1924, source: ptj-1969-11}
 - {link: member of, to: aspt, note: Helped form it in 1941; president of its Illinois Division from 1944, source: ptj-1969-11}

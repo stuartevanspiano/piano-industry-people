@@ -9,7 +9,7 @@ country: USA
 honors:
 - {year: 2005, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: westpac-2011}
 service:
-- {year: 2002, type: Other, title: 'PTJ Assistant Editor, 2002 to 2005', position: ptj-assistant-editor, when: 2002 to 2005, source: ptj-staff-lists}
+- {year: 2002, type: Other, title: 'PTJ Assistant Editor, 2002 to 2005', position: ptj-editorial, when: 2002 to 2005, source: ptj-staff-lists}
 links:
 - {link: worked for, to: music-of-the-spheres-pianoworks, as: Founder, when: from 1971, note: 'First shop in Washington, DC', source: westpac-2011}
 - {link: taught at, to: chicago-school-for-piano-technology, note: Co-founder with his wife Oksana; 2004 to 2014, source: ptj-2019-12}

@@ -15,7 +15,7 @@ service:
 - {year: 2001, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 2001 to 2003, source: ptj-board-lists}
 - {year: 2003, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2003 to 2005, source: ptj-board-lists}
 - {year: 2005, type: PTG President, title: 'PTG President, 2005 to 2007', position: ptg-president, when: 2005 to 2007, source: ptj-board-lists}
-- {year: 1994, type: Other, title: PTJ Contributing Editor, position: ptj-contributing-editor, source: ptj-staff-lists}
+- {year: 1994, type: Other, title: PTJ Contributing Editor, position: ptj-editorial, source: ptj-staff-lists}
 links:
 - {link: worked for, to: university-of-missouri-kansas-city, as: College technician, source: scrc-2014}
 photos:

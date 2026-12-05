@@ -10,7 +10,7 @@ honors:
 - {year: 1991, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2010, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, note: 'Received June 25, 2010 at Las Vegas (WMU 2011)', source: award-lines}
 service:
-- {year: 1977, type: Other, title: 'PTJ Technical Editor, 1977 to 1978', position: ptj-technical-editor, when: 1977 to 1978, source: ptj-staff-lists}
+- {year: 1977, type: Other, title: 'PTJ Technical Editor, 1977 to 1978', position: ptj-editorial, when: 1977 to 1978, source: ptj-staff-lists}
 links:
 - {link: worked for, to: indiana-university, as: Assistant piano technician, when: from 1970, source: wmu-2011-hong-yat-lam}
 - {link: worked for, to: western-michigan-university, as: Piano technician, when: from 1973, note: School of Music; 43 years (obituary), source: wmu-2011-hong-yat-lam}

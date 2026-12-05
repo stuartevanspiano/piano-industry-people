@@ -12,7 +12,7 @@ honors:
 - {year: 1996, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 - {year: 2005, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: ptj-photo-captions}
 service:
-- {year: 1997, type: Other, title: 'PTJ Contributing Editor, 1997 to 1999', position: ptj-contributing-editor, when: 1997 to 1999, source: ptj-staff-lists}
+- {year: 1997, type: Other, title: 'PTJ Contributing Editor, 1997 to 1999', position: ptj-editorial, when: 1997 to 1999, source: ptj-staff-lists}
 links:
 - {link: member of, to: phoenix-chapter, when: '1960', note: Helped form the chapter, source: westpac-2013}
 - {link: worked for, to: c-g-conn, source: namm-coleman-jim-sr}

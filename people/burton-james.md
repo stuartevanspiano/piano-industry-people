@@ -13,8 +13,8 @@ honors:
 service:
 - {year: 1963, type: PTG Board, title: West Coastal Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1963 to 1964, source: ptj-board-lists}
 - {year: 1964, approx: true, type: Other, title: PTG Executive Secretary, position: executive-secretary, note: Chosen under President Chuck Burbach, source: ptj-1991-03}
-- {year: 1965, type: Other, title: 'PTJ Managing Editor, 1965 to 1972', position: ptj-managing-editor, when: 1965 to 1972, source: ptj-staff-lists}
-- {year: 1973, type: Other, title: 'PTJ Editor, 1973 to 1977', position: ptj-editor, when: 1973 to 1977, source: ptj-staff-lists}
+- {year: 1965, type: Other, title: 'PTJ Managing Editor, 1965 to 1972', position: ptj-editorial, when: 1965 to 1972, source: ptj-staff-lists}
+- {year: 1973, type: Other, title: 'PTJ Editor, 1973 to 1977', position: ptj-editorial, when: 1973 to 1977, source: ptj-staff-lists}
 links:
 - {link: worked for, to: burton-piano-shop, as: Co-founder, note: With his brother Bob; Jack Caskey joined in 1951, source: ptj-1991-03}
 - {link: worked with, to: burton-robert, note: Brother; Burton Piano Shop, source: ptj-1991-03}

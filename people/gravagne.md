@@ -14,7 +14,7 @@ honors:
 - {year: 2016, type: Other, title: Sid Stone Service Award, award: sid-stone-service-award, source: ptj-2019-10}
 - {year: 2019, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: ptj-2026-06}
 service:
-- {year: 1994, type: Other, title: 'PTJ Contributing Editor, 1994 to 1996', position: ptj-contributing-editor, when: 1994 to 1996, source: ptj-staff-lists}
+- {year: 1994, type: Other, title: 'PTJ Contributing Editor, 1994 to 1996', position: ptj-editorial, when: 1994 to 1996, source: ptj-staff-lists}
 facts:
 - Wrote the "Good Vibrations" series for the Journal (1987 to 1993) and started "Action Geometry" in 2018.
 - Waited 25 years between Member of Note (1994) and the Golden Hammer (2019).

@@ -8,7 +8,7 @@ honors:
 - {year: 1971, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 - {year: 1982, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1967, type: Other, title: 'PTJ Associate Editor, 1967 to 1970', position: ptj-associate-editor, when: 1967 to 1970, note: 'Larry''s Corner; named in the 1967 to 1970 masthead', source: ptj-staff-lists}
+- {year: 1967, type: Other, title: 'PTJ Associate Editor, 1967 to 1970', position: ptj-editorial, when: 1967 to 1970, note: 'Larry''s Corner; named in the 1967 to 1970 masthead', source: ptj-staff-lists}
 links:
 - {link: member of, to: aspt, when: from 1952, source: ptj-1983-09}
 - {link: member of, to: ptg, note: Charter member; Life Member, source: ptj-1983-09}

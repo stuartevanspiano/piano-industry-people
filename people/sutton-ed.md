@@ -8,11 +8,11 @@ honors:
 - {year: 2016, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 2023, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
 service:
-- {year: 1999, type: Other, title: 'PTJ Contributing Editor, 1999 to 2000', position: ptj-contributing-editor, when: 1999 to 2000, source: ptj-staff-lists}
-- {year: 2006, type: Other, title: 'PTJ Assistant Editor, 2006 to 2007', position: ptj-assistant-editor, when: 2006 to 2007, source: ptj-staff-lists}
-- {year: 2007, type: Other, title: PTJ Technical Editor, position: ptj-technical-editor, source: ptj-staff-lists}
-- {year: 2007, type: Other, title: 'PTJ Editor, 2007 to 2015', position: ptj-editor, when: 2007 to 2015, source: ptj-staff-lists}
-- {year: 2016, type: Other, title: 'PTJ Editorial Staff, 2016 to 2019', position: ptj-editorial-staff, when: 2016 to 2019, source: ptj-staff-lists}
+- {year: 1999, type: Other, title: 'PTJ Contributing Editor, 1999 to 2000', position: ptj-editorial, when: 1999 to 2000, source: ptj-staff-lists}
+- {year: 2006, type: Other, title: 'PTJ Assistant Editor, 2006 to 2007', position: ptj-editorial, when: 2006 to 2007, source: ptj-staff-lists}
+- {year: 2007, type: Other, title: PTJ Technical Editor, position: ptj-editorial, source: ptj-staff-lists}
+- {year: 2007, type: Other, title: 'PTJ Editor, 2007 to 2015', position: ptj-editorial, when: 2007 to 2015, source: ptj-staff-lists}
+- {year: 2016, type: Other, title: 'PTJ Editorial Staff, 2016 to 2019', position: ptj-editorial, when: 2016 to 2019, source: ptj-staff-lists}
 links:
 - {link: member of, to: ptg, note: RPT, source: ptj-2023-10}
 editor_notes:

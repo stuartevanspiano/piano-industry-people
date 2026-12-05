@@ -183,7 +183,7 @@ def card_tags(p):
         name = g.awards[r['award']]['name'] if r.get('award') else r['title']
         t.append(('hon', f'{name} {r["year"]}' if r.get('year') else name))
     for r in p['service']:
-        label = g.positions[r['position']]['name']
+        label = g.row_label(r)
         if r['position'] == 'ptg-regional-vice-president':   # NERVP, SERVP, ... ; plain RVP if the region is unknown (Sean 11/25)
             label = 'PTG ' + (g.organizations.get(r.get('org') or '', {}).get('abbr') or '') + 'RVP'
         t.append(('svc', label + (f' {when(r)}' if when(r) else '')))
@@ -320,7 +320,7 @@ def person_page(p, imgs):
     svc = []
     for r in p['service']:
         org = (', ' + link('organizations', r['org'], d)) if r.get('org') and g.organizations[r['org']]['kind'] != 'PTG' else ''
-        svc.append((r, office_icon(r), f'{link("positions", r["position"], d)}{org}', r.get('source')))
+        svc.append((r, office_icon(r), f'{link("positions", r["position"], d, g.row_role(r))}{org}', r.get('source')))
     for l in p['links']:
         if l['link'] == 'held':
             at = l.get('at')
@@ -493,9 +493,26 @@ def award_page(a):
 
 def position_page(pos):
     d = 1
-    rows = ''.join(f'<tr><td>{when_html(r)}</td><td>{link("people", p["id"], d)}</td>'
-                   f'<td>{link("organizations", at, d) if at and g.organizations[at]["kind"] != "PTG" else ""}</td><td class="mute">{e(src_label(r.get("source")))}</td></tr>'
-                   for p, r, at in g.holders(pos['id']))
+    def table_rows(holders):
+        return ''.join(f'<tr><td>{when_html(r)}</td><td>{link("people", p["id"], d)}</td>'
+                       f'<td>{link("organizations", at, d) if at and g.organizations[at]["kind"] != "PTG" else ""}</td><td class="mute">{e(src_label(r.get("source")))}</td></tr>'
+                       for p, r, at in holders)
+    holders = g.holders(pos['id'])
+    rows = table_rows(holders)
+    if pos.get('roles'):   # one page, one table per role (PTJ Editorial, Stuart 12/5)
+        order = list(pos['roles']) + sorted({g.row_role(r) for _, r, _ in holders} - set(pos['roles']))
+        head = '<thead><tr><th>Years</th><th>Person</th><th>Region or chapter</th><th>Source</th></tr></thead>'
+        secs = ''.join(f'<section><h2>{e(role)}</h2><div class="scroll"><table class="list">{head}<tbody>{table_rows(hs)}</tbody></table></div></section>'
+                       for role in order for hs in [[h for h in holders if g.row_role(h[1]) == role]] if hs)
+        jump = ' · '.join(f'<a href="#{re.sub(r"[^a-z0-9]+", "-", role.lower())}">{e(role)}</a>' for role in order
+                          if any(g.row_role(h[1]) == role for h in holders))
+        secs = re.sub(r'<section><h2>([^<]+)</h2>', lambda m: f'<section id="{re.sub(r"[^a-z0-9]+", "-", html.unescape(m.group(1)).lower())}"><h2>{m.group(1)}</h2>', secs)
+        body = f'''<div style="display:flex;flex-direction:column;gap:10px"><a class="back" href="index.html">← Positions</a>
+<span class="tags"><span class="tag svc">{e(pos.get("group", "Service"))}</span><span class="tag">{e(pos.get("level", "").capitalize())} level</span></span>
+<h1>{e(pos["name"])}</h1><p class="lede">{e(pos.get("body", ""))}{f' Part of {link("organizations", pos["part_of"], d)}.' if pos.get('part_of') else ''}</p>
+<p class="small">{jump}</p></div>{secs}'''
+        (SITE / 'positions' / f'{pos["id"]}.html').write_text(page(pos['name'], body, d, 'positions'), encoding='utf-8')
+        return
     part = f' Part of {link("organizations", pos["part_of"], d)}.' if pos.get('part_of') else ''
     body = f'''<div style="display:flex;flex-direction:column;gap:10px"><a class="back" href="index.html">← Positions</a>
 <span class="tags"><span class="tag svc">{e(pos.get("group", "Service"))}</span><span class="tag">{e(pos.get("level", "").capitalize())} level</span></span>
