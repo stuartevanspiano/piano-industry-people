@@ -3,7 +3,7 @@
 Usage: python3 scripts/build_site.py      (needs PyYAML and Pillow)
 Then open site/index.html, or publish the site/ folder.
 """
-import html, json, re, shutil
+import datetime, html, json, re, shutil
 from PIL import Image
 from pirlib import ROOT
 from graph import load, WORK_ROLES, HONOR_GROUPS, SERVICE_GROUPS
@@ -501,14 +501,94 @@ def group_photos(ent, d):
     return f'<section id="photos"><h2>Photos</h2><div class="gal wide">{figs}</div></section>'
 
 
+def part_html(pos, d):
+    """'Part of' line: the parent seat or board page if there is one, else the organization."""
+    if pos.get('parent'):
+        return f' Part of {link("positions", pos["parent"], d)}.'
+    return f' Part of {link("organizations", pos["part_of"], d)}.' if pos.get('part_of') else ''
+
+
+def seat_children(pos):
+    kids = [p for p in g.positions.values() if p.get('parent') == pos['id']]
+    order = pos.get('seats') or []
+    return sorted(kids, key=lambda k: (order.index(k['id']) if k['id'] in order else len(order), k['name']))
+
+
+def seat_holders(pos):
+    hs = g.holders(pos.get('of') or pos['id'])
+    return [h for h in hs if h[2] == pos['region']] if pos.get('region') else hs
+
+
+def seats_html(pos, d):
+    kids = seat_children(pos)
+    if not kids:
+        return ''
+    title = 'Regions' if all(k.get('region') for k in kids) else 'Seats'
+    items = ''.join(f'<li><span>{link("positions", k["id"], d)} <span class="mute small">{len({h[0]["id"] for h in seat_holders(k)})} in the register</span></span></li>' for k in kids)
+    return f'<section><h2>{title}</h2><ul class="rows">{items}</ul></section>'
+
+
+def term_years(r):
+    """Term start years a row covers: 'when: 1997 to 2000' -> 1997, 1998, 1999; 'from 2020' runs to this year."""
+    y = r.get('year')
+    if not isinstance(y, int):
+        return []
+    w = str(r.get('when') or '')
+    nums = [int(x) for x in re.findall(r'\b(?:19|20)\d\d\b', w)]
+    if w.startswith('from'):
+        return list(range(y, datetime.date.today().year + 1))
+    end = max([y] + nums)
+    return list(range(y, end)) if end > y else [y]
+
+
+def board_years_html(pos, d):
+    """The whole board, term by term, from the seat pages under this one (PTG Board of Directors, Stuart 12/5)."""
+    cols = {}
+    def walk(p):
+        for k in seat_children(p):
+            if seat_children(k):
+                walk(k)
+            elif not k.get('region'):
+                cols.setdefault(k['id'], k)
+            else:
+                cols.setdefault(k['id'], k)
+    walk(pos)
+    main = ['ptg-president', 'ptg-vice-president', 'ptg-secretary-treasurer']
+    grid = {}
+    for sid, k in cols.items():
+        for p, r, at in seat_holders(k):
+            for y in term_years(r):
+                key = sid if sid in main else ('rvp' if k.get('region') else 'other')
+                label = link('people', p['id'], d)
+                if key == 'rvp':
+                    label = f'<span class="mute">{e(k["name"].replace(" Regional Vice President", ""))}:</span> {label}'
+                elif key == 'other':
+                    label = f'<span class="mute">{e(g.row_label(r) if r.get("position") else k["name"])}:</span> {label}'
+                cell = grid.setdefault(y, {}).setdefault(key, [])
+                if label not in cell:
+                    cell.append(label)
+    if not grid:
+        return ''
+    heads = ['President', 'Vice President', 'Secretary-Treasurer', 'Regional Vice Presidents', 'Other seats']
+    keys = main + ['rvp', 'other']
+    body = ''.join(f'<tr><td class="when">{y}–{str(y + 1)[2:]}</td>' + ''.join(f'<td>{"<br>".join(grid[y].get(k, []))}</td>' for k in keys) + '</tr>'
+                   for y in sorted(grid, reverse=True))
+    return (f'<section id="by-year"><h2>The board by year</h2><p class="small mute">Terms run from one convention to the next. '
+            f'Read from the dated rows on each seat page; a gap means the register has no dated row for that seat that year.</p>'
+            f'<div class="scroll"><table class="list"><thead><tr><th>Term</th>{"".join(f"<th>{h}</th>" for h in heads)}</tr></thead><tbody>{body}</tbody></table></div></section>')
+
+
 def position_page(pos):
     d = 1
     def table_rows(holders):
         return ''.join(f'<tr><td>{when_html(r)}</td><td>{link("people", p["id"], d)}</td>'
                        f'<td>{link("organizations", at, d) if at and g.organizations[at]["kind"] != "PTG" else ""}</td><td class="mute">{e(src_label(r.get("source")))}</td></tr>'
                        for p, r, at in holders)
-    holders = g.holders(pos['id'])
+    holders = g.holders(pos.get('of') or pos['id'])   # `of` + `region`: a region sub-page of the RVP seat (Stuart 12/5)
+    if pos.get('region'):
+        holders = [h for h in holders if h[2] == pos['region']]
     rows = table_rows(holders)
+    extra = seats_html(pos, d) + (board_years_html(pos, d) if pos.get('board_years') else '') + group_photos(pos, d)
     if pos.get('roles'):   # one page, one table per role (PTJ Editorial, Stuart 12/5)
         order = list(pos['roles']) + sorted({g.row_role(r) for _, r, _ in holders} - set(pos['roles']))
         head = '<thead><tr><th>Years</th><th>Person</th><th>Region or chapter</th><th>Source</th></tr></thead>'
@@ -519,15 +599,15 @@ def position_page(pos):
         secs = re.sub(r'<section><h2>([^<]+)</h2>', lambda m: f'<section id="{re.sub(r"[^a-z0-9]+", "-", html.unescape(m.group(1)).lower())}"><h2>{m.group(1)}</h2>', secs)
         body = f'''<div style="display:flex;flex-direction:column;gap:10px"><a class="back" href="index.html">← Positions</a>
 <span class="tags"><span class="tag svc">{e(pos.get("group", "Service"))}</span><span class="tag">{e(pos.get("level", "").capitalize())} level</span></span>
-<h1>{e(pos["name"])}</h1><p class="lede">{e(pos.get("body", ""))}{f' Part of {link("organizations", pos["part_of"], d)}.' if pos.get('part_of') else ''}</p>
-<p class="small">{jump}</p></div>{secs}{group_photos(pos, d)}'''
+<h1>{e(pos["name"])}</h1><p class="lede">{e(pos.get("body", ""))}{part_html(pos, d)}</p>
+<p class="small">{jump}</p></div>{secs}{extra}'''
         (SITE / 'positions' / f'{pos["id"]}.html').write_text(page(pos['name'], body, d, 'positions'), encoding='utf-8')
         return
-    part = f' Part of {link("organizations", pos["part_of"], d)}.' if pos.get('part_of') else ''
+    part = part_html(pos, d)
     body = f'''<div style="display:flex;flex-direction:column;gap:10px"><a class="back" href="index.html">← Positions</a>
 <span class="tags"><span class="tag svc">{e(pos.get("group", "Service"))}</span><span class="tag">{e(pos.get("level", "").capitalize())} level</span></span>
 <h1>{e(pos["name"])}</h1><p class="lede">{e(pos.get("body", ""))}{part}</p></div>
-<section><h2>Who held it</h2><div class="scroll"><table class="list"><thead><tr><th>Years</th><th>Person</th><th>Region or chapter</th><th>Source</th></tr></thead><tbody>{rows or '<tr><td colspan=4 class="faint">No one in the register yet</td></tr>'}</tbody></table></div></section>{group_photos(pos, d)}'''
+{'' if pos.get('board_years') and not rows else f'''<section><h2>Who held it</h2><div class="scroll"><table class="list"><thead><tr><th>Years</th><th>Person</th><th>Region or chapter</th><th>Source</th></tr></thead><tbody>{rows or '<tr><td colspan=4 class="faint">No one in the register yet</td></tr>'}</tbody></table></div></section>'''}{extra}'''
     (SITE / 'positions' / f'{pos["id"]}.html').write_text(page(pos['name'], body, d, 'positions'), encoding='utf-8')
 
 

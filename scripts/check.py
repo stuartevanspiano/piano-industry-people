@@ -63,6 +63,18 @@ for kind in ('positions', 'organizations'):   # group photos (Stuart 12/5)
                 err(f'{kind}/{x["id"]}.md', f'photo file not found: {ref.get("file")}')
             if ref.get('source') and ref['source'] not in g.sources:
                 err(f'{kind}/{x["id"]}.md', f'source "{ref["source"]}" is not listed in data/sources.yml')
+for p in g.positions.values():   # board hub and region sub-pages (Stuart 12/5)
+    where = f'positions/{p["id"]}.md'
+    for key in ('parent', 'of'):
+        if p.get(key) and p[key] not in g.positions:
+            err(where, f'{key} "{p[key]}" has no position file')
+    if p.get('region') and p['region'] not in g.organizations:
+        err(where, f'region "{p["region"]}" has no organization file')
+    if p.get('region') and not p.get('of'):
+        err(where, 'a region sub-page needs "of" (the seat it narrows)')
+    for s in p.get('seats') or []:
+        if g.positions.get(s, {}).get('parent') != p['id']:
+            err(where, f'seat "{s}" is not a position with parent: {p["id"]}')
 for p in g.positions.values():
     if p.get('part_of') and p['part_of'] not in g.organizations:
         err(f'positions/{p["id"]}.md', f'part_of "{p["part_of"]}" has no organization file')

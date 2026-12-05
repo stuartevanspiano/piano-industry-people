@@ -3,6 +3,7 @@ name: PTG President
 group: Service
 level: national
 part_of: ptg
+parent: ptg-board
 photos:
   gallery:
   - {caption: 'Leon Speir, Taylor Mackinnon, Ron Berry, Dave Durben, Ernie Preuitt, Nolan Zeringue.', file: media/ptg-president/past-presidents-2006.jpg, label: 'Past presidents, 2006', source: ptj-group-photos, year: 2006}
