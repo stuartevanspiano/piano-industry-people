@@ -6,6 +6,8 @@ roles: [Technician]
 country: USA
 honors:
 - {year: 2025, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
+service:
+- {year: 2016, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 2016 to 2017, note: In the 2016–2017 board photo, source: ptj-group-photos}
 links:
 - {link: trained under, to: preuitt-ernest, note: '"Apprentice"', source: mrco-2026}
 - {link: worked for, to: university-of-missouri-columbia, as: Piano technician, when: from 2008, source: mrco-2026}

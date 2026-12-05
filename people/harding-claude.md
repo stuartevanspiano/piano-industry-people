@@ -11,6 +11,8 @@ honors:
 service:
 - {year: 2004, type: Institute Director, title: Institute Director, position: national-institute-director, note: Nashville, source: scrc-2012}
 - {year: 2005, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 2005 to 2007, source: ptj-board-lists}
+- {year: 2014, type: PTG Foundation, title: 'PTG Foundation Secretary/Treasurer', position: ptg-foundation, role: PTG Foundation Secretary-Treasurer, when: 2014 to 2015, source: ptj-2014-09}
+- {year: 2016, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 2016 to 2017, note: In the 2016–2017 board photo, source: ptj-group-photos}
 links:
 - {link: member of, to: ptg, when: from 1975, source: scrc-2012}
 - {link: member of, to: houston-chapter, when: from 1975, source: scrc-2012}

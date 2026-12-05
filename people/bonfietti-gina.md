@@ -6,6 +6,7 @@ roles: [Educator, Technician]
 country: USA
 service:
 - {year: 2022, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 2022 to 2024, source: ptj-board-lists, note: Current in June 2023}
+- {year: 2026, type: PTG Foundation, title: PTG Foundation President, position: ptg-foundation, when: 2026 to 2027, source: ptj-group-photos}
 links:
 - {link: member of, to: connecticut-chapter, note: Over 30 years (as of 2023), source: ptj-2023-06}
 - {link: member of, to: ptg, source: ptj-2023-06}

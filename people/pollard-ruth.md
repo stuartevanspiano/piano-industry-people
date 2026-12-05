@@ -8,7 +8,7 @@ died_on: {date: '1993-09-26', source: ptj-1993-12}
 roles: []
 country: USA
 service:
-- {type: PTG Auxiliary, title: PTG Auxiliary President, position: ptg-auxiliary-president, note: The first, source: ptj-1993-12}
+- {type: PTG Auxiliary, title: PTG Auxiliary President, position: ptg-auxiliary-board, note: The first, source: ptj-1993-12}
 photos:
   portrait: {file: media/pollard-ruth/portrait.jpg, focus: [50, 35]}
 ---

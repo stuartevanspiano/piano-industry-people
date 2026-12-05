@@ -14,6 +14,7 @@ service:
 - {year: 2002, type: Other, title: PTG Meetings and Convention Manager, position: ptg-staff, source: ptj-staff-lists}
 - {year: 2002, type: Other, title: PTG Membership/Convention Director, position: ptg-staff, source: ptj-staff-lists}
 - {year: 2002, type: Other, title: 'PTG Membership/Convention Manager, 2002 to 2006', position: ptg-staff, when: 2002 to 2006, source: ptj-staff-lists}
+- {year: 2023, type: Other, title: PTG Member Services and Convention Coordinator, position: ptg-staff, when: '2023', source: ptj-group-photos}
 links:
 - {link: worked with, to: baldassin-rick, note: Presented the award for the Awards Committee, source: ptj-2021-10}
 editor_notes:

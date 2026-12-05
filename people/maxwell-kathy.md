@@ -10,6 +10,7 @@ service:
 - {year: 2002, type: Other, title: 'PTG Membership & Educational Services Manager', position: ptg-staff, source: ptj-staff-lists}
 - {year: 2002, type: Other, title: PTG Development/Merchandise Director, position: ptg-staff, source: ptj-staff-lists}
 - {year: 2002, type: Other, title: 'PTG Development/Merchandise Manager, 2002 to 2006', position: ptg-staff, when: 2002 to 2006, source: ptj-staff-lists}
+- {year: 2023, type: Other, title: 'PTG Education/Certification and Project Development', position: ptg-staff, when: '2023', source: ptj-group-photos}
 links:
 - {link: worked for, to: ptg, as: Staff, when: from 2000, note: Educational and training programs, source: namm-maxwell-kathy}
 photos:

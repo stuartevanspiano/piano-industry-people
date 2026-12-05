@@ -10,7 +10,9 @@ honors:
 - {year: 2024, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 2026, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 service:
-- {type: PTG Foundation, title: PTG Foundation President, position: ptg-foundation-president, note: President of the Foundation Board, source: namm-meekins-joyce}
+- {type: PTG Foundation, title: PTG Foundation President, position: ptg-foundation, note: President of the Foundation Board, source: namm-meekins-joyce}
+- {year: 2014, type: PTG Foundation, title: PTG Foundation Director, position: ptg-foundation, when: 2014 to 2015, source: ptj-2014-09}
+- {year: 2016, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 2016 to 2017, note: In the 2016–2017 board photo, source: ptj-group-photos}
 links:
 - {link: trained under, to: eaton-wendell, when: 1975 to 1979, note: Four-year apprenticeship, source: ptj-2026-10}
 - {link: trained under, to: willis-aubrey, note: Correspondence course, source: ptj-2026-10}

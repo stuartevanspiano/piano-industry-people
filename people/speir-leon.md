@@ -11,6 +11,7 @@ service:
 - {year: 1991, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 1991 to 1992, source: ptj-board-lists}
 - {year: 1992, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1992 to 1994, source: ptj-board-lists}
 - {year: 1994, type: PTG President, title: 'PTG President, 1994 to 1996', position: ptg-president, when: 1994 to 1996, source: ptj-board-lists}
+- {year: 2014, type: PTG Foundation, title: PTG Foundation Director Emeritus, position: ptg-foundation, when: 2014 to 2015, note: Listed as Emeritus, source: ptj-2014-09}
 links:
 - {link: member of, to: texas-state-association, source: scrc-2004}
 - {link: member of, to: ptg, source: scrc-2004}

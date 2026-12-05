@@ -24,6 +24,8 @@ roles:
 - PTG Meetings and Convention Manager
 - PTG Membership/Convention Director
 - PTG Membership/Convention Manager
+- PTG Member Services and Convention Coordinator
+- PTG Education/Certification and Project Development
 - PTG Development/Merchandise Director
 - PTG Development/Merchandise Manager
 - PTG Advertising/Promotions & Electronic Services Coordinator
@@ -31,6 +33,7 @@ roles:
 - PTG Advertising/Promotions Manager
 - PTG Marketing Manager
 - PTG Marketing
+- PTG Sales and Marketing
 - PTG Subscriptions/Advertising
 - PTG Subscriptions
 - PTG Technical Service Manager
@@ -41,6 +44,10 @@ roles:
 - PTG Recorded Journal Reader
 - PTG Journal On Tape Reader
 - PTG Audio Recorder for the Visually Impaired
+photos:
+  gallery:
+  - {caption: 'Cindy Stephens, Kayoko Forrest, Kathy Maxwell, Sandy Roady, Dawn Dan-Irabor. Not shown: Shawn Bruce, Danni Altman-Newell.', file: media/ptg-staff/staff-2026.jpg, label: 'Home office staff, 2026', source: ptj-group-photos, year: 2026}
+  - {caption: 'Barb Cassaday, PTG Executive Director; Kathy Overhoff, seasonal employee; Kayoko Forrest; Sandy Roady, Member Services and Convention Coordinator. Missing: Kathy Maxwell, Education/Certification and Project Development; Shawn Bruce, Sales and Marketing.', file: media/ptg-staff/staff-2023.jpg, label: 'Home office staff, 2023', source: ptj-group-photos, year: 2023}
 ---
 
 The staff of the Piano Technicians Guild's headquarters, grouped by the title printed in the Journal's staff box and masthead.

@@ -56,6 +56,13 @@ for a in g.awards.values():
 for o in g.organizations.values():
     if o.get('part_of') and o['part_of'] not in g.organizations:
         err(f'organizations/{o["id"]}.md', f'part_of "{o["part_of"]}" has no organization file')
+for kind in ('positions', 'organizations'):   # group photos (Stuart 12/5)
+    for x in getattr(g, kind).values():
+        for ref in (x.get('photos') or {}).get('gallery') or []:
+            if not (ROOT / ref.get('file', '')).is_file():
+                err(f'{kind}/{x["id"]}.md', f'photo file not found: {ref.get("file")}')
+            if ref.get('source') and ref['source'] not in g.sources:
+                err(f'{kind}/{x["id"]}.md', f'source "{ref["source"]}" is not listed in data/sources.yml')
 for p in g.positions.values():
     if p.get('part_of') and p['part_of'] not in g.organizations:
         err(f'positions/{p["id"]}.md', f'part_of "{p["part_of"]}" has no organization file')

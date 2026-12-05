@@ -15,6 +15,8 @@ service:
 - {year: 1984, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1984 to 1986, source: ptj-board-lists}
 - {year: 1986, type: PTG President, title: 'PTG President, 1986 to 1988', position: ptg-president, when: 1986 to 1988, source: ptj-board-lists}
 - {year: 1996, type: PTG President, title: 'PTG President, 1996 to 1998', position: ptg-president, when: 1996 to 1998, source: ptj-board-lists}
+- {year: 1999, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 1999 to 2000, note: 'Printed "PTGF Board Members" in the 1999–2000 photo', source: ptj-group-photos}
+- {year: 2014, type: PTG Foundation, title: PTG Foundation Director Emeritus, position: ptg-foundation, when: 2014 to 2015, note: Listed as Emeritus, source: ptj-2014-09}
 links:
 - {link: member of, to: ptg, source: ptj-2025-11}
 - {link: member of, to: washington-dc-chapter, source: ptj-2025-11}

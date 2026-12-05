@@ -9,7 +9,9 @@ honors:
 - {year: 2021, type: Member of Note, title: Member of Note, award: member-of-note, source: scrc-2025}
 service:
 - {year: 1984, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 1984 to 1986, note: Confirmed Oct 1984, source: ptj-board-lists}
-- {type: PTG Foundation, title: PTG Foundation Director, position: ptg-foundation-director, note: Two years, source: scrc-2019}
+- {type: PTG Foundation, title: PTG Foundation Director, position: ptg-foundation, note: Two years, source: scrc-2019}
+- {year: 2014, type: PTG Foundation, title: PTG Foundation Director, position: ptg-foundation, when: 2014 to 2015, source: ptj-2014-09}
+- {year: 2016, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 2016 to 2017, note: In the 2016–2017 board photo; printed Willem Blees, source: ptj-group-photos}
 links:
 - {link: member of, to: ptg, source: scrc-2019}
 - {link: member of, to: central-florida-chapter, source: scrc-2025}
