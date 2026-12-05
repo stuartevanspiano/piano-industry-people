@@ -10,7 +10,7 @@ honors:
 - {year: 1976, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
 - {year: 1958, type: PTG Board, title: Southwest Regional Vice President, position: ptg-regional-vice-president, org: southwest-region, when: 1958 to 1962, source: ptj-board-lists}
-- {year: 1962, type: Other, title: PTJ Technical Editor, position: ptj-technical-editor, note: 'Printed as Technical Forum Editor; named at Wichita, winter 1962', source: ptj-1969-03}
+- {year: 1962, type: Other, title: 'PTJ Technical Editor, 1962 to 1969', position: ptj-technical-editor, when: 1962 to 1969, note: 'Printed as Technical Editor / Editor, Technical Forum; named at Wichita, winter 1962', source: ptj-staff-lists}
 links:
 - {link: studied at, to: polk-piano-tuning-school, note: 'Valparaiso, Ind.', source: ptj-1969-03}
 - {link: member of, to: houston-chapter, source: ptj-1969-03}

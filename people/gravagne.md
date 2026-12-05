@@ -14,7 +14,7 @@ honors:
 - {year: 2016, type: Other, title: Sid Stone Service Award, award: sid-stone-service-award, source: ptj-2019-10}
 - {year: 2019, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: ptj-2026-06}
 service:
-- {type: Other, title: PTJ Technical Editor, position: ptj-technical-editor, source: ptj-2026-06}
+- {year: 1994, type: Other, title: 'PTJ Contributing Editor, 1994 to 1996', position: ptj-contributing-editor, when: 1994 to 1996, source: ptj-staff-lists}
 facts:
 - Wrote the "Good Vibrations" series for the Journal (1987 to 1993) and started "Action Geometry" in 2018.
 - Waited 25 years between Member of Note (1994) and the Golden Hammer (2019).
@@ -49,6 +49,7 @@ editor_notes:
 - 'General schools (William Paterson University, Penn State) have no pages or links (Sean, 11/24); the education is in the bios.'
 - 'Institute Director roles (1989 South Central Regional Convention, WestPac III 2013) were regional: not recorded (Sean, 11/21). The 1989 event is the South Central one; Southwest is not a PTG region, so the 2019 bio wording "Southwest Regional Conference" is not used.'
 - 'Married to Peg Gravagne, RPT: no link type for family.'
+- 'Technical Editor: his June 2026 PTJ bio was read as PTG Technical Editor; the staff list prints him only as Contributing Editor 1994 to 1996.'
 ---
 
 ## Bios

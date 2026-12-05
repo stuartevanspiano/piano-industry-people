@@ -8,7 +8,7 @@ country: USA
 honors:
 - {year: 1983, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
-- {year: 1978, type: Other, title: PTJ Technical Editor, position: ptj-technical-editor, when: from 1978, note: From the November 1978 issue, source: ptj-1978-09}
+- {year: 1978, type: Other, title: 'PTJ Technical Editor, 1978 to 1987', position: ptj-technical-editor, when: 1978 to 1987, note: 'From the November 1978 issue; read in staff lists to January 1990, probably stale after 1987', source: ptj-staff-lists}
 links:
 - {link: member of, to: cincinnati-chapter, when: from 1973, note: Craftsman member, source: ptj-1978-09}
 - {link: held, to: chapter-president, at: cincinnati-chapter, when: from 1978, note: Newly elected in 1978, source: ptj-1978-09}

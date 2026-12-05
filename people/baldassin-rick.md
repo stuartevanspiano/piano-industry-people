@@ -12,7 +12,8 @@ honors:
 - {year: 2022, type: Other, title: Louis Renner Award of Excellence, source: ptj-photo-captions}
 - {year: 2007, type: Other, title: James H. Burton Award (Pacific Northwest), award: james-h-burton-award, source: editor-2026-11-28}
 service:
-- {year: 1987, type: Other, title: 'PTJ Tuning Editor, 1987 to 1991', position: ptj-tuning-editor, when: 1987 to 1991, source: westpac-2011}
+- {year: 1987, type: Other, title: PTJ Assistant Technical Editor, position: ptj-assistant-technical-editor, note: Confirmed August 1987, source: ptj-staff-lists}
+- {year: 1987, type: Other, title: 'PTJ Tuning Editor, 1987 to 1992', position: ptj-tuning-editor, when: 1987 to 1992, source: ptj-staff-lists}
 links:
 - {link: studied at, to: brigham-young-university, note: 'Bachelor of music performance; associate of science in piano technology', source: ptj-1987-10}
 - {link: member of, to: ptg, source: namm-baldassin-rick}
@@ -37,6 +38,7 @@ editor_notes:
 - 'Tuning Editor of the Journal (1987 to 1991) put in Service as Other, like Gravagne''s Technical Editor. PTJ October 1987 announced the post.'
 - 'Chapter not named for his two terms as chapter president.'
 - 'Concert and artist training at Fazioli, Steinway and Yamaha, and the Snowbird Piano Festival work, stay in the bios only.'
+- 'Tuning Editor years: the staff list prints him to 1992; his 2011 WESTPAC bio says 1987 to 1991.'
 photos:
   portrait: {file: media/baldassin-rick/portrait.jpg, focus: [50, 35]}
   gallery:

@@ -9,7 +9,7 @@ country: USA
 honors:
 - {year: 2005, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: westpac-2011}
 service:
-- {year: 2001, type: Other, title: 'PTJ Editor, 2001 to 2005', position: ptj-editor, when: 2001 to 2005, source: westpac-2011}
+- {year: 2002, type: Other, title: 'PTJ Assistant Editor, 2002 to 2005', position: ptj-assistant-editor, when: 2002 to 2005, source: ptj-staff-lists}
 links:
 - {link: worked for, to: music-of-the-spheres-pianoworks, as: Founder, when: from 1971, note: 'First shop in Washington, DC', source: westpac-2011}
 - {link: taught at, to: chicago-school-for-piano-technology, note: Co-founder with his wife Oksana; 2004 to 2014, source: ptj-2019-12}
@@ -23,6 +23,7 @@ links:
 editor_notes:
 - BA Grinnell College 1968; MA University of Chicago 1969 (no pages). Tuned briefly for the Lyric Opera in the 1990s. Appointed to a new PTG education committee in 2019.
 - Award year agrees with both bios (June 2005). PTJ editor 2001 to 2005; the PTG Website editor list was not checked.
+- 'Title: his 2011 WESTPAC bio was read as Journal Editor 2001 to 2005; the staff list prints him as Assistant Editor 2002 to 2005.'
 photos:
   portrait: {file: media/revenko-jones-paul/portrait.jpg, focus: [50, 35]}
   gallery:

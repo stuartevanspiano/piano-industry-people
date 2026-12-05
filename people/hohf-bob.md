@@ -9,7 +9,9 @@ honors:
 - {year: 2005, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2022, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
 service:
-- {year: 2001, type: Other, title: 'PTJ Editor, 2001 to 2006', position: ptj-editor, when: 2001 to 2006, source: ptj-2022-10}
+- {year: 1999, type: Other, title: PTJ Contributing Editor, position: ptj-contributing-editor, source: ptj-staff-lists}
+- {year: 2000, type: Other, title: 'PTJ Assistant Editor, 2000 to 2001', position: ptj-assistant-editor, when: 2000 to 2001, source: ptj-staff-lists}
+- {year: 2001, type: Other, title: 'PTJ Editor, 2001 to 2006', position: ptj-editor, when: 2001 to 2006, note: Printed as Journal Editor in 2001, source: ptj-staff-lists}
 links:
 - {link: member of, to: madison-chapter, note: Charter member, source: ptj-2022-10}
 photos:
