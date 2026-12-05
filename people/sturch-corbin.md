@@ -5,7 +5,7 @@ initials: CS
 roles: [Concert Technician, Educator, Technician]
 country: USA
 service:
-- {year: 2025, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 2025 to 2027, source: ptj-board-lists}
+- {year: 2025, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 2025–2027, source: ptj-board-lists}
 links:
 - {link: worked for, to: university-of-houston, as: Piano Technician and Technical Instructor, source: scrc-2025}
 - {link: worked for, to: interlochen-center-for-the-arts, as: Arts Festival Piano Technician, source: scrc-2025}

@@ -10,7 +10,7 @@ country: USA
 honors:
 - {year: 1998, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1969, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 1969 to 1971, source: ptj-board-lists}
+- {year: 1969, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 1969–1971, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, when: from 1959, source: ptj-2006-07}
 - {link: member of, to: long-island-cristofori-chapter, note: Founder; a leader of the chapter for many years, source: ptj-2006-07}

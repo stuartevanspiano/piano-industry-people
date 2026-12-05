@@ -10,7 +10,7 @@ honors:
 - {year: 2013, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 - {type: Presidential Citation, title: Presidential Citation, award: presidential-citation, note: No year given, source: ptj-2013-10}
 service:
-- {year: 1996, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1996 to 1998, source: ptj-board-lists}
+- {year: 1996, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1996–1998, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, when: from 1972, note: RPT 1976, source: ptj-2013-10}
 - {link: held, to: certified-tuning-examiner, at: ptg, when: from 1981, note: One of the first, source: ptj-2013-10}

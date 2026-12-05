@@ -4,7 +4,7 @@ sort: Butler, Nina
 initials: NB
 roles: [Sales / Executive, Technician]
 links:
-- {link: worked for, to: pianodisc, when: 1995 to 2009, approx: true, as: Technical Support Specialist, note: 14 years, source: ptj-2009-09}
+- {link: worked for, to: pianodisc, when: 1995–2009, approx: true, as: Technical Support Specialist, note: 14 years, source: ptj-2009-09}
 - {link: worked for, to: wessell-nickel-gross, when: from 2009, as: Sales, source: ptj-2009-09}
 editor_notes:
 - 'PianoDisc start year worked out from "after 14 years" in September 2009, so marked approximate.'

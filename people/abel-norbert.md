@@ -12,7 +12,7 @@ links:
 - {link: worked for, to: abel-hammer-company, note: Business side of the company from the start, source: ppp-2015-02-abel}
 timeline:
 - {year: 1993, text: The company moves into its factory in Frankenhardt; later expanded twice to 24,000 sq ft, making over 50,000 sets of hammers a year, source: ppp-2015-02-abel}
-- {year: 2003, when: 2003 to 2006, text: Takes part in a felt research project sponsored by the European community; the result is Abel Natural Felt, source: westpac-2014}
+- {year: 2003, when: 2003–2006, text: Takes part in a felt research project sponsored by the European community; the result is Abel Natural Felt, source: westpac-2014}
 editor_notes:
 - 'Exhibited and taught classes at PTG events (NAMM bio), but no bio says he was a PTG member: no "member of" link.'
 photos:

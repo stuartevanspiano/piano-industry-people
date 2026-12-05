@@ -11,8 +11,8 @@ honors:
 - {year: 1976, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 1993, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 service:
-- {year: 1955, type: Pre-PTG, title: NAPT President, position: napt-president, when: 1955 to 1957, source: ptj-1996-06}
-- {year: 1957, type: PTG President, title: 'PTG Co-President, 1957 to 1958', position: ptg-president, when: 1957 to 1958, note: One of the first co-presidents, source: award-lines}
+- {year: 1955, type: Pre-PTG, title: NAPT President, position: napt-president, when: 1955–1957, source: ptj-1996-06}
+- {year: 1957, type: PTG President, title: 'PTG Co-President, 1957–1958', position: ptg-president, when: 1957–1958, note: One of the first co-presidents, source: award-lines}
 links:
 - {link: member of, to: napt, when: from 1938, source: ptj-1996-06}
 - {link: taught at, to: montgomery-college, when: 1980s, note: 'Introductory piano technology course; Rockville, MD', source: ptj-1996-06}
@@ -23,7 +23,7 @@ links:
 editor_notes:
 - 'Wrote "Let''s Tune Up" and "A Guide to Restringing". Murray State Teachers College, 1938 (no page). Instructor and head tuner at the Navy School of Music.'
 - 'Notion lists the Washington, DC Chapter (not in the bios; not linked).'
-- The obituary says PTG was formed in 1958; the award line gives the co-presidency as 1957 to 1958.
+- The obituary says PTG was formed in 1958; the award line gives the co-presidency as 1957–1958.
 photos:
   portrait: {file: media/travis-john/portrait.jpg, focus: [50, 35]}
 ---

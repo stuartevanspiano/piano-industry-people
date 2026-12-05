@@ -10,10 +10,10 @@ honors:
 - {year: 1993, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 1995, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 service:
-- {year: 1975, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 1975 to 1979, note: 'Printed "Treasurer/Recording Secretary"; "Treasurer-Recording Secretary" in 1978', source: ptj-board-lists}
-- {year: 1979, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 1979 to 1982, note: 'Printed "Secretary/Treasurer"', source: ptj-board-lists}
-- {year: 1982, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1982 to 1984, source: ptj-board-lists}
-- {year: 1984, type: PTG President, title: 'PTG President, 1984 to 1986', position: ptg-president, when: 1984 to 1986, source: ptj-board-lists}
+- {year: 1975, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 1975–1979, note: 'Printed "Treasurer/Recording Secretary"; "Treasurer-Recording Secretary" in 1978', source: ptj-board-lists}
+- {year: 1979, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 1979–1982, note: 'Printed "Secretary/Treasurer"', source: ptj-board-lists}
+- {year: 1982, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1982–1984, source: ptj-board-lists}
+- {year: 1984, type: PTG President, title: 'PTG President, 1984–1986', position: ptg-president, when: 1984–1986, source: ptj-board-lists}
 links:
 - {link: studied at, to: brandt-school-of-scientific-piano-tuning, when: '1947', source: ptj-1982-01}
 - {link: member of, to: new-jersey-chapter, source: ptj-1982-01}

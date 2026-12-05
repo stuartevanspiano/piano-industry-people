@@ -9,7 +9,7 @@ links:
 - {link: member of, to: ptg, note: RPT 2005, source: westpac-2015}
 - {link: worked for, to: loyola-marymount-university, as: Technician, source: westpac-2015}
 - {link: worked for, to: long-beach-city-college, as: Technician, source: westpac-2015}
-- {link: worked with, to: stevens-bruce, note: His father; worked in his restoration shop 2002 to 2005, source: westpac-2015}
+- {link: worked with, to: stevens-bruce, note: His father; worked in his restoration shop 2002–2005, source: westpac-2015}
 ---
 
 ## Bios

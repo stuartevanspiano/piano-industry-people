@@ -6,8 +6,8 @@ roles: [Educator, Technician]
 country: USA
 links:
 - {link: studied at, to: north-bennet-street-school, when: '1975', source: myptg-mckechnie-don}
-- {link: worked for, to: west-chester-university, as: Part-time assistant, when: 1975 to 1985, source: myptg-mckechnie-don}
-- {link: worked for, to: ithaca-college, as: Head piano technician, when: 1985 to 2014, source: myptg-mckechnie-don}
+- {link: worked for, to: west-chester-university, as: Part-time assistant, when: 1975–1985, source: myptg-mckechnie-don}
+- {link: worked for, to: ithaca-college, as: Head piano technician, when: 1985–2014, source: myptg-mckechnie-don}
 - {link: member of, to: ptg, when: from 1975, source: myptg-mckechnie-don}
 - {link: held, to: chapter-president, source: myptg-mckechnie-don}
 - {link: held, to: college-and-university-technicians-committee, at: ptg, note: Chair, source: myptg-mckechnie-don}

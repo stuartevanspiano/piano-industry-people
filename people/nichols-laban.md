@@ -9,7 +9,7 @@ service:
 - {year: 1952, type: Pre-PTG, title: NAPT President, position: napt-president}
 links:
 - {link: member of, to: napt, when: from 1923, source: ptj-1960-02}
-- {link: worked for, to: grinnell-brothers, when: 1918 to 1943, note: Detroit, source: ptj-1960-02}
+- {link: worked for, to: grinnell-brothers, when: 1918–1943, note: Detroit, source: ptj-1960-02}
 - {link: studied at, to: danquard-school, when: '1921', note: Danquard Player Action School; again in 1923, source: ptj-1960-02}
 editor_notes:
 - Died September 26 (PTJ February 1960); Notion gives 1959. NAPT director in 1949 (not recorded).

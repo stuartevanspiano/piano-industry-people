@@ -10,7 +10,7 @@ honors:
 - {year: 1972, type: Member of Note, title: Member of Note, award: member-of-note, note: 'Called "Man of Note" in the obituary', source: award-lines}
 - {year: 1977, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1964, type: PTG Board, title: West Coastal Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1964 to 1967, source: ptj-board-lists}
+- {year: 1964, type: PTG Board, title: West Coastal Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1964–1967, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, when: from 1959, note: Craftsman member, source: ptj-1981-08}
 - {link: member of, to: san-diego-chapter, source: ptj-1981-08}

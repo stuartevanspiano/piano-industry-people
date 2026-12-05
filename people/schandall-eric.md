@@ -8,7 +8,7 @@ honors:
 - {year: 2017, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 links:
 - {link: studied at, to: north-bennet-street-school, when: '1967', source: westpac-2013}
-- {link: worked for, to: steinway, as: Administrator of Technical Training and Education, when: 2001 to 2008, note: Head of the CF Theodore Steinway Technical Academy, source: westpac-2013}
+- {link: worked for, to: steinway, as: Administrator of Technical Training and Education, when: 2001–2008, note: Head of the CF Theodore Steinway Technical Academy, source: westpac-2013}
 - {link: worked for, to: norwegian-opera-and-ballet, as: Concert Technician, when: from 2008, source: westpac-2013}
 editor_notes:
 - NBSS Distinguished Alumni Award 2017 per David Betts's bio (PTJ October 2020); not in the award line.

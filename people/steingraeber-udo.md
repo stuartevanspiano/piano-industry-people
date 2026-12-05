@@ -8,7 +8,7 @@ service:
 - {type: Other, title: BDK Chairman, position: bdk-chairman, source: aptta-2027}
 - {type: Other, title: Europiano Vice President, position: europiano-vice-president, source: aptta-2027}
 links:
-- {link: worked for, to: steingraeber-sohne, as: Head of the company, when: 1980 to 2023, note: Sixth generation, source: aptta-2027}
+- {link: worked for, to: steingraeber-sohne, as: Head of the company, when: 1980–2023, note: Sixth generation, source: aptta-2027}
 - {link: member of, to: europiano, source: aptta-2027}
 - {link: worked with, to: steingraeber-fanny, note: His daughter and successor, source: aptta-2027}
 photos:

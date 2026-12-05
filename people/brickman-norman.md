@@ -5,7 +5,7 @@ initials: NB
 roles: [Author, Technician]
 country: USA
 links:
-- {link: studied at, to: montgomery-college, when: 1975 to 1976, note: 'Taught by John Travis; Gaithersburg, Maryland', source: ptj-2024-04}
+- {link: studied at, to: montgomery-college, when: 1975–1976, note: 'Taught by John Travis; Gaithersburg, Maryland', source: ptj-2024-04}
 - {link: trained under, to: hupfer-william, note: Apprenticeship; Hupfer was chief tuner-technician of the Steinway & Sons Concert Department, source: ptj-2024-04}
 - {link: trained under, to: hemry-fred, note: 'Apprenticeship; Bethesda, Maryland', source: ptj-2024-04}
 - {link: member of, to: master-piano-technicians-of-america, source: ptj-2024-04}

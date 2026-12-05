@@ -6,7 +6,7 @@ roles: []
 honors:
 - {year: 2003, type: Presidential Citation, title: Presidential Citation, award: presidential-citation}
 service:
-- {year: 1998, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1998 to 2003, source: ptj-board-lists}
+- {year: 1998, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1998–2003, source: ptj-board-lists}
 editor_notes:
 - 'No bio or roles in Notion: kept for the award line.'
 - 'Source missing for: Presidential Citation (2003).'

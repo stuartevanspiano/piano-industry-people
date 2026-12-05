@@ -6,7 +6,7 @@ born: 1922
 died: 2006
 roles: [Manufacturer, Sales / Executive]
 links:
-- {link: worked for, to: kawai, as: President, when: 1955 to 1989, note: Joined 1946; chairman from 1989; retired 2002, source: ptj-2006-10}
+- {link: worked for, to: kawai, as: President, when: 1955–1989, note: Joined 1946; chairman from 1989; retired 2002, source: ptj-2006-10}
 editor_notes:
 - Died in August 2006 (no day given).
 photos:

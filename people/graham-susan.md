@@ -11,7 +11,7 @@ honors:
 - {year: 1986, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2011, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1987, type: Other, title: 'PTJ Technical Editor, 1987 to 1991', position: ptj-editorial, when: 1987 to 1991, source: ptj-staff-lists}
+- {year: 1987, type: Other, title: 'PTJ Technical Editor, 1987–1991', position: ptj-editorial, when: 1987–1991, source: ptj-staff-lists}
 links:
 - {link: studied at, to: perkins-school-of-piano-technology, when: '1973', source: ptj-1987-10}
 - {link: member of, to: ptg, when: from 1973, source: ptj-1987-10}
@@ -22,7 +22,7 @@ links:
 editor_notes:
 - 'Wrote the Journal column "Shoptalk"; the 1984 citation and 1986 Member of Note were for it (PTJ October 1987).'
 - Rebuilt with Chuck Wagner in Cleveland (no page for him).
-- 'Technical Editor years: the staff list prints her from December 1987; her 2010 PTJ bio says 1988 to 1991.'
+- 'Technical Editor years: the staff list prints her from December 1987; her 2010 PTJ bio says 1988–1991.'
 photos:
   portrait: {file: media/graham-susan/portrait.jpg, focus: [50, 35]}
   gallery:

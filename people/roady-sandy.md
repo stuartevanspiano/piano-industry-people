@@ -7,13 +7,13 @@ honors:
 - {year: 2021, type: Other, title: SAM Award, award: sam-award, note: The one and only; presented by the Awards Committee with board approval, source: ptj-2021-10}
 service:
 - {year: 1987, type: Other, title: PTG Administrative Assistant, position: ptg-staff, note: Confirmed August 1987, source: ptj-staff-lists}
-- {year: 1987, type: Other, title: 'PTG Subscriptions/Advertising, 1987 to 1988', position: ptg-staff, when: 1987 to 1988, note: 'Check: Judy Haag holds this title in August 1987', source: ptj-staff-lists}
-- {year: 1987, type: Other, title: 'PTG Director of Member Services, 1987 to 1988', position: ptg-staff, when: 1987 to 1988, note: 'Check: conflicts with Mary Kinman', source: ptj-staff-lists}
-- {year: 1991, type: Other, title: 'PTG Subscriptions, 1991 to 1995', position: ptg-staff, when: 1991 to 1995, note: Confirmed January 1991, source: ptj-staff-lists}
-- {year: 1996, type: Other, title: 'PTG Director of Member Services, 1996 to 2000', position: ptg-staff, when: 1996 to 2000, note: Printed as Essary to December 1997 and as Roady from March 1998, source: ptj-staff-lists}
+- {year: 1987, type: Other, title: 'PTG Subscriptions/Advertising, 1987–1988', position: ptg-staff, when: 1987–1988, note: 'Check: Judy Haag holds this title in August 1987', source: ptj-staff-lists}
+- {year: 1987, type: Other, title: 'PTG Director of Member Services, 1987–1988', position: ptg-staff, when: 1987–1988, note: 'Check: conflicts with Mary Kinman', source: ptj-staff-lists}
+- {year: 1991, type: Other, title: 'PTG Subscriptions, 1991–1995', position: ptg-staff, when: 1991–1995, note: Confirmed January 1991, source: ptj-staff-lists}
+- {year: 1996, type: Other, title: 'PTG Director of Member Services, 1996–2000', position: ptg-staff, when: 1996–2000, note: Printed as Essary to December 1997 and as Roady from March 1998, source: ptj-staff-lists}
 - {year: 2002, type: Other, title: PTG Meetings and Convention Manager, position: ptg-staff, source: ptj-staff-lists}
 - {year: 2002, type: Other, title: PTG Membership/Convention Director, position: ptg-staff, source: ptj-staff-lists}
-- {year: 2002, type: Other, title: 'PTG Membership/Convention Manager, 2002 to 2006', position: ptg-staff, when: 2002 to 2006, source: ptj-staff-lists}
+- {year: 2002, type: Other, title: 'PTG Membership/Convention Manager, 2002–2006', position: ptg-staff, when: 2002–2006, source: ptj-staff-lists}
 - {year: 2023, type: Other, title: PTG Member Services and Convention Coordinator, position: ptg-staff, when: '2023', source: ptj-group-photos}
 links:
 - {link: worked with, to: baldassin-rick, note: Presented the award for the Awards Committee, source: ptj-2021-10}

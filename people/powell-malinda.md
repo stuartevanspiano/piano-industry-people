@@ -8,7 +8,7 @@ honors:
 - {year: 2018, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
 - {year: 2007, type: Institute Director, title: Institute Director, position: national-institute-director, source: mrco-2026}
-- {year: 2012, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 2012 to 2017, source: ptj-board-lists}
+- {year: 2012, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 2012–2017, source: ptj-board-lists}
 links:
 - {link: studied at, to: university-of-wisconsin-river-falls, source: mrco-2026}
 - {link: trained under, to: drost-michael, source: mrco-2026}

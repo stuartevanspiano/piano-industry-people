@@ -11,7 +11,7 @@ honors:
 - {year: 1983, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2002, type: Other, title: Star of the Region, award: star-of-the-region, source: ptj-2003-09}
 service:
-- {year: 1966, type: PTG Board, title: Central Regional Vice President, position: ptg-regional-vice-president, org: central-region, when: 1966 to 1968, source: ptj-board-lists}
+- {year: 1966, type: PTG Board, title: Central Regional Vice President, position: ptg-regional-vice-president, org: central-region, when: 1966–1968, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, when: from 1960, source: ptj-2003-09}
 - {link: member of, to: central-iowa-chapter, note: Charter member; 354 consecutive meetings, source: ptj-2003-09}

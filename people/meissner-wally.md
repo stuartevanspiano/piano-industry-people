@@ -9,7 +9,7 @@ country: USA
 links:
 - {link: studied at, to: mcphail-center-for-the-arts, note: Tuning course at the McPhail School of Music, source: ptj-2022-02}
 - {link: member of, to: twin-cities-chapter, when: from 1978, source: ptj-2022-02}
-- {link: held, to: chapter-president, at: twin-cities-chapter, when: 2005 to 2007, source: ptj-2022-02}
+- {link: held, to: chapter-president, at: twin-cities-chapter, when: 2005–2007, source: ptj-2022-02}
 - {link: worked for, to: dampp-chaser, note: Seminars; top seller and installer of its systems, source: ptj-2022-02}
 ---
 

@@ -8,7 +8,7 @@ roles: [Sales / Executive]
 country: USA
 links:
 - {link: worked for, to: john-schadler-and-sons, note: Worked for his father; later bought it with his brother Jack, source: ptj-2018-08}
-- {link: worked for, to: american-piano-supply, as: Owner, when: 1954 to 2000, source: ptj-2018-08}
+- {link: worked for, to: american-piano-supply, as: Owner, when: 1954–2000, source: ptj-2018-08}
 - {link: worked for, to: schaff-piano-supply, note: Remained active after the 2002 sale, source: ptj-2002-08}
 - {link: worked with, to: schadler-john-jr, note: His brother, source: ptj-2018-08}
 - {link: worked with, to: schadler-john-sr, note: His father, source: ptj-2018-08}

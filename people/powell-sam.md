@@ -7,7 +7,7 @@ roles: [Educator, Technician]
 country: USA
 links:
 - {link: worked for, to: sam-powell-piano-care, as: Owner, when: from 1974, source: ptj-2016-07}
-- {link: worked for, to: pianocraft, as: Co-founder, when: 2001 to 2012, source: ptj-2016-07}
+- {link: worked for, to: pianocraft, as: Co-founder, when: 2001–2012, source: ptj-2016-07}
 - {link: member of, to: washington-dc-chapter, source: ptj-2016-07}
 - {link: held, to: chapter-president, at: washington-dc-chapter, note: Four years, source: ptj-2016-07}
 editor_notes:

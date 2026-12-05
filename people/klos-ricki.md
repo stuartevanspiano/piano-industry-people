@@ -8,9 +8,9 @@ honors:
 - {year: 2018, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2022, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
 service:
-- {year: 2021, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 2021 to 2023, source: ptj-board-lists}
-- {year: 2023, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 2023 to 2025, source: ptj-board-lists}
-- {year: 2025, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2025 to 2027, source: ptj-board-lists}
+- {year: 2021, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 2021–2023, source: ptj-board-lists}
+- {year: 2023, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 2023–2025, source: ptj-board-lists}
+- {year: 2025, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2025–2027, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, when: from 1995, source: scrc-2014}
 - {link: member of, to: fort-worth-chapter, source: scrc-2014}

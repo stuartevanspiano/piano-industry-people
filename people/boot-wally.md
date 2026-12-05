@@ -5,7 +5,7 @@ initials: WB
 roles: [Manufacturer]
 country: USA
 links:
-- {link: worked for, to: steinway, when: 1962 to 2014, note: 'Started in the action department and worked in every department; Tone Regulation Department for many years', source: namm-boot-wally}
+- {link: worked for, to: steinway, when: 1962–2014, note: 'Started in the action department and worked in every department; Tone Regulation Department for many years', source: namm-boot-wally}
 - {link: worked for, to: steinway, as: Final tone inspector, note: Until his retirement in 2014, source: steinway-boot}
 photos:
   portrait: {file: media/boot-wally/portrait.jpg, focus: [50, 35]}

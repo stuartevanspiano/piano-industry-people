@@ -13,7 +13,7 @@ links:
 - {link: member of, to: los-angeles-chapter, note: Life member, source: ptj-1975-06}
 editor_notes:
 - 'Notion spells his name "Waren"; the obituary says "Warren" (used).'
-- Served on the Advisory Committee for Piano Technology at the Los Angeles Trade and Technical College; worked for California piano dealers 1922 to 1930 (not named).
+- Served on the Advisory Committee for Piano Technology at the Los Angeles Trade and Technical College; worked for California piano dealers 1922–1930 (not named).
 ---
 
 ## Bios

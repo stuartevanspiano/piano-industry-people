@@ -6,7 +6,7 @@ roles: []
 country: USA
 service:
 - {year: 1992, type: PTG Auxiliary, title: PTG Auxiliary President, position: ptg-auxiliary-board, source: ptj-1992-10}
-- {year: 1999, type: PTG Auxiliary, title: PTG Auxiliary President, position: ptg-auxiliary-board, when: 1999 to 2000, source: ptj-group-photos}
+- {year: 1999, type: PTG Auxiliary, title: PTG Auxiliary President, position: ptg-auxiliary-board, when: 1999–2000, source: ptj-group-photos}
 links:
 - {link: worked with, to: tremper-fred, note: Her husband, source: ptj-1992-10}
 - {link: member of, to: ptg-auxiliary, note: Immediate Past President on the 2004 Auxiliary board, source: ptj-group-photos}

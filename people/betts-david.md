@@ -14,7 +14,7 @@ honors:
 - {year: 2022, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: ptj-2023-02}
 links:
 - {link: studied at, to: north-bennet-street-school, when: to 1972, note: Graduated from what is now the Basic Piano Technology program, source: ptj-2023-02}
-- {link: taught at, to: north-bennet-street-school, when: 1974 to 2020, as: 'Instructor; Department Head for the Basic and Advanced programs', note: Taught over 700 students, source: ptj-2023-02}
+- {link: taught at, to: north-bennet-street-school, when: 1974–2020, as: 'Instructor; Department Head for the Basic and Advanced programs', note: Taught over 700 students, source: ptj-2023-02}
 - {link: member of, to: ptg, note: His whole 45-year career, source: nbss-2023}
 timeline:
 - {year: 1978, text: Creates the Advanced Piano Technology program at North Bennet Street School, source: ptj-2023-02}

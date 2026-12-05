@@ -174,7 +174,7 @@ def active_text(p):
     a = p['active']
     if a[0] is None:
         return ''
-    return f'{a[0]} to {"present" if a[1] is None else a[1]}'
+    return f'{a[0]}–{"present" if a[1] is None else a[1]}'
 
 
 def card_tags(p):
@@ -529,7 +529,7 @@ def seats_html(pos, d):
 
 
 def term_years(r):
-    """Term start years a row covers: 'when: 1997 to 2000' -> 1997, 1998, 1999; 'from 2020' runs to this year."""
+    """Term start years a row covers: 'when: 1997–2000' -> 1997, 1998, 1999; 'from 2020' runs to this year."""
     y = r.get('year')
     if not isinstance(y, int):
         return []

@@ -4,7 +4,7 @@ sort: Jones, Scott
 initials: SJ
 roles: [Concert Technician, Technician]
 links:
-- {link: worked for, to: steinway, as: 'Concert technician, seminar instructor, product development', when: 1989 to 2001, source: westpac-2013}
+- {link: worked for, to: steinway, as: 'Concert technician, seminar instructor, product development', when: 1989–2001, source: westpac-2013}
 - {link: worked for, to: pitchlock, as: Developer, when: from 2001, note: PitchLock string coupler and TouchRail, source: westpac-2013}
 photos:
   portrait: {file: media/jones-scott/portrait.jpg, focus: [50, 35]}

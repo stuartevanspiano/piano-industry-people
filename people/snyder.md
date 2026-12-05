@@ -13,7 +13,7 @@ honors:
 - {year: 1992, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {type: Other, title: Outstanding National Instructor, award: outstanding-national-instructor, source: ptj-2009-06}
 service:
-- {year: 1975, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1975 to 1977, source: ptj-board-lists}
+- {year: 1975, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1975–1977, source: ptj-board-lists}
 facts:
 - Entered piano service in 1956 and ran his tuning and repair business in Robesonia, Pennsylvania, for 50 years.
 - Taught classes at every level of PTG for 30 years.

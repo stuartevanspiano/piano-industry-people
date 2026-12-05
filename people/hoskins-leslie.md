@@ -12,8 +12,8 @@ honors:
 - {year: 1974, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 service:
 - {type: Pre-PTG, title: ASPT Executive Secretary, position: aspt-executive-secretary, source: ptj-1979-07}
-- {year: 1958, type: Other, title: 'PTJ Managing Editor, 1958 to 1964', position: ptj-editorial, when: 1958 to 1964, source: ptj-staff-lists}
-- {year: 1965, type: Other, title: 'PTJ Editor Emeritus, 1965 to 1978', position: ptj-editorial, when: 1965 to 1978, source: ptj-staff-lists}
+- {year: 1958, type: Other, title: 'PTJ Managing Editor, 1958–1964', position: ptj-editorial, when: 1958–1964, source: ptj-staff-lists}
+- {year: 1965, type: Other, title: 'PTJ Editor Emeritus, 1965–1978', position: ptj-editorial, when: 1965–1978, source: ptj-staff-lists}
 links:
 - {link: member of, to: aspt, source: ptj-1958-01}
 - {link: member of, to: napt, source: ptj-1958-01}

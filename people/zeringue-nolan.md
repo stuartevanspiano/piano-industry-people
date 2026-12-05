@@ -12,15 +12,15 @@ honors:
 - {year: 2005, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 - {year: 2017, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award, source: ptj-photo-captions}
 service:
-- {year: 1984, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 1984 to 1988, note: Confirmed Oct 1984, source: ptj-board-lists}
-- {year: 1988, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1988 to 1990, source: ptj-board-lists}
-- {year: 1990, type: PTG President, title: 'PTG President, 1990 to 1992', position: ptg-president, when: 1990 to 1992, source: ptj-board-lists}
-- {year: 2001, type: PTG President, title: 'PTG President, 2001 to 2003', position: ptg-president, when: 2001 to 2003, source: ptj-board-lists}
+- {year: 1984, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 1984–1988, note: Confirmed Oct 1984, source: ptj-board-lists}
+- {year: 1988, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1988–1990, source: ptj-board-lists}
+- {year: 1990, type: PTG President, title: 'PTG President, 1990–1992', position: ptg-president, when: 1990–1992, source: ptj-board-lists}
+- {year: 2001, type: PTG President, title: 'PTG President, 2001–2003', position: ptg-president, when: 2001–2003, source: ptj-board-lists}
 - {type: Other, title: IAPBT President, position: iapbt-president, note: In 2005, source: ptj-2005-09}
 - {type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, source: ptj-2005-09}
 - {type: PTG Foundation, title: PTG Foundation Director Emeritus, position: ptg-foundation, source: ptj-2022-12}
-- {year: 1999, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 1999 to 2000, note: 'Printed "PTGF Board Members" in the 1999–2000 photo', source: ptj-group-photos}
-- {year: 2014, type: PTG Foundation, title: PTG Foundation Director Emeritus, position: ptg-foundation, when: 2014 to 2015, note: Listed as Emeritus, source: ptj-2014-09}
+- {year: 1999, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 1999–2000, note: 'Printed "PTGF Board Members" in the 1999–2000 photo', source: ptj-group-photos}
+- {year: 2014, type: PTG Foundation, title: PTG Foundation Director Emeritus, position: ptg-foundation, when: 2014–2015, note: Listed as Emeritus, source: ptj-2014-09}
 links:
 - {link: member of, to: iapbt, source: ptj-2005-09}
 - {link: member of, to: ptg, when: from 1975, source: ptj-1990-08}
@@ -30,7 +30,7 @@ links:
 - {link: worked with, to: ward-kelly, note: Fellow Louisiana PTG president, source: ptj-1990-08}
 - {link: worked with, to: cunningham, note: Fellow Louisiana PTG president, source: ptj-1990-08}
 editor_notes:
-- The bios give the terms as 1990 to 1991 and 2000 to 2001 (PTJ September 2005); the award line gives 1990 to 1992 and 2001 to 2003. Charter member of NAPBIRT.
+- The bios give the terms as 1990–1991 and 2000–2001 (PTJ September 2005); the award line gives 1990–1992 and 2001–2003. Charter member of NAPBIRT.
 photos:
   portrait: {file: media/zeringue-nolan/portrait.jpg, focus: [50, 35]}
   gallery:

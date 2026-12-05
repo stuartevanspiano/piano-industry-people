@@ -8,7 +8,7 @@ died_on: {date: '2000-04-13', source: ptj-2006-06}
 roles: [Technician]
 country: USA
 service:
-- {year: 1979, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1979 to 1983, source: ptj-board-lists, note: The award line has no year; PTJ February 1982 introduces him as the current Western RVP}
+- {year: 1979, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1979–1983, source: ptj-board-lists, note: The award line has no year; PTJ February 1982 introduces him as the current Western RVP}
 links:
 - {link: member of, to: ptg, source: ptj-1982-02}
 - {link: member of, to: los-angeles-chapter, source: ptj-1982-02}

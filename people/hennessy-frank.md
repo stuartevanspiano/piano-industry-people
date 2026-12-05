@@ -8,11 +8,11 @@ died_on: {date: '2015-10-31', source: ptj-2016-01}
 roles: [Technician]
 country: USA
 links:
-- {link: worked for, to: fitzsimmons-music-store, as: Apprentice piano technician, when: 1957 to 1959, note: Dayton, source: ptj-2016-01}
+- {link: worked for, to: fitzsimmons-music-store, as: Apprentice piano technician, when: 1957–1959, note: Dayton, source: ptj-2016-01}
 - {link: worked for, to: university-of-dayton, as: Piano technician, source: ptj-2016-01}
 - {link: trained under, to: geers-cliff, note: Mentor in rebuilding, source: ptj-2016-01}
 - {link: worked for, to: hamilton-music, when: from 1972, note: St. Louis, source: ptj-2016-01}
-- {link: worked for, to: hennessy-music, as: Owner, when: 1975 to 2010, note: 'Columbia, MO', source: ptj-2016-01}
+- {link: worked for, to: hennessy-music, as: Owner, when: 1975–2010, note: 'Columbia, MO', source: ptj-2016-01}
 - {link: member of, to: ptg, when: from 1969, source: ptj-2016-01}
 - {link: member of, to: ozark-missouri-chapter, source: ptj-2016-01}
 - {link: held, to: chapter-president, at: ozark-missouri-chapter, note: Many years, source: ptj-2016-01}

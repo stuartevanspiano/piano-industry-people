@@ -7,10 +7,10 @@ country: USA
 honors:
 - {year: 2026, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
-- {year: 2015, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 2015 to 2017, source: ptj-board-lists}
+- {year: 2015, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 2015–2017, source: ptj-board-lists}
 links:
 - {link: member of, to: dallas-chapter, source: scrc-2004}
-- {link: held, to: chapter-president, at: dallas-chapter, when: 1990 to 1991, source: scrc-2004}
+- {link: held, to: chapter-president, at: dallas-chapter, when: 1990–1991, source: scrc-2004}
 - {link: held, to: certified-tuning-examiner, note: Dallas and Houston Chapters, source: scrc-2004}
 - {link: worked for, to: lighthouse-studios, as: Owner, source: scrc-2004}
 editor_notes:

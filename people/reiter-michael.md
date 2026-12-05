@@ -7,7 +7,7 @@ country: USA
 honors:
 - {year: 2013, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
-- {year: 2007, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, when: 2007 to 2011, source: ptj-board-lists}
+- {year: 2007, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, when: 2007–2011, source: ptj-board-lists}
 links:
 - {link: studied at, to: pacific-lutheran-university, note: BM, source: westpac-2011}
 - {link: worked for, to: pacific-lutheran-university, as: Piano technician, source: westpac-2011}

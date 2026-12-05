@@ -19,7 +19,7 @@ links:
 - {link: worked with, to: busby-jim, note: Taught voicing classes together, source: scrc-2022}
 editor_notes:
 - 'Also trained under Willard Sims, Brian DeTar, Eric Schandall and Terri Otake, and apprenticed with Lynn Hanson (1974).'
-- 'The bios differ on dates: Kawai training 2004 (WESTPAC 2011) or 2010 (SCRC 2022); Steinway 1992 or 1993 to 2002.'
+- 'The bios differ on dates: Kawai training 2004 (WESTPAC 2011) or 2010 (SCRC 2022); Steinway 1992 or 1993–2002.'
 - 'Region not in Notion: no country.'
 photos:
   portrait: {file: media/mrykalo-vince/portrait.jpg, focus: [50, 35]}
@@ -38,7 +38,7 @@ Vince Mrykalo, RPT, began learning to tune and repair pianos in April of 1972 an
 
 ### SCRC 2022
 
-Started my piano service business in NJ after graduating from the Empire School of Piano Tuning in January 1973 and started working at the Baldwin Dealership in Howell NJ. Moved to Utah in August 1974 and furthered my technical training by an apprenticeship with Lynn Hanson in 1974. I built an independent business servicing pianos from 1978 to 1986, joined PTG in 1976 as an apprentice (now Associate) and became a Craftsman (later RPT) in the PTG in 1978. From 1986 to 1989 I partnered with Kramer’s Piano Shop in New Midway MD rebuilding and servicing pianos. Since 1989, I worked as professional staff piano technician for several Universities and presently work full time at Oklahoma State University as their piano technician. I have been trained at Baldwin (1983), Yamaha (1993), Steinway (1993 to 2002) Kawai Shigeru (2010) and Mason & Hamlin (2011). Taught at my first International PTG convention in 1990, received Member of note in 2006, taught voicing classes with Jim Busby RPT at PTG conventions and recently at the PTG home office.
+Started my piano service business in NJ after graduating from the Empire School of Piano Tuning in January 1973 and started working at the Baldwin Dealership in Howell NJ. Moved to Utah in August 1974 and furthered my technical training by an apprenticeship with Lynn Hanson in 1974. I built an independent business servicing pianos from 1978 to 1986, joined PTG in 1976 as an apprentice (now Associate) and became a Craftsman (later RPT) in the PTG in 1978. From 1986 to 1989 I partnered with Kramer’s Piano Shop in New Midway MD rebuilding and servicing pianos. Since 1989, I worked as professional staff piano technician for several Universities and presently work full time at Oklahoma State University as their piano technician. I have been trained at Baldwin (1983), Yamaha (1993), Steinway (1993–2002) Kawai Shigeru (2010) and Mason & Hamlin (2011). Taught at my first International PTG convention in 1990, received Member of note in 2006, taught voicing classes with Jim Busby RPT at PTG conventions and recently at the PTG home office.
 
 ## Links
 

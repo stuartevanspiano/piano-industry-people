@@ -9,7 +9,7 @@ country: USA
 honors:
 - {year: 2002, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1963, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1963 to 1965, source: ptj-board-lists}
+- {year: 1963, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1963–1965, source: ptj-board-lists}
 links:
 - {link: taught at, to: central-piedmont-community-college, note: Put together the piano program and taught it, source: ptj-2005-03}
 - {link: member of, to: ptg, note: Sustaining Member, source: ptj-2005-03}

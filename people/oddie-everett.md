@@ -9,7 +9,7 @@ links:
 - {link: trained under, to: menke-edward, when: '1928', source: ptj-1978-08}
 - {link: worked with, to: stein-charles, note: Tuned in Charles Frederick Stein's piano factory, source: ptj-1978-08}
 - {link: worked for, to: chicago-board-of-education, as: Piano technician, source: ptj-1978-08}
-- {link: taught at, to: new-york-state-school-for-the-blind, when: 1969 to 1976, source: ptj-1978-08}
+- {link: taught at, to: new-york-state-school-for-the-blind, when: 1969–1976, source: ptj-1978-08}
 - {link: member of, to: buffalo-chapter, note: Craftsman member, source: ptj-1978-08}
 editor_notes:
 - Editor of the Braille Piano Technician.

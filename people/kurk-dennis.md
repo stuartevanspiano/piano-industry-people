@@ -10,7 +10,7 @@ service:
 links:
 - {link: studied at, to: mcphail-center-for-the-arts, when: '1946', note: McPhail School of Music, source: ptj-2022-04}
 - {link: member of, to: twin-cities-chapter, note: Charter member, source: ptj-2022-04}
-- {link: held, to: chapter-president, at: twin-cities-chapter, when: 1971 to 1973, source: ptj-2022-04}
+- {link: held, to: chapter-president, at: twin-cities-chapter, when: 1971–1973, source: ptj-2022-04}
 - {link: held, to: chapter-officer, at: twin-cities-chapter, note: Librarian and ethics committee chair, source: ptj-2022-04}
 editor_notes:
 - Apprenticed with Martin Palm (no page for him). President of the Piano Tuners Association of Minnesota in 1958 (not recorded). Died August 2020 (no day).

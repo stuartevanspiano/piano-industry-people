@@ -10,7 +10,7 @@ honors:
 - {year: 1980, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 - {year: 1987, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1974, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 1974 to 1978, source: ptj-board-lists, note: No year given}
+- {year: 1974, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 1974–1978, source: ptj-board-lists, note: No year given}
 links:
 - {link: member of, to: long-island-nassau-chapter, note: A founder, source: ptj-2003-03}
 - {link: held, to: chapter-president, at: long-island-nassau-chapter, note: '"Innumerable times"', source: ptj-2003-03}

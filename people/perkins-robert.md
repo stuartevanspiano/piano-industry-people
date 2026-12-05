@@ -8,7 +8,7 @@ died_on: {date: '1993-01-11', source: ptj-1993-05}
 roles: [Educator, Technician]
 country: USA
 service:
-- {year: 1982, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1982 to 1984, source: ptj-board-lists}
+- {year: 1982, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1982–1984, source: ptj-board-lists}
 links:
 - {link: worked for, to: perkins-school-of-piano-technology, as: Founder, when: from 1961, source: ptj-1993-05}
 - {link: member of, to: cleveland-chapter, source: ptj-1993-05}

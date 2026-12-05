@@ -7,7 +7,7 @@ died: 2013
 roles: [Sales / Executive]
 country: USA
 links:
-- {link: worked for, to: aeolian-american, as: Sales manager, when: 1960 to 1985, note: Sales rep in New England from 1960; sales manager in Memphis from 1973 until the factory closed, source: namm-ritchie-art}
+- {link: worked for, to: aeolian-american, as: Sales manager, when: 1960–1985, note: Sales rep in New England from 1960; sales manager in Memphis from 1973 until the factory closed, source: namm-ritchie-art}
 editor_notes:
 - Hired and mentored by Elmer Brooks (no page).
 photos:

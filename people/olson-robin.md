@@ -4,7 +4,7 @@ sort: Olson, Robin
 initials: RO
 roles: [Concert Technician, Technician]
 service:
-- {year: 2024, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 2024 to 2027, source: ptj-board-lists, note: Current in SERC 2027; the award line has no year}
+- {year: 2024, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 2024–2027, source: ptj-board-lists, note: Current in SERC 2027; the award line has no year}
 - {year: 2022, type: Institute Director, title: Institute Director, position: national-institute-director, when: '2022', source: ptj-group-photos}
 links:
 - {link: studied at, to: shenandoah-conservatory, when: '1980', note: Associate in Science in Piano Technology, source: serc-2027}

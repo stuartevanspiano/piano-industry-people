@@ -11,12 +11,12 @@ honors:
 - {year: 1991, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 1996, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1981, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1981 to 1984, source: ptj-board-lists, note: '"Last year" elected, per PTJ April 1982; the award line has no year'}
-- {year: 1984, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1984 to 1986, source: ptj-board-lists}
-- {year: 1986, type: PTG President, title: 'PTG President, 1986 to 1988', position: ptg-president, when: 1986 to 1988, source: ptj-board-lists}
-- {year: 1996, type: PTG President, title: 'PTG President, 1996 to 1998', position: ptg-president, when: 1996 to 1998, source: ptj-board-lists}
-- {year: 1999, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 1999 to 2000, note: 'Printed "PTGF Board Members" in the 1999–2000 photo', source: ptj-group-photos}
-- {year: 2014, type: PTG Foundation, title: PTG Foundation Director Emeritus, position: ptg-foundation, when: 2014 to 2015, note: Listed as Emeritus, source: ptj-2014-09}
+- {year: 1981, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1981–1984, source: ptj-board-lists, note: '"Last year" elected, per PTJ April 1982; the award line has no year'}
+- {year: 1984, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1984–1986, source: ptj-board-lists}
+- {year: 1986, type: PTG President, title: 'PTG President, 1986–1988', position: ptg-president, when: 1986–1988, source: ptj-board-lists}
+- {year: 1996, type: PTG President, title: 'PTG President, 1996–1998', position: ptg-president, when: 1996–1998, source: ptj-board-lists}
+- {year: 1999, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 1999–2000, note: 'Printed "PTGF Board Members" in the 1999–2000 photo', source: ptj-group-photos}
+- {year: 2014, type: PTG Foundation, title: PTG Foundation Director Emeritus, position: ptg-foundation, when: 2014–2015, note: Listed as Emeritus, source: ptj-2014-09}
 links:
 - {link: member of, to: ptg, source: ptj-2025-11}
 - {link: member of, to: washington-dc-chapter, source: ptj-2025-11}
@@ -24,7 +24,7 @@ links:
 - {link: held, to: ethics-committee, at: ptg, note: Member and chairman, source: ptj-1982-04}
 - {link: held, to: examinations-and-test-standards-committee, at: ptg, source: ptj-1982-04}
 editor_notes:
-- 'The NAMM bio says he was president "four times"; the award lines and his obituary give two terms (1986 to 1988 and 1996 to 1998).'
+- 'The NAMM bio says he was president "four times"; the award lines and his obituary give two terms (1986–1988 and 1996–1998).'
 - 'Served 22 years in the United States Navy (bands): not piano trade. Replaces the stub linked from Bill Davis.'
 photos:
   portrait: {file: media/hawkins-marshall/portrait.jpg, focus: [50, 35]}

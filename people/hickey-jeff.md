@@ -7,7 +7,7 @@ honors:
 - {year: 2018, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
 - {year: 2010, type: Institute Director, title: Institute Director, position: national-institute-director, note: Las Vegas, source: westpac-2014}
-- {year: 2015, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, when: 2015 to 2017, source: ptj-board-lists}
+- {year: 2015, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, when: 2015–2017, source: ptj-board-lists}
 links:
 - {link: member of, to: golden-gate-chapter, note: Through the 1980s, source: westpac-2014}
 editor_notes:

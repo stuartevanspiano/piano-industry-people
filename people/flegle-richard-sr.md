@@ -5,7 +5,7 @@ initials: RF
 roles: [Educator, Technician]
 country: USA
 service:
-- {year: 1981, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 1981 to 1984, source: ptj-board-lists, note: The award line has no year; PTJ April 1982 introduces him as the current Central West RVP}
+- {year: 1981, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 1981–1984, source: ptj-board-lists, note: The award line has no year; PTJ April 1982 introduces him as the current Central West RVP}
 links:
 - {link: member of, to: ptg, source: ptj-1982-04}
 - {link: member of, to: twin-cities-chapter, note: Charter member, source: ptj-1982-04}

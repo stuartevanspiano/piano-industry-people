@@ -4,7 +4,7 @@ sort: Glazebrook, Bob
 initials: BG
 roles: [Concert Technician, Sales / Executive]
 links:
-- {link: worked for, to: steinway, when: 1947 to 1994, note: 'London; concert technician, later manager at Steinway Hall', source: ptj-1998-04}
+- {link: worked for, to: steinway, when: 1947–1994, note: 'London; concert technician, later manager at Steinway Hall', source: ptj-1998-04}
 ---
 
 ## Bios

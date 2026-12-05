@@ -13,7 +13,7 @@ honors:
 - {year: 1989, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 links:
 - {link: studied at, to: washington-state-school-for-the-blind, when: '1924', note: Tuning course under Walter R. Dry, source: ptj-1997-07}
-- {link: taught at, to: washington-state-school-for-the-blind, when: 1930 to 1949, source: ptj-1997-10}
+- {link: taught at, to: washington-state-school-for-the-blind, when: 1930–1949, source: ptj-1997-10}
 - {link: worked for, to: emil-fries-piano-hospital, as: Founder, when: from 1949, note: 'With his wife, Nettie', source: ptj-1997-07}
 - {link: member of, to: napt, when: from 1936, source: ptj-1986-08}
 - {link: member of, to: aspt, note: From the mid-forties, source: ptj-1986-08}

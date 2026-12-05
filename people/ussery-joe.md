@@ -7,7 +7,7 @@ died: 2020
 roles: [Manufacturer]
 country: USA
 links:
-- {link: worked for, to: baldwin, as: Supply manager, when: 1973 to 2001, note: 'Greenwood, Mississippi; later managed raw materials for several Baldwin factories', source: namm-ussery-joe}
+- {link: worked for, to: baldwin, as: Supply manager, when: 1973–2001, note: 'Greenwood, Mississippi; later managed raw materials for several Baldwin factories', source: namm-ussery-joe}
 photos:
   portrait: {file: media/ussery-joe/portrait.jpg, focus: [50, 35]}
 ---

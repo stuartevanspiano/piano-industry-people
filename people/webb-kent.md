@@ -5,7 +5,7 @@ initials: KW
 roles: [Author, Educator, Technician]
 country: USA
 service:
-- {year: 1989, type: Other, title: 'PTG Technical Service Manager, 1989 to 1991', position: ptg-staff, when: 1989 to 1991, source: ptj-staff-lists}
+- {year: 1989, type: Other, title: 'PTG Technical Service Manager, 1989–1991', position: ptg-staff, when: 1989–1991, source: ptj-staff-lists}
 links:
 - {link: worked for, to: steinway, as: Manager of Technical Service and Support, note: Steinway Training Academy, source: westpac-2011}
 - {link: worked for, to: baldwin, as: National Service Manager, note: 10 years, source: westpac-2011}

@@ -9,16 +9,16 @@ honors:
 - {year: 2005, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 2008, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 service:
-- {year: 1982, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 1982 to 1986, note: 'Printed "Secretary/Treasurer"', source: ptj-board-lists}
-- {year: 1986, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1986 to 1988, source: ptj-board-lists}
-- {year: 1988, type: PTG President, title: 'PTG President, 1988 to 1990', position: ptg-president, when: 1988 to 1990, source: ptj-board-lists}
+- {year: 1982, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 1982–1986, note: 'Printed "Secretary/Treasurer"', source: ptj-board-lists}
+- {year: 1986, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1986–1988, source: ptj-board-lists}
+- {year: 1988, type: PTG President, title: 'PTG President, 1988–1990', position: ptg-president, when: 1988–1990, source: ptj-board-lists}
 links:
-- {link: worked for, to: indianapolis-public-schools, when: 1972 to 1979, approx: true, as: Piano technician, note: Rebuilding shop with three full-time people and about 1,200 pianos; six and a half years, source: ptj-1988-08}
+- {link: worked for, to: indianapolis-public-schools, when: 1972–1979, approx: true, as: Piano technician, note: Rebuilding shop with three full-time people and about 1,200 pianos; six and a half years, source: ptj-1988-08}
 - {link: trained under, to: boukes-john, note: Ran the Indianapolis Public Schools shop, source: ptj-1988-08}
 - {link: member of, to: ptg, source: ptj-1988-08}
 - {link: member of, to: indianapolis-chapter, source: ptj-1988-08}
 - {link: held, to: chapter-president, at: indianapolis-chapter, source: ptj-1988-08}
-- {link: held, to: examinations-and-test-standards-committee, when: 1980 to 1982, as: Chairman, source: ptj-1988-08}
+- {link: held, to: examinations-and-test-standards-committee, when: 1980–1982, as: Chairman, source: ptj-1988-08}
 - {link: held, to: chapter-management-committee, source: ptj-1988-08}
 timeline:
 - {year: 1977, text: Plans and organizes a two-day seminar in Indianapolis, his first job in PTG, source: ptj-1988-08}

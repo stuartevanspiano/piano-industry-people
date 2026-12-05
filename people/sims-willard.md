@@ -10,7 +10,7 @@ country: USA
 honors:
 - {year: 1982, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 links:
-- {link: worked for, to: baldwin, as: Technical service, when: 1947 to 1989, note: '42 years; organs, then pianos', source: ptj-1996-09}
+- {link: worked for, to: baldwin, as: Technical service, when: 1947–1989, note: '42 years; organs, then pianos', source: ptj-1996-09}
 - {link: member of, to: ptg, when: from 1970, source: ptj-1996-09}
 - {link: member of, to: cincinnati-chapter, note: Revitalized it with Cliff Geers, source: ptj-1996-09}
 - {link: worked with, to: geers-cliff, source: ptj-1996-09}

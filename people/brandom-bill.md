@@ -8,7 +8,7 @@ links:
 - {link: studied at, to: western-iowa-tech, source: ptj-1985-03}
 - {link: studied at, to: yamaha, note: Yamaha's Little Red School House for piano technicians, source: ptj-1985-03}
 - {link: held, to: chapter-president, note: Two years; the local chapter, source: ptj-1985-03}
-- {link: worked for, to: everett-piano-company, when: 1980 to 1985, as: 'Customer Service Administrator; Service Manager from 1983', note: 'South Haven, Michigan', source: ptj-1985-03}
+- {link: worked for, to: everett-piano-company, when: 1980–1985, as: 'Customer Service Administrator; Service Manager from 1983', note: 'South Haven, Michigan', source: ptj-1985-03}
 - {link: worked for, to: yamaha, when: from 1985, as: Piano Service Manager, source: ptj-1985-03}
 - {link: worked for, to: yamaha, as: 'Senior Technical Manager; Disklavier Marketing Manager (2007)', source: ptj-2007-08}
 - {link: worked for, to: yamaha, as: Consultant after retiring, note: Mainly Disklavier service, source: westpac-2013}

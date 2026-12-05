@@ -9,7 +9,7 @@ honors:
 links:
 - {link: member of, to: connecticut-chapter, source: ptj-2006-09}
 - {link: held, to: chapter-president, at: connecticut-chapter, source: ptj-2006-09}
-- {link: worked for, to: brooks-ltd, when: 1980 to 2008, as: Co-founder and co-owner, note: With Wally Brooks, source: westpac-2013}
+- {link: worked for, to: brooks-ltd, when: 1980–2008, as: Co-founder and co-owner, note: With Wally Brooks, source: westpac-2013}
 - {link: trained under, to: brooks-wally, note: Her husband taught her to tune, source: ptj-2006-09}
 editor_notes:
 - 'Her page has no bio of its own; the facts come from her Golden Hammer speech (PTJ September 2006, on Wally''s page) and Wally''s WESTPAC 2013 bio. Should her speech be copied to her page too?'

@@ -8,7 +8,7 @@ roles: [Author, Concert Technician]
 country: USA
 links:
 - {link: worked for, to: ibach, as: Apprentice, source: ptj-2022-06}
-- {link: worked for, to: steinway, as: Chief concert technician, when: 1956 to 1992, note: Düsseldorf branch from 1956; New York from 1962 as assistant to Bill Hupfer; chief concert technician from 1968, source: ptj-2022-06}
+- {link: worked for, to: steinway, as: Chief concert technician, when: 1956–1992, note: Düsseldorf branch from 1956; New York from 1962 as assistant to Bill Hupfer; chief concert technician from 1968, source: ptj-2022-06}
 - {link: trained under, to: hupfer-william, note: His assistant, source: ptj-2022-06}
 - {link: member of, to: ptg, when: from 1968, source: ptj-2022-06}
 - {link: worked with, to: mohr-michael, note: His son, source: ptj-2022-06}

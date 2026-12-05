@@ -6,7 +6,7 @@ roles: [Manufacturer]
 country: USA
 active: [1979, 2018]
 links:
-- {link: worked for, to: steinway, when: 1979 to 2018, note: 'Rim-bending, veneers, soundboards; retired from the casemaking department', source: steinway-auriti}
+- {link: worked for, to: steinway, when: 1979–2018, note: 'Rim-bending, veneers, soundboards; retired from the casemaking department', source: steinway-auriti}
 editor_notes:
 - 'The bio heading is "Steinway Article" with no year; the article itself is undated in the source.'
 photos:

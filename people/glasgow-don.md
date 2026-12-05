@@ -5,7 +5,7 @@ initials: DG
 roles: [Sales / Executive]
 country: USA
 service:
-- {year: 2007, type: Other, title: 'NPTA President, 2007 to 2008', position: npta-president, when: 2007 to 2008, source: namm-glasgow-don}
+- {year: 2007, type: Other, title: 'NPTA President, 2007–2008', position: npta-president, when: 2007–2008, source: namm-glasgow-don}
 links:
 - {link: worked for, to: grotrian, as: Director of Sales for North America, when: from 2013, source: namm-glasgow-don}
 photos:

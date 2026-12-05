@@ -13,7 +13,7 @@ honors:
 - {year: 2007, type: Other, title: James H. Burton Award (Pacific Northwest), award: james-h-burton-award, source: editor-2026-11-28}
 service:
 - {year: 1987, type: Other, title: PTJ Assistant Technical Editor, position: ptj-editorial, note: Confirmed August 1987, source: ptj-staff-lists}
-- {year: 1987, type: Other, title: 'PTJ Tuning Editor, 1987 to 1992', position: ptj-editorial, when: 1987 to 1992, source: ptj-staff-lists}
+- {year: 1987, type: Other, title: 'PTJ Tuning Editor, 1987–1992', position: ptj-editorial, when: 1987–1992, source: ptj-staff-lists}
 links:
 - {link: studied at, to: brigham-young-university, note: 'Bachelor of music performance; associate of science in piano technology', source: ptj-1987-10}
 - {link: member of, to: ptg, source: namm-baldassin-rick}
@@ -28,17 +28,17 @@ links:
 - {link: worked for, to: falcone-piano-company, as: Consultant, source: westpac-2011}
 - {link: worked for, to: pramberger-piano-company, as: Consultant, source: westpac-2011}
 timeline:
-- {year: 1979, when: 1979 to 1984, text: Develops modifications and tuning systems for the Sight-O-Tuner, source: ptj-2014-10}
-- {year: 1983, when: 1983 to 1985, text: 'Writes the "On Pitch" series of Journal tuning articles', source: ptj-1987-10}
+- {year: 1979, when: 1979–1984, text: Develops modifications and tuning systems for the Sight-O-Tuner, source: ptj-2014-10}
+- {year: 1983, when: 1983–1985, text: 'Writes the "On Pitch" series of Journal tuning articles', source: ptj-1987-10}
 - {year: 1986, text: 'Becomes assistant technical editor of the Journal; technician for the finals of the 1986 Gina Bachauer International Piano Competition', source: ptj-1987-10}
 editor_notes:
 - 'PTJ October 2014 says he "owns and manages Performance Pianos in Salt Lake City"; the NAMM and WESTPAC bios name Baldassin Pianos. Only Baldassin Pianos is linked: same business under another name, or a mistake in the remarks?'
 - 'James H. Burton Award: on the award line with no year; WESTPAC 2011 calls him a "Jim Burton" award winner. Outside sources say it is given by the PTG Pacific Northwest Regional Conference, so it is titled as a regional award; the year 2007 is from a BYU faculty page, confirmed by Sean (11/28).'
 - 'Louis Renner Award of Excellence (2022): award line only; given by Renner, presumably (type Other).'
-- 'Tuning Editor of the Journal (1987 to 1991) put in Service as Other, like Gravagne''s Technical Editor. PTJ October 1987 announced the post.'
+- 'Tuning Editor of the Journal (1987–1991) put in Service as Other, like Gravagne''s Technical Editor. PTJ October 1987 announced the post.'
 - 'Chapter not named for his two terms as chapter president.'
 - 'Concert and artist training at Fazioli, Steinway and Yamaha, and the Snowbird Piano Festival work, stay in the bios only.'
-- 'Tuning Editor years: the staff list prints him to 1992; his 2011 WESTPAC bio says 1987 to 1991.'
+- 'Tuning Editor years: the staff list prints him to 1992; his 2011 WESTPAC bio says 1987–1991.'
 photos:
   portrait: {file: media/baldassin-rick/portrait.jpg, focus: [50, 35]}
   gallery:

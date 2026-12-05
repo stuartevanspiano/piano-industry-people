@@ -8,7 +8,7 @@ country: USA
 service:
 - {type: Other, title: 'President, Cincinnati Conservatory of Music', position: cincinnati-conservatory-president, note: Former president, source: ptj-1962-02}
 links:
-- {link: worked for, to: baldwin, as: 'President, then board chairman', when: 1926 to 1962, source: ptj-1962-02}
+- {link: worked for, to: baldwin, as: 'President, then board chairman', when: 1926–1962, source: ptj-1962-02}
 - {link: studied at, to: harvard-university, source: ptj-1962-02}
 - {link: worked with, to: wulsin-lucien-iii, note: His son (by the NAMM interview), source: namm-wulsin-lucien-iii}
 editor_notes:

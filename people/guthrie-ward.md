@@ -13,7 +13,7 @@ honors:
 - {type: Other, title: PTG Cog Award (Pacific Northwest Region), award: ptg-cog-award-pnw, source: westpac-2012}
 - {type: Other, title: James H. Burton Award (Pacific Northwest Region), award: james-h-burton-award, source: westpac-2012}
 service:
-- {year: 1995, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, when: 1995 to 1998, source: ptj-board-lists}
+- {year: 1995, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, when: 1995–1998, source: ptj-board-lists}
 - {year: 2009, type: Institute Director, title: Institute Director, position: national-institute-director, note: Grand Rapids, source: ptj-photo-captions}
 - {year: 2012, type: Institute Director, title: Institute Director, position: national-institute-director, note: Seattle, source: westpac-2012}
 - {year: 2025, type: Institute Director, title: Institute Director, position: national-institute-director, when: '2025', note: 'Printed "2025 Institute Director"', source: ptj-group-photos}
@@ -22,7 +22,7 @@ links:
 - {link: member of, to: montana-chapter, source: ptj-1996-03}
 - {link: held, to: chapter-officer, note: Many years, source: westpac-2012}
 editor_notes:
-- 'WESTPAC 2012 credits his two Presidential Citations to presidents "Leon Spier" (Speir) and Marshall Hawkins, which does not match the 2012 award line (Hawkins served 1996 to 1998 per the award lines); the second citation has no year.'
+- 'WESTPAC 2012 credits his two Presidential Citations to presidents "Leon Spier" (Speir) and Marshall Hawkins, which does not match the 2012 award line (Hawkins served 1996–1998 per the award lines); the second citation has no year.'
 - 'Pacific Northwest regional awards: no years; recorded as type Other.'
 photos:
   portrait: {file: media/guthrie-ward/portrait.jpg, focus: [50, 35]}

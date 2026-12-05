@@ -10,7 +10,7 @@ service:
 links:
 - {link: studied at, to: mcphail-center-for-the-arts, source: ptj-2023-02}
 - {link: member of, to: twin-cities-chapter, source: ptj-2023-02}
-- {link: held, to: chapter-president, at: twin-cities-chapter, when: 1987 to 1989, source: ptj-2023-02}
+- {link: held, to: chapter-president, at: twin-cities-chapter, when: 1987–1989, source: ptj-2023-02}
 - {link: held, to: certified-tuning-examiner, source: ptj-2023-02}
 ---
 

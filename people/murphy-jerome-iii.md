@@ -6,7 +6,7 @@ roles: [Sales / Executive]
 links:
 - {link: worked for, to: m-steinert-and-sons, as: Vice president, source: namm-murphy-jerome-iii}
 editor_notes:
-- 'The second bio is about Jerome F. Murphy Sr., president of M. Steinert & Sons and of NAMM (1937 to 1939).'
+- 'The second bio is about Jerome F. Murphy Sr., president of M. Steinert & Sons and of NAMM (1937–1939).'
 photos:
   portrait: {file: media/murphy-jerome-iii/portrait.jpg, focus: [50, 35]}
   gallery:

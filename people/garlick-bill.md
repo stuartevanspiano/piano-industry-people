@@ -9,10 +9,10 @@ roles: [Educator, Technician]
 links:
 - {link: studied at, to: london-school-of-furniture, when: '1965', note: Piano Technology course, source: ptj-2014-07}
 - {link: studied at, to: north-bennet-street-school, when: '1967', note: Eight-week course; studied with Ed Coghlan and Harold Marshman, source: ptj-2014-07}
-- {link: taught at, to: north-bennet-street-school, when: 1968 to 1983, note: Took over the department; expanded the course to two years by 1977, source: ptj-2014-07}
-- {link: worked for, to: steinway, as: Administrator of Technical Training and Education, when: 1983 to 1989, source: ptj-2014-07}
+- {link: taught at, to: north-bennet-street-school, when: 1968–1983, note: Took over the department; expanded the course to two years by 1977, source: ptj-2014-07}
+- {link: worked for, to: steinway, as: Administrator of Technical Training and Education, when: 1983–1989, source: ptj-2014-07}
 - {link: worked with, to: betts-david, note: Hired him in 1973 to assist at North Bennet, source: ptj-2014-07}
-- {link: worked for, to: national-music-centre, as: Consultant, when: 1998 to 2000, note: 'Then the Cantos Music Museum, Calgary', source: ptj-2014-07}
+- {link: worked for, to: national-music-centre, as: Consultant, when: 1998–2000, note: 'Then the Cantos Music Museum, Calgary', source: ptj-2014-07}
 editor_notes:
 - 'Worked in the William Dowd Harpsichord shop (early 1970s): not recorded.'
 - 'Stub "Bill Garlick" (linked from Stebbins) replaced by this page; the obituary calls him William E. "Bill" Garlick.'

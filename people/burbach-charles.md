@@ -11,10 +11,10 @@ honors:
 - {year: 1978, type: Member of Note, title: Member of Note, award: member-of-note, source: ptj-1986-08}
 - {year: 1986, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: ptj-1986-08}
 service:
-- {year: 1961, type: PTG Board, title: PTG Recording Secretary, position: ptg-recording-secretary, when: 1961 to 1963, source: ptj-board-lists}
-- {year: 1963, type: PTG President, title: 'PTG President, 1963 to 1965', position: ptg-president, when: 1963 to 1965, source: ptj-board-lists, note: 'The Guild''s youngest President'}
-- {year: 1965, type: PTG Board, title: PTG Board Director, position: ptg-director-seat, when: 1965 to 1966, source: ptj-board-lists}
-- {year: 1968, type: PTG Board, title: Central Regional Vice President, position: ptg-regional-vice-president, org: central-region, when: 1968 to 1970, note: 'Confirmed Sep 1968, Wichita, Kansas', source: ptj-board-lists}
+- {year: 1961, type: PTG Board, title: PTG Recording Secretary, position: ptg-recording-secretary, when: 1961–1963, source: ptj-board-lists}
+- {year: 1963, type: PTG President, title: 'PTG President, 1963–1965', position: ptg-president, when: 1963–1965, source: ptj-board-lists, note: 'The Guild''s youngest President'}
+- {year: 1965, type: PTG Board, title: PTG Board Director, position: ptg-director-seat, when: 1965–1966, source: ptj-board-lists}
+- {year: 1968, type: PTG Board, title: Central Regional Vice President, position: ptg-regional-vice-president, org: central-region, when: 1968–1970, note: 'Confirmed Sep 1968, Wichita, Kansas', source: ptj-board-lists}
 links:
 - {link: studied at, to: kansas-city-conservatory, note: Under Nate Estes, source: ptj-1986-08}
 - {link: member of, to: ptg, source: ptj-1985-06}
