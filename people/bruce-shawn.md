@@ -3,6 +3,12 @@ name: Shawn Bruce
 sort: Bruce, Shawn
 initials: SB
 roles: []
+service:
+- {year: 2002, type: Other, title: 'PTG Advertising/Promotions & Electronic Services Coordinator', position: ptg-staff, source: ptj-staff-lists}
+- {year: 2002, type: Other, title: PTG Advertising/Promotions Director, position: ptg-staff, source: ptj-staff-lists}
+- {year: 2002, type: Other, title: 'PTG Advertising/Promotions Manager, 2002 to 2003', position: ptg-staff, when: 2002 to 2003, source: ptj-staff-lists}
+- {year: 2003, type: Other, title: 'PTG Marketing Manager, 2003 to 2019', position: ptg-staff, when: 2003 to 2019, source: ptj-staff-lists}
+- {year: 2020, type: Other, title: PTG Marketing, position: ptg-staff, when: from 2020, source: ptj-staff-lists}
 links:
 - {link: worked for, to: ptg, when: from 2001, as: Staff, note: The monthly Journal and the exhibits at the annual convention, source: namm-bruce-shawn}
 editor_notes:

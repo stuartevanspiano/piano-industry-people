@@ -12,7 +12,8 @@ honors:
 - {year: 1978, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 service:
 - {year: 1963, type: PTG Board, title: West Coastal Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1963 to 1964, source: ptj-board-lists}
-- {year: 1964, approx: true, type: Other, title: PTG Executive Secretary, position: executive-secretary, note: Chosen under President Chuck Burbach, source: ptj-1991-03}
+- {year: 1965, type: Other, title: 'PTG Executive Secretary, 1965 to 1970', position: ptg-staff, when: 1965 to 1970, note: Confirmed September to October 1968, source: ptj-staff-lists}
+- {year: 1975, type: Other, title: PTG Executive Director/Editor, position: ptg-staff, note: As printed in September 1975; the date of the title change is not found, source: ptj-staff-lists}
 - {year: 1965, type: Other, title: 'PTJ Managing Editor, 1965 to 1972', position: ptj-editorial, when: 1965 to 1972, source: ptj-staff-lists}
 - {year: 1973, type: Other, title: 'PTJ Editor, 1973 to 1977', position: ptj-editorial, when: 1973 to 1977, source: ptj-staff-lists}
 links:
@@ -25,6 +26,7 @@ editor_notes:
 - 'Brother "Bob": the eulogy names Bob as his rebuilding partner, and Robert A. Burton''s 1987 obituary lists a brother James Burton of Cle Elum, WA. Linked as brothers; please confirm they are the same people.'
 - 'Not linked to the Seattle Chapter: the eulogy only says he organized its seminar.'
 - 'Editor title: his March 1991 PTJ bio says the editorship came with the Executive Secretary job (about 1964); the staff list prints him as Managing Editor 1965 to 1972 and Editor 1973 to 1977.'
+- 'Executive Secretary: his March 1991 PTJ bio puts the start about 1964, chosen under President Chuck Burbach; the staff list prints him from 1965.'
 photos:
   portrait: {file: media/burton-james/portrait.jpg, focus: [50, 35]}
 ---

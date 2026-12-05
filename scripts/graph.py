@@ -22,7 +22,7 @@ WORK_ROLES = ['Technician', 'Educator', 'Author', 'Manufacturer', 'Sales / Execu
 HONOR_GROUPS = ['Golden Hammer', 'Hall of Fame', 'Member of Note', 'Examiner of the Year', 'Presidential Citation',
                 'Jack Greenfield', 'PTG Foundation award', 'Other honors']
 SERVICE_GROUPS = ['PTG President', 'PTG Vice President', 'PTG Regional Vice President', 'National Institute Director',
-                  'PTG Secretary-Treasurer', 'PTJ Editorial', 'Chapter office', 'PTG Foundation', 'PTG Auxiliary', 'Pre-PTG', 'Other service']
+                  'PTG Secretary-Treasurer', 'PTG Staff', 'PTJ Editorial', 'Chapter office', 'PTG Foundation', 'PTG Auxiliary', 'Pre-PTG', 'Other service']
 
 
 class Entry(dict):
