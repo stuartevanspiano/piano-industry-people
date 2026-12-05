@@ -8,7 +8,9 @@ other_names:
 - PTG headquarters staff
 roles:
 - PTG Executive Secretary
+- PTG Executive Director Designate
 - PTG Executive Director/Editor
+- PTG Editor/Executive Director
 - PTG Executive Director/Executive Editor
 - PTG Executive Director
 - PTG Publisher/Executive Director
@@ -32,6 +34,9 @@ roles:
 - PTG Subscriptions/Advertising
 - PTG Subscriptions
 - PTG Technical Service Manager
+- PTG Executive Assistant
+- PTG Projects Coordinator
+- PTG Office Assistant/Projects Director
 - PTG Administrative Assistant
 - PTG Recorded Journal Reader
 - PTG Journal On Tape Reader
