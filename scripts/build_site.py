@@ -496,9 +496,14 @@ def group_photos(ent, d):
     gal = sorted((ent.get('photos') or {}).get('gallery') or [], key=lambda x: -(x.get('year') or 0))
     if not gal:
         return ''
-    figs = ''.join(f'<figure><img loading="lazy" alt="{e(x.get("caption") or ent["name"])}" src="{"../" * d}{e(x["file"])}">'
+    figs = ''.join(f'<figure><a class="zoom" href="{"../" * d}{e(x["file"])}" title="Click to enlarge"><img loading="lazy" alt="{e(x.get("caption") or ent["name"])}" src="{"../" * d}{e(x["file"])}"></a>'
                    f'<figcaption><b>{e(x.get("label") or x.get("year") or "")}</b> {e(x.get("caption") or "")} {chip(x.get("source"))}</figcaption></figure>' for x in gal)
-    return f'<section id="photos"><h2>Photos</h2><div class="gal wide">{figs}</div></section>'
+    # click a photo to see it full screen; click again, or press Esc, to close (Stuart 12/5)
+    box = ('<dialog class="lightbox" onclick="this.close()"><img alt=""><p></p></dialog>'
+           '<script>(function(){var dl=document.querySelector(\'.lightbox\'),im=dl.querySelector(\'img\'),cap=dl.querySelector(\'p\');'
+           'document.querySelectorAll(\'a.zoom\').forEach(function(a){a.onclick=function(ev){ev.preventDefault();im.src=a.href;'
+           'var fc=a.parentNode.querySelector(\'figcaption\');cap.textContent=fc?fc.textContent:\'\';dl.showModal();};});})();</script>')
+    return f'<section id="photos"><h2>Photos</h2><div class="gal wide">{figs}</div></section>{box}'
 
 
 def part_html(pos, d):
@@ -581,6 +586,23 @@ def board_years_html(pos, d):
             f'<div class="scroll"><table class="list"><thead><tr><th>Term</th>{"".join(f"<th>{h}</th>" for h in heads)}</tr></thead><tbody>{body}</tbody></table></div></section>')
 
 
+def with_ptabs(head, sections):
+    """Floating 'on this page' menu above a position page's sections, like the people pages (Stuart 12/5)."""
+    found = re.findall(r'<section(?: id="([^"]*)")?><h2>([^<]+)</h2>', sections)
+    if len(found) < 2:
+        return head + sections
+    def ident(title):
+        return re.sub(r'[^a-z0-9]+', '-', html.unescape(title).lower()).strip('-')
+    sections = re.sub(r'<section><h2>([^<]+)</h2>', lambda m: f'<section id="{ident(m.group(1))}"><h2>{m.group(1)}</h2>', sections)
+    tabs = ''.join(f'<a href="#{i or ident(tl)}">{tl}</a>' for i, tl in found)
+    return (head + f'<nav class="ptabs" aria-label="On this page">{tabs}</nav>' + sections +
+            """<script>(function(){var tabs=document.querySelectorAll('.ptabs a'),secs=[];
+tabs.forEach(function(a){var s=document.getElementById(a.getAttribute('href').slice(1));secs.push(s);
+a.onclick=function(ev){ev.preventDefault();s.scrollIntoView({behavior:'smooth',block:'start'});};});
+function spy(){var cur=0;secs.forEach(function(s,i){if(s.getBoundingClientRect().top<120)cur=i;});tabs.forEach(function(a,i){if(i===cur)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});}
+window.addEventListener('scroll',spy,{passive:true});spy();})();</script>""")
+
+
 def position_page(pos):
     d = 1
     ptg = pos.get('part_of') == 'ptg'   # PTG pages: no Source column; Region only on the RVP page (Stuart 12/5)
@@ -605,20 +627,16 @@ def position_page(pos):
         head = thead
         secs = ''.join(f'<section><h2>{e(role)}</h2><div class="scroll"><table class="list">{head}<tbody>{table_rows(hs)}</tbody></table></div></section>'
                        for role in order for hs in [[h for h in holders if g.row_role(h[1]) == role]] if hs)
-        jump = ' · '.join(f'<a href="#{re.sub(r"[^a-z0-9]+", "-", role.lower())}">{e(role)}</a>' for role in order
-                          if any(g.row_role(h[1]) == role for h in holders))
-        secs = re.sub(r'<section><h2>([^<]+)</h2>', lambda m: f'<section id="{re.sub(r"[^a-z0-9]+", "-", html.unescape(m.group(1)).lower())}"><h2>{m.group(1)}</h2>', secs)
-        body = f'''<div style="display:flex;flex-direction:column;gap:10px"><a class="back" href="index.html">← Positions</a>
+        body = with_ptabs(f'''<div style="display:flex;flex-direction:column;gap:10px"><a class="back" href="index.html">← Positions</a>
 <span class="tags"><span class="tag svc">{e(pos.get("group", "Service"))}</span><span class="tag">{e(pos.get("level", "").capitalize())} level</span></span>
-<h1>{e(pos["name"])}</h1><p class="lede">{e(pos.get("body", ""))}{part_html(pos, d)}</p>
-<p class="small">{jump}</p></div>{secs}{extra}'''
+<h1>{e(pos["name"])}</h1><p class="lede">{e(pos.get("body", ""))}{part_html(pos, d)}</p></div>''', secs + extra)
         (SITE / 'positions' / f'{pos["id"]}.html').write_text(page(pos['name'], body, d, 'positions'), encoding='utf-8')
         return
     part = part_html(pos, d)
-    body = f'''<div style="display:flex;flex-direction:column;gap:10px"><a class="back" href="index.html">← Positions</a>
+    body = with_ptabs(f'''<div style="display:flex;flex-direction:column;gap:10px"><a class="back" href="index.html">← Positions</a>
 <span class="tags"><span class="tag svc">{e(pos.get("group", "Service"))}</span><span class="tag">{e(pos.get("level", "").capitalize())} level</span></span>
 <h1>{e(pos["name"])}</h1><p class="lede">{e(pos.get("body", ""))}{part}</p></div>
-{'' if pos.get('board_years') and not rows else f'''<section><h2>Who held it</h2><div class="scroll"><table class="list">{thead}<tbody>{rows or f'<tr><td colspan={ncol} class="faint">No one in the register yet</td></tr>'}</tbody></table></div></section>'''}{extra}'''
+''', f'''{'' if pos.get('board_years') and not rows else f'''<section><h2>Who held it</h2><div class="scroll"><table class="list">{thead}<tbody>{rows or f'<tr><td colspan={ncol} class="faint">No one in the register yet</td></tr>'}</tbody></table></div></section>'''}{extra}''')
     (SITE / 'positions' / f'{pos["id"]}.html').write_text(page(pos['name'], body, d, 'positions'), encoding='utf-8')
 
 
