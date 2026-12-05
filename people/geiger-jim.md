@@ -10,7 +10,7 @@ honors:
 - {year: 2008, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
 - {year: 2014, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 2014 to 2015, source: ptj-board-lists}
-- {year: 2014, type: PTG Foundation, title: PTG Foundation Director Emeritus, position: ptg-foundation-director, when: 2014 to 2015, note: Listed as Emeritus, source: ptj-2014-09}
+- {year: 2014, type: PTG Foundation, title: PTG Foundation Director Emeritus, position: ptg-foundation, when: 2014 to 2015, note: Listed as Emeritus, source: ptj-2014-09}
 links:
 - {link: studied at, to: yamaha, note: Yamaha Little Red Schoolhouse, source: scrc-2025}
 - {link: studied at, to: kimball, note: Kimball's School of Piano Technology, source: scrc-2025}

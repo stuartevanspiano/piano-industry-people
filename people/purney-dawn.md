@@ -4,7 +4,7 @@ sort: Purney, Dawn
 initials: DP
 roles: []
 service:
-- {type: PTG Auxiliary, title: PTG Auxiliary President, position: ptg-auxiliary-president, note: Former president, source: ptj-2017-05}
+- {type: PTG Auxiliary, title: PTG Auxiliary President, position: ptg-auxiliary-board, note: Former president, source: ptj-2017-05}
 links:
 - {link: worked for, to: mesa-piano-service, as: Scheduler, source: ptj-2017-05}
 - {link: worked for, to: supply88, as: Toolmaker, source: ptj-2017-05}

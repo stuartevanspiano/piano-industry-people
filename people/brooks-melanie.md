@@ -8,7 +8,7 @@ honors:
 - {year: 2013, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2023, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
 service:
-- {type: PTG Foundation, title: PTG Foundation President, position: ptg-foundation-president, source: namm-brooks-melanie}
+- {type: PTG Foundation, title: PTG Foundation President, position: ptg-foundation, source: namm-brooks-melanie}
 links:
 - {link: member of, to: ptg, when: from 1996, note: Third-generation PTG member, source: scrc-2022}
 - {link: held, to: chapter-officer, note: Writes the chapter newsletter, source: namm-brooks-melanie}

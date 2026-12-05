@@ -5,7 +5,7 @@ initials: SD
 roles: [Technician]
 country: USA
 service:
-- {year: 2026, type: PTG Foundation, title: PTG Foundation Director, position: ptg-foundation-director, when: 2026 to 2027, source: ptj-group-photos}
+- {year: 2026, type: PTG Foundation, title: PTG Foundation Director, position: ptg-foundation, when: 2026 to 2027, source: ptj-group-photos}
 links:
 - {link: member of, to: ptg, when: from 2016, source: ptj-2016-12}
 - {link: member of, to: charlotte-chapter, source: ptj-2016-12}

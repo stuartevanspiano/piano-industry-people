@@ -7,7 +7,7 @@ country: USA
 honors:
 - {year: 2026, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
-- {year: 2016, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation-director, when: 2016 to 2017, note: In the 2016–2017 board photo, source: ptj-group-photos}
+- {year: 2016, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 2016 to 2017, note: In the 2016–2017 board photo, source: ptj-group-photos}
 links:
 - {link: worked for, to: calarts, as: Piano technician, source: westpac-2012}
 photos:
