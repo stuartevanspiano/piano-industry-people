@@ -12,7 +12,7 @@ honors:
 - {year: 2022, type: Other, title: Louis Renner Award of Excellence, source: ptj-photo-captions}
 - {year: 2007, type: Other, title: James H. Burton Award (Pacific Northwest), award: james-h-burton-award, source: editor-2026-11-28}
 service:
-- {year: 1987, type: Other, title: 'PTG Tuning Editor, 1987 to 1991', position: ptg-tuning-editor, when: 1987 to 1991, source: westpac-2011}
+- {year: 1987, type: Other, title: 'PTJ Tuning Editor, 1987 to 1991', position: ptj-tuning-editor, when: 1987 to 1991, source: westpac-2011}
 links:
 - {link: studied at, to: brigham-young-university, note: 'Bachelor of music performance; associate of science in piano technology', source: ptj-1987-10}
 - {link: member of, to: ptg, source: namm-baldassin-rick}

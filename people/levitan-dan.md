@@ -8,7 +8,7 @@ honors:
 - {year: 2008, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
 - {year: 2021, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {type: Other, title: PTG Tuning Editor, position: ptg-tuning-editor, note: Former tuning editor of the Journal, source: westpac-2014}
+- {type: Other, title: PTJ Tuning Editor, position: ptj-tuning-editor, note: Former tuning editor of the Journal, source: westpac-2014}
 links:
 - {link: studied at, to: north-bennet-street-school, when: '1975', note: Graduate, source: westpac-2014}
 editor_notes:

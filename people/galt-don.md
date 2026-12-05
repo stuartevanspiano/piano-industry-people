@@ -8,7 +8,7 @@ honors:
 - {year: 1974, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 1979, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 service:
-- {type: Other, title: PTG Technical Editor, position: ptg-technical-editor, note: '"Editing the technical portion of the Journal"', source: ptj-1983-12}
+- {type: Other, title: PTJ Technical Editor, position: ptj-technical-editor, note: '"Editing the technical portion of the Journal"', source: ptj-1983-12}
 editor_notes:
 - No death date in the tribute (December 1983 issue); Notion gives 1983.
 - 'Technical editor: no years given.'

@@ -6,6 +6,11 @@ roles: [Author, Technician]
 country: USA
 honors:
 - {year: 2009, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
+service:
+- {year: 2006, type: Other, title: 'PTJ Assistant Editor, 2006 to 2007', position: ptj-assistant-editor, when: 2006 to 2007, source: ptj-staff-lists}
+- {year: 2007, type: Other, title: 'PTJ Associate Editor, 2007 to 2016', position: ptj-associate-editor, when: 2007 to 2016, source: ptj-staff-lists}
+- {year: 2015, type: Other, title: PTJ Interim Co-Editor, position: ptj-editor, note: With John Parham, source: ptj-staff-lists}
+- {year: 2016, type: Other, title: 'PTJ Editorial Staff, 2016 to 2022', position: ptj-editorial-staff, when: 2016 to 2022, source: ptj-staff-lists}
 links:
 - {link: held, to: chapter-officer, note: Chapter not named, source: ptj-2023-09}
 editor_notes:

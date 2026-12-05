@@ -11,7 +11,7 @@ honors:
 - {year: 1986, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2011, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1988, type: Other, title: 'PTG Technical Editor, 1988 to 1991', position: ptg-technical-editor, when: 1988 to 1991, source: ptj-2010-11}
+- {year: 1988, type: Other, title: 'PTJ Technical Editor, 1988 to 1991', position: ptj-technical-editor, when: 1988 to 1991, source: ptj-2010-11}
 links:
 - {link: studied at, to: perkins-school-of-piano-technology, when: '1973', source: ptj-1987-10}
 - {link: member of, to: ptg, when: from 1973, source: ptj-1987-10}

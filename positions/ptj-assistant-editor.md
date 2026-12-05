@@ -1,5 +1,5 @@
 ---
-name: PTG Technical Editor
+name: PTJ Assistant Editor
 group: Service
 type: Other
 level: national

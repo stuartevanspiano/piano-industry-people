@@ -4,6 +4,8 @@ sort: Lapprand, Mary
 initials: ML
 roles: [Author, Technician]
 country: USA
+service:
+- {year: 2022, type: Other, title: PTJ Editorial Staff, position: ptj-editorial-staff, when: from 2022, source: ptj-staff-lists}
 links:
 - {link: studied at, to: western-university, note: 'Piano technology program, London, Ontario', source: ptj-2022-11}
 - {link: member of, to: ptg, source: ptj-2022-11}

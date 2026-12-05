@@ -1,5 +1,5 @@
 ---
-name: PTG Tuning Editor
+name: PTJ Contributing Editor
 group: Service
 type: Other
 level: national
