@@ -60,6 +60,8 @@ def link(kind, id, depth, label=None):
 
 
 def src_label(sid):
+    if not sid:
+        return 'Source missing'
     s = g.sources.get(sid, {})
     t = s.get('title', sid)
     return t.replace('Piano Technicians Journal, ', 'PTJ ').replace(' biography', '').replace('Award lines in the Notion register', 'Award lines')
@@ -270,6 +272,8 @@ def honor_icon(r):
 
 
 def chip(sid):
+    if not sid:
+        return ''
     return f'<span class="src">{e(src_label(sid))}</span>'
 
 
@@ -308,21 +312,21 @@ def person_page(p, imgs):
     for r in sorted(p['honors'], key=lambda r: (ykey(r) is None, ykey(r) or 0)):
         at = (' · at ' + link('events', r['at'], d)) if r.get('at') else ''
         if not r.get('award'):   # non-PTG awards have no award page: plain text on the person's page (Sean 11/30)
-            hon.append((r, honor_icon(r), f'{e(r["title"])}{at}', r['source']))
+            hon.append((r, honor_icon(r), f'{e(r["title"])}{at}', r.get('source')))
             continue
         nm = g.awards[r['award']]['name']
         extra = '' if r['title'] in (nm, nm + ' Award') else ' · ' + e(r['title'])
-        hon.append((r, honor_icon(r), f'{link("awards", r["award"], d)}{extra}{at}', r['source']))
+        hon.append((r, honor_icon(r), f'{link("awards", r["award"], d)}{extra}{at}', r.get('source')))
     svc = []
     for r in p['service']:
         org = (', ' + link('organizations', r['org'], d)) if r.get('org') and g.organizations[r['org']]['kind'] != 'PTG' else ''
-        svc.append((r, office_icon(r), f'{link("positions", r["position"], d)}{org}', r['source']))
+        svc.append((r, office_icon(r), f'{link("positions", r["position"], d)}{org}', r.get('source')))
     for l in p['links']:
         if l['link'] == 'held':
             at = l.get('at')
             where = (', ' + link('organizations', at, d)) if at and g.organizations[at]['kind'] != 'PTG' else ''
             extra = ''.join(' · ' + e(l[f]) for f in ('as', 'note') if l.get(f))
-            svc.append((l, office_icon(l), f'{link("positions", l["to"], d)}{where}{extra}', l['source']))
+            svc.append((l, office_icon(l), f'{link("positions", l["to"], d)}{where}{extra}', l.get('source')))
     svc.sort(key=lambda x: (ykey(x[0]) is None, ykey(x[0]) or 0))
 
     # connections (links to organizations and people)
@@ -340,11 +344,11 @@ def person_page(p, imgs):
             bits.append(e(l['what']))
         if l.get('note'):
             bits.append(f'<span class="mute">{e(l["note"])}</span>')
-        groups.setdefault(l['link'], []).append(f'<li><span class="when">{when_html(l)}</span><span>{" · ".join(bits)} {chip(l["source"])}</span></li>')
+        groups.setdefault(l['link'], []).append(f'<li><span class="when">{when_html(l)}</span><span>{" · ".join(bits)} {chip(l.get("source"))}</span></li>')
     for kind_, other, l, dr in g.person_links(p['id']):
         if dr == 'in':
             lab = {'trained under': 'trained', 'trained alongside': 'trained alongside', 'worked with': 'worked with'}[kind_]
-            groups.setdefault(lab, []).append(f'<li><span class="when">{when_html(l)}</span><span>{link("people", other, d)} {chip(l["source"])}</span></li>')
+            groups.setdefault(lab, []).append(f'<li><span class="when">{when_html(l)}</span><span>{link("people", other, d)} {chip(l.get("source"))}</span></li>')
     for a in g.awards_named_after(p['id']):
         na = a['named_after']
         groups.setdefault('awards named after', []).append(
@@ -363,11 +367,11 @@ def person_page(p, imgs):
     for l in p['links']:
         k, to = l['link'], l['to']
         if k == 'member of' and to == 'ptg':
-            tl.append((ykey(l), l, 'other', 'Joined the ' + link('organizations', 'ptg', d), l['source']))
+            tl.append((ykey(l), l, 'other', 'Joined the ' + link('organizations', 'ptg', d), l.get('source')))
         elif k in ('worked for', 'taught at', 'studied at') and to in g.organizations:
             verb = {'worked for': 'Worked for', 'taught at': 'Taught at', 'studied at': 'Studied at'}[k]
             extra = ''.join(' · ' + e(l[f]) for f in ('as', 'note') if l.get(f))
-            tl.append((ykey(l), l, 'other', f'{verb} {link("organizations", to, d)}{extra}', l['source']))
+            tl.append((ykey(l), l, 'other', f'{verb} {link("organizations", to, d)}{extra}', l.get('source')))
     for x in p.get('timeline') or []:
         tl.append((ykey(x), x, 'other', e(x['text']), x.get('source')))
     if p.get('died'):
@@ -408,8 +412,8 @@ def person_page(p, imgs):
     notes = ''.join(f'<div class="note"><b>Check</b>{e(n)}</div>' for n in p.get('editor_notes') or [])
     used = []
     for r in p['honors'] + p['service'] + p['links'] + (p.get('timeline') or []):
-        if r['source'] not in used:
-            used.append(r['source'])
+        if r.get('source') and r.get('source') not in used:
+            used.append(r.get('source'))
     srcs = ''.join(f'<li>{e(g.sources[s]["title"])} <span class="faint">· {e(g.sources[s].get("note", ""))}</span></li>' for s in used)
 
     secs = []   # (anchor, tab label, html)
@@ -453,7 +457,7 @@ window.addEventListener('scroll',spy,{{passive:true}});spy();}})();</script>'''
 def stub_page(p):
     d = 1
     items = ''.join(f'<li><span class="when">{when_html(l)}</span><span>{link("people", other, d)} · {e(k)} '
-                    f'{chip(l["source"])}</span></li>' for k, other, l, _ in g.person_links(p['id']))
+                    f'{chip(l.get("source"))}</span></li>' for k, other, l, _ in g.person_links(p['id']))
     body = f'''<div style="display:flex;flex-direction:column;gap:8px"><a class="back" href="../index.html">← People</a><h1>{e(p["name"])}</h1>
 <p class="mute" style="margin:0">Named in other people’s bios, without an entry of their own yet.</p></div>
 <section><h2>Linked to</h2><ul class="rows">{items or "<li class=faint>No links yet</li>"}</ul></section>'''
@@ -464,7 +468,7 @@ def award_page(a):
     d = 1
     rec = g.recipients(a['id'])
     rows = ''.join(f'<tr><td>{when_html(r)}</td><td>{link("people", p["id"], d)}</td>'
-                   f'<td>{link("events", r["at"], d) if r.get("at") else ""}</td><td class="mute">{e(src_label(r["source"]))}</td></tr>' for p, r in rec)
+                   f'<td>{link("events", r["at"], d) if r.get("at") else ""}</td><td class="mute">{e(src_label(r.get("source")))}</td></tr>' for p, r in rec)
     dl = []
     if a.get('given_by'):
         dl.append(('Given by', link('organizations', a['given_by'], d)))
@@ -490,7 +494,7 @@ def award_page(a):
 def position_page(pos):
     d = 1
     rows = ''.join(f'<tr><td>{when_html(r)}</td><td>{link("people", p["id"], d)}</td>'
-                   f'<td>{link("organizations", at, d) if at and g.organizations[at]["kind"] != "PTG" else ""}</td><td class="mute">{e(src_label(r["source"]))}</td></tr>'
+                   f'<td>{link("organizations", at, d) if at and g.organizations[at]["kind"] != "PTG" else ""}</td><td class="mute">{e(src_label(r.get("source")))}</td></tr>'
                    for p, r, at in g.holders(pos['id']))
     part = f' Part of {link("organizations", pos["part_of"], d)}.' if pos.get('part_of') else ''
     body = f'''<div style="display:flex;flex-direction:column;gap:10px"><a class="back" href="index.html">← Positions</a>
@@ -519,7 +523,7 @@ def org_page(o):
                 if r.get(f):
                     extra.append(f'<span class="mute">{e(r[f])}</span>')
             items += (f'<li><span class="when">{when_html(r)}</span><span>{link("people", p["id"], d)}'
-                      f'{" · " + " · ".join(extra) if extra else ""} {chip(r["source"])}</span></li>')
+                      f'{" · " + " · ".join(extra) if extra else ""} {chip(r.get("source"))}</span></li>')
         secs += f'<div class="box"><h3>{k}</h3><ul class="rows">{items}</ul></div>'
     kids = g.child_orgs(o['id'])
     kids_html = ', '.join(link('organizations', k['id'], d) for k in sorted(kids, key=lambda k: k['name']))
@@ -542,7 +546,7 @@ def org_page(o):
 def event_page(ev):
     d = 1
     items = ''.join(f'<li><span class="when">{when_html(r)}</span><span>{link("people", p["id"], d)} · '
-                    f'{link("awards", r["award"], d) if r.get("award") else e(r.get("title") or r.get("link", ""))} {chip(r["source"])}</span></li>'
+                    f'{link("awards", r["award"], d) if r.get("award") else e(r.get("title") or r.get("link", ""))} {chip(r.get("source"))}</span></li>'
                     for p, r in g.event_people(ev['id']))
     body = f'''<div style="display:flex;flex-direction:column;gap:10px"><a class="back" href="index.html">← Events</a>
 <span class="tags"><span class="tag evt">Event</span></span><h1>{e(ev["name"])}</h1>

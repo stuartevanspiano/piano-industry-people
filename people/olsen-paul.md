@@ -6,7 +6,7 @@ died: 2022
 died_on: {date: '2022-11-04', source: ptj-2023-02}
 roles: [Technician]
 service:
-- {year: 1996, type: Other, title: National Convention Director, position: national-convention-director, note: 'Dearborn, Michigan', source: award-lines}
+- {year: 1996, type: Institute Director, title: Institute Director, position: national-institute-director, note: 'Dearborn, Michigan; printed as National Convention Director', source: ptj-2023-02}
 links:
 - {link: studied at, to: mcphail-center-for-the-arts, source: ptj-2023-02}
 - {link: member of, to: twin-cities-chapter, source: ptj-2023-02}

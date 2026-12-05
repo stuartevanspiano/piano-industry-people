@@ -7,7 +7,7 @@ died_on: {date: '1989-07-30', source: ptj-1989-10}
 roles: [Educator, Player Piano / Historic, Technician]
 country: USA
 honors:
-- {year: 1989, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
+- {year: 1989, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: ptj-1989-10}
 - {year: 1994, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 links:
 - {link: member of, to: pomona-valley-chapter, when: from 1967, source: ptj-1989-09}

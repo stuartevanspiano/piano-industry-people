@@ -5,7 +5,7 @@ initials: JM
 roles: [Technician]
 country: USA
 honors:
-- {year: 2015, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award, source: award-lines}
+- {year: 2015, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award, source: ptj-photo-captions}
 - {year: 2016, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2024, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 2026, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}

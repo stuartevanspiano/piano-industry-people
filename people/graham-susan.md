@@ -7,7 +7,7 @@ died: 2010
 roles: [Author, Educator, Technician]
 country: USA
 honors:
-- {year: 1984, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
+- {year: 1984, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: ptj-1987-10}
 - {year: 1986, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2011, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:

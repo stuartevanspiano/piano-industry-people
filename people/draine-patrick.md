@@ -5,7 +5,7 @@ initials: PD
 roles: [Technician]
 country: USA
 honors:
-- {year: 2003, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
+- {year: 2003, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: ptj-photo-captions}
 - {year: 2024, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
 service:
 - {year: 2001, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 2001 to 2003, source: ptj-board-lists}

@@ -4,7 +4,7 @@ sort: Messerly, Larry
 initials: LM
 roles: [Educator, Technician]
 honors:
-- {year: 2003, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
+- {year: 2003, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: ptj-photo-captions}
 - {year: 2018, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
 - {year: 2022, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
 service:

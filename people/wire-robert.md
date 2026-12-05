@@ -7,7 +7,7 @@ died_on: {date: '1964-08-25', source: ptj-1964-10}
 roles: [Technician]
 country: USA
 service:
-- {type: Other, title: National Convention Director, position: national-convention-director, note: At his death, source: ptj-1964-10}
+- {type: Institute Director, title: Institute Director, position: national-institute-director, note: 'At his death; printed as National Convention Director', source: ptj-1964-10}
 links:
 - {link: member of, to: ptg, source: ptj-1964-10}
 - {link: member of, to: indianapolis-chapter, note: 'Founded it, April 1959', source: ptj-1964-10}

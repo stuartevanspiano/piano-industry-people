@@ -8,10 +8,10 @@ roles: [Educator, Technician]
 country: USA
 honors:
 - {year: 1989, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
-- {year: 2001, type: Other, title: Instructor of the Year Award, note: Accrediting Commission of Career Schools and Colleges, source: award-lines}
-- {type: Other, title: State of Washington Distinguished Volunteer Award, note: No year given, source: award-lines}
-- {type: Other, title: Community Organization of Handicapped Volunteers Award, note: No year given, source: award-lines}
-- {type: Other, title: Bill Young Award, note: Piano Hospital alumni; no year given, source: award-lines}
+- {year: 2001, type: Other, title: Instructor of the Year Award, note: Accrediting Commission of Career Schools and Colleges, source: ptj-2024-04}
+- {type: Other, title: State of Washington Distinguished Volunteer Award, note: No year given, source: ptj-2024-04}
+- {type: Other, title: Community Organization of Handicapped Volunteers Award, note: No year given, source: ptj-2024-04}
+- {type: Other, title: Bill Young Award, note: Piano Hospital alumni; no year given, source: ptj-2024-04}
 links:
 - {link: studied at, to: emil-fries-piano-hospital, when: 1949 to 1950, note: First graduating class, source: ptj-2024-04}
 - {link: worked for, to: emil-fries-piano-hospital, as: Manager and instructor, when: 1962 to 2001, source: ptj-2024-04}

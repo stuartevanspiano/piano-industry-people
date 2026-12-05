@@ -10,8 +10,8 @@ country: USA
 honors:
 - {year: 1976, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1946, type: Pre-PTG, title: 'ASPT President, 1946 to 1948', position: aspt-president, when: 1946 to 1948, note: Fourth national president, source: award-lines}
-- {type: Pre-PTG, title: ASPT National Secretary, position: aspt-national-secretary, note: First national secretary, source: award-lines}
+- {year: 1946, type: Pre-PTG, title: 'ASPT President, 1946 to 1948', position: aspt-president, when: 1946 to 1948, note: Fourth national president}
+- {type: Pre-PTG, title: ASPT National Secretary, position: aspt-national-secretary, note: First national secretary, source: ptj-1969-11}
 links:
 - {link: member of, to: napt, when: from 1924, source: ptj-1969-11}
 - {link: member of, to: aspt, note: Helped form it in 1941; president of its Illinois Division from 1944, source: ptj-1969-11}
@@ -19,6 +19,7 @@ links:
 editor_notes:
 - 'Born October 22, 1889 per PTJ November 1969 (Notion has no Born year).'
 - 'Edited The Technical Forum (1953 to 1963) and later wrote "Piano Technology Illustrated" for the Journal.'
+- 'Source missing for: ASPT President, 1946 to 1948 (1946).'
 photos:
   portrait: {file: media/gose-ted/portrait.jpg, focus: [50, 35]}
 ---

@@ -4,7 +4,7 @@ sort: Bondi, Phil
 initials: PB
 roles: [Technician]
 honors:
-- {year: 2011, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
+- {year: 2011, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: ptj-photo-captions}
 - {year: 2017, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
 - {year: 2008, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 2008 to 2012, source: ptj-board-lists}

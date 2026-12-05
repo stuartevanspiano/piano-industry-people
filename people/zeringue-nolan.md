@@ -10,7 +10,7 @@ country: USA
 honors:
 - {year: 2001, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2005, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
-- {year: 2017, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award, source: award-lines}
+- {year: 2017, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award, source: ptj-photo-captions}
 service:
 - {year: 1984, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 1984 to 1988, note: Confirmed Oct 1984, source: ptj-board-lists}
 - {year: 1988, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1988 to 1990, source: ptj-board-lists}

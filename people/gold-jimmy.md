@@ -9,7 +9,6 @@ roles: [Technician]
 country: USA
 service:
 - {year: 1974, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 1974 to 1977, source: ptj-board-lists}
-- {type: PTG Board, title: Regional Vice President, position: ptg-regional-vice-president, note: Region and years not given, source: award-lines}
 links:
 - {link: member of, to: ptg, source: ptj-1999-09}
 - {link: member of, to: texoma-chapter, source: ptj-1999-09}

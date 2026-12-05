@@ -9,7 +9,7 @@ service:
 honors:
 - {year: 2002, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2003, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
-- {year: 2004, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
+- {year: 2004, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: ptj-photo-captions}
 - {year: 2010, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 links:
 - {link: worked with, to: berry-ronald, note: Gave the Golden Hammer speech, source: ptj-2010-10}

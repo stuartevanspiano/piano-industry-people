@@ -4,7 +4,7 @@ sort: Sowers, Ryan
 initials: RS
 roles: [Technician]
 honors:
-- {type: Other, title: James H. Burton Award, award: james-h-burton-award, note: No year given, source: award-lines}
+- {type: Other, title: James H. Burton Award, award: james-h-burton-award, note: No year given, source: westpac-2014}
 links:
 - {link: worked with, to: spurlock-bill, note: Helped sell his tools; learned his keybushing method, source: westpac-2014}
 - {link: held, to: certified-tuning-examiner, at: ptg, source: westpac-2014}

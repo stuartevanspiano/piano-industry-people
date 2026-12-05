@@ -5,7 +5,7 @@ initials: DH
 roles: [Manufacturer, Technician]
 country: USA
 honors:
-- {year: 1999, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
+- {year: 1999, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: ptj-photo-captions}
 - {year: 2006, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2015, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
 - {year: 2022, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}

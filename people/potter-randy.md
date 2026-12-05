@@ -8,11 +8,13 @@ honors:
 - {year: 2006, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2009, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1998, type: PTG Foundation, title: PTG Foundation President, position: ptg-foundation-president, when: 1998 to 1999, source: award-lines}
+- {year: 1998, type: PTG Foundation, title: PTG Foundation President, position: ptg-foundation-president, when: 1998 to 1999}
 links:
 - {link: worked for, to: randy-potter-school, as: Founder and director, source: westpac-2012}
 - {link: held, to: council-delegate, source: westpac-2012}
 - {link: held, to: chapter-officer, note: All capacities in his local chapter, source: westpac-2012}
+editor_notes:
+- 'Source missing for: PTG Foundation President (1998).'
 photos:
   portrait: {file: media/potter-randy/portrait.jpg, focus: [50, 35]}
   gallery:

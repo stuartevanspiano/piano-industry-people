@@ -5,10 +5,12 @@ initials: MI
 roles: [Concert Technician, Educator]
 country: USA
 honors:
-- {year: 2015, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award, source: award-lines}
+- {year: 2015, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award}
 - {year: 2026, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 links:
 - {link: worked for, to: louisiana-state-university, as: Piano technician, note: Eight years; also taught piano technology, source: westpac-2014}
+editor_notes:
+- 'Source missing for: PTG Foundation Award (2015).'
 photos:
   portrait: {file: media/igrec-mario/portrait.jpg, focus: [50, 35]}
   gallery:

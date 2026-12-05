@@ -5,7 +5,7 @@ initials: IS
 roles: [Educator, Technician]
 country: USA
 honors:
-- {year: 2008, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
+- {year: 2008, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: ptj-photo-captions}
 - {year: 2010, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2014, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 links:

@@ -5,7 +5,7 @@ initials: VM
 roles: [Educator, Technician]
 honors:
 - {year: 2006, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
-- {year: 2013, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award, source: award-lines}
+- {year: 2013, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award, source: ptj-photo-captions}
 links:
 - {link: studied at, to: empire-school-of-piano-tuning, when: '1973', source: scrc-2022}
 - {link: member of, to: ptg, when: from 1976, source: westpac-2011}

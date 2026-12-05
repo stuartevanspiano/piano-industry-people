@@ -5,7 +5,7 @@ initials: WB
 roles: [Author, Educator, Technician]
 country: USA
 honors:
-- {year: 2004, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: award-lines}
+- {year: 2004, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: ptj-photo-captions}
 - {year: 2021, type: Member of Note, title: Member of Note, award: member-of-note, source: scrc-2025}
 service:
 - {year: 1984, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 1984 to 1986, note: Confirmed Oct 1984, source: ptj-board-lists}

@@ -5,11 +5,11 @@ initials: GN
 roles: [Educator, Technician]
 honors:
 - {year: 1998, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
-- {year: 1998, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
+- {year: 1998, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: scrc-2004}
 - {year: 2001, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 2004, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 service:
-- {year: 2003, type: Institute Director, title: Institute Director, position: national-institute-director, source: award-lines}
+- {year: 2003, type: Institute Director, title: Institute Director, position: national-institute-director, source: ptj-photo-captions}
 - {type: Other, title: Texas State Association President, position: state-association-president, note: Three of seven years; also secretary and vice president, source: scrc-2004}
 links:
 - {link: member of, to: texas-state-association, source: scrc-2004}

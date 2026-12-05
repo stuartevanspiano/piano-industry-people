@@ -14,7 +14,7 @@ service:
 - {year: 1975, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1975 to 1977, source: ptj-board-lists}
 - {year: 1977, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1977 to 1979, source: ptj-board-lists}
 - {year: 1979, type: PTG President, title: 'PTG President, 1979 to 1981', position: ptg-president, when: 1979 to 1981, source: ptj-board-lists}
-- {type: Institute Director, title: Institute Director, position: national-institute-director, note: Convention Institute Director (PTJ March 1988), source: award-lines}
+- {type: Institute Director, title: Institute Director, position: national-institute-director, note: Convention Institute Director (PTJ March 1988)}
 links:
 - {link: member of, to: ptg, when: from 1968, source: ptj-1988-03}
 - {link: member of, to: cleveland-chapter, source: ptj-1982-05}
@@ -28,6 +28,7 @@ links:
 - {link: held, to: awards-committee, at: ptg, source: ptj-1988-03}
 editor_notes:
 - 'Board member of the National Piano Foundation (not recorded). Studied at Case Western Reserve University (no page). Obituary by Charles P. Huether (spelled "Heuther" in the byline).'
+- 'Source missing for: Institute Director.'
 photos:
   portrait: {file: media/russell-robert-sr/portrait.jpg, focus: [50, 35]}
 ---

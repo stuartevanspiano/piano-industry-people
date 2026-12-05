@@ -8,7 +8,7 @@ honors:
 - {year: 2011, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
 - {year: 2013, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
 - {year: 2014, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: award-lines}
-- {year: 2015, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award, source: award-lines}
+- {year: 2015, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award, source: ptj-photo-captions}
 - {year: 2016, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2025, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 links:

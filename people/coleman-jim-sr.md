@@ -10,7 +10,7 @@ honors:
 - {year: 1976, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 1991, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 1996, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
-- {year: 2005, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
+- {year: 2005, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: ptj-photo-captions}
 links:
 - {link: member of, to: phoenix-chapter, when: '1960', note: Helped form the chapter, source: westpac-2013}
 - {link: worked for, to: c-g-conn, source: namm-coleman-jim-sr}

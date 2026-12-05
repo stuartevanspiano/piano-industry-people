@@ -11,7 +11,6 @@ honors:
 service:
 - {year: 1958, type: PTG Board, title: Southwest Regional Vice President, position: ptg-regional-vice-president, org: southwest-region, when: 1958 to 1962, source: ptj-board-lists}
 - {year: 1962, type: Other, title: Technical Forum Editor, position: ptg-technical-editor, note: 'Named at Wichita, winter 1962', source: ptj-1969-03}
-- {type: PTG Board, title: Regional Vice President, position: ptg-regional-vice-president, note: Region and years not given, source: award-lines}
 links:
 - {link: studied at, to: polk-piano-tuning-school, note: 'Valparaiso, Ind.', source: ptj-1969-03}
 - {link: member of, to: houston-chapter, source: ptj-1969-03}

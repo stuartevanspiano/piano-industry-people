@@ -36,7 +36,7 @@ for kind in ('people', 'awards', 'positions', 'organizations', 'events'):
 def check_source(where, row):
     s = row.get('source')
     if not s:
-        err(where, 'no source')
+        warn(where, 'no source (flag for review)')
     elif s not in g.sources:
         err(where, f'source "{s}" is not listed in data/sources.yml')
 

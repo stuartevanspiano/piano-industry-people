@@ -6,7 +6,7 @@ roles: [Educator, Technician]
 country: USA
 honors:
 - {year: 1996, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
-- {year: 2006, type: Other, title: Technical Examiner of the Year, award: technical-examiner-of-the-year, source: award-lines}
+- {year: 2006, type: Other, title: Technical Examiner of the Year, award: technical-examiner-of-the-year, source: ptj-photo-captions}
 - {year: 2021, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
 links:
 - {link: member of, to: ptg, when: from 1979, source: westpac-2011}

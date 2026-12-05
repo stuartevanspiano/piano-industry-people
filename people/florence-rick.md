@@ -5,7 +5,7 @@ initials: RF
 roles: [Technician]
 country: USA
 service:
-- {year: 2006, type: Institute Director, title: Institute Director, position: national-institute-director, note: Rochester, source: award-lines}
+- {year: 2006, type: Institute Director, title: Institute Director, position: national-institute-director, note: Rochester, source: westpac-2012}
 links:
 - {link: member of, to: ptg, when: from 1986, source: westpac-2012}
 - {link: trained under, to: nimi-terry, note: Advanced training at Yamaha, source: westpac-2012}

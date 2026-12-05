@@ -7,7 +7,7 @@ died_on: {date: '1959-03-12', source: ptj-1959-04}
 roles: [Player Piano / Historic, Technician]
 country: USA
 service:
-- {type: Pre-PTG, title: NAPT National Treasurer, position: napt-national-treasurer, note: Until the NAPT–ASPT merger; also membership chairman, source: award-lines}
+- {type: Pre-PTG, title: NAPT National Treasurer, position: napt-national-treasurer, note: Until the NAPT–ASPT merger; also membership chairman, source: ptj-1959-04}
 links:
 - {link: member of, to: napt, when: from 1914, source: ptj-1959-04}
 - {link: member of, to: ptg, note: Cleveland; honorary life member, source: ptj-1959-04}

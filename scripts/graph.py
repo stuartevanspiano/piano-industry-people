@@ -107,7 +107,9 @@ class Graph:
                     out.append((l['link'], l['to'], l, 'out'))
                 elif l['to'] == pid:
                     out.append((l['link'], p['id'], l, 'in'))
-        return out
+        # a pair linked from both pages is shown once, using this page's own row
+        own = {(t, o) for t, o, _, d in out if d == 'out'}
+        return [x for x in out if x[3] == 'out' or (x[0], x[1]) not in own]
 
     def awards_named_after(self, pid):
         return [a for a in self.awards.values() if (a.get('named_after') or {}).get('person') == pid]

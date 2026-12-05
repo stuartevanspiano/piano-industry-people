@@ -5,7 +5,7 @@ initials: BH
 roles: [Author, Technician]
 country: USA
 honors:
-- {year: 2000, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
+- {year: 2000, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: ptj-photo-captions}
 - {year: 2005, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2022, type: Jack Greenfield, title: Jack Greenfield Award, award: jack-greenfield-award, source: award-lines}
 service:

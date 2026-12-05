@@ -11,7 +11,7 @@ honors:
 - {year: 1979, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 1990, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 - {year: 1997, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
-- {year: 2011, type: Other, title: Special Award for service to PTG's visually impaired members, award: visually-impaired-service-award, source: award-lines}
+- {year: 2011, type: Other, title: Special Award for service to PTG's visually impaired members, award: visually-impaired-service-award}
 service:
 - {year: 1958, type: PTG Board, title: Central Regional Vice President, position: ptg-regional-vice-president, org: central-region, when: 1958 to 1958, source: ptj-board-lists}
 - {year: 1982, type: Institute Director, title: Institute Director, position: national-institute-director, note: Directed five institutes from 1982 (years not given), source: ptj-2011-11}
@@ -27,6 +27,7 @@ links:
 - {link: held, to: awards-committee, at: ptg, note: Chairman, source: ptj-2014-03}
 editor_notes:
 - Read the Journal on tape for visually impaired members for about twenty years.
+- 'Source missing for: Special Award for service to PTG''s visually impaired members (2011).'
 photos:
   portrait: {file: media/mcklveen-ben/portrait.jpg, focus: [50, 35]}
   gallery:
