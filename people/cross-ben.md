@@ -4,6 +4,8 @@ sort: Cross, Ben
 initials: BC
 roles: [Concert Technician, Educator, Technician]
 country: USA
+service:
+- {year: 2026, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: from November 2026, note: Took over from Daniel Haubert, source: editor-2026-12-05}
 links:
 - {link: worked for, to: faust-harrison-pianos, as: Concert technician, source: mrco-2026}
 - {link: studied at, to: north-bennet-street-school, source: mrco-2026}

@@ -5,11 +5,12 @@ initials: AB
 roles: [Technician]
 country: USA
 service:
-- {year: 2025, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 2025 to 2026, source: ptj-board-lists}
+- {year: 2025, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 2025 to 2027, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, source: ptj-2018-10}
 editor_notes:
 - 'Runs a tuning and service business in Chicago (not named). DePaul University (oboe performance) is a general school: no link.'
+- 'Board row runs to 2027: the board lists end at 2026; the 2026–27 board photo caption (PTJ group photos) shows the same seat.'
 photos:
   portrait: {file: media/byrley-anika/portrait.jpg, focus: [50, 35]}
   gallery:
