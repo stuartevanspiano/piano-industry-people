@@ -6,7 +6,7 @@ born: 1917
 died: 2012
 roles: []
 service:
-- {year: 1996, type: PTG Foundation, title: PTG Foundation Director, position: ptg-foundation, when: '1996–1998, 2000–2004', source: ptj-2013-03}
+- {year: 1996, type: PTG Foundation, title: PTG Foundation Board Member, position: ptg-foundation, when: '1996–1998, 2000–2004', source: ptj-2013-03}
 links:
 - {link: worked with, to: monroe-paul, note: Her husband, source: ptj-2013-03}
 photos:

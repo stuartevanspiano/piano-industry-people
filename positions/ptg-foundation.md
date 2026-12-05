@@ -7,14 +7,13 @@ part_of: ptg
 other_names:
 - PTG Foundation President
 - PTG Foundation Director
+- PTG Foundation Board Member
 - PTGF Board
 roles:
 - PTG Foundation President
 - PTG Foundation Vice President
 - PTG Foundation Secretary-Treasurer
-- PTG Foundation Director
-- PTG Foundation Board
-- PTG Foundation Director Emeritus
+- PTG Foundation Board Member
 photos:
   gallery:
   - {caption: 'Introducing the PTG Foundation Board of Directors for 2026–27: Gina Bonfietti, RPT, President; Kate Therrien, RPT, Vice President; John Granholm, RPT, Secretary-Treasurer; Jeannie Grassi, RPT; Nathan Mills, RPT; Robin Whitehouse; Sarah Dressel, RPT', file: media/ptg-foundation/foundation-2026.jpg, label: '2026–2027', source: ptj-group-photos, year: 2026}
@@ -25,4 +24,4 @@ photos:
   - {caption: 'PTGF Board Members: (left to right): Ernie Preuitt, Roger Weisensteiner, Fred Raudenbush, Jim Birch, Jack Wyatt, Nolan Zeringue, Marshall Hawkins, Fred Tremper, Paul Monachino', file: media/ptg-foundation/foundation-1999.jpg, label: '1999–2000', source: ptj-group-photos, year: 1999}
 ---
 
-The PTG Foundation's officers, directors and emeritus directors, grouped by the title printed in the Journal.
+The PTG Foundation's officers and board members, grouped by title.

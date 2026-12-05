@@ -9,8 +9,7 @@ country: USA
 honors:
 - {year: 2009, type: PTG Foundation, title: PTG Foundation Lifetime Achievement Award, award: ptg-foundation-lifetime-achievement-award, source: ptj-photo-captions}
 service:
-- {year: 1999, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 1999–2000, note: 'Printed "PTGF Board Members" in the 1999–2000 photo; Fred', source: ptj-group-photos}
-- {year: 2014, type: PTG Foundation, title: PTG Foundation Director Emeritus, position: ptg-foundation, when: 2014–2015, note: Listed as Emeritus; Marilyn, source: ptj-2014-09}
+- {year: 1999, type: PTG Foundation, title: PTG Foundation Board Member, position: ptg-foundation, when: 1999–2000, note: 'Printed "PTGF Board Members" in the 1999–2000 photo; Fred', source: ptj-group-photos}
 - {year: 1999, type: PTG Auxiliary, title: PTG Auxiliary Treasurer, position: ptg-auxiliary-board, when: '1999–2000, 2004', note: 'Marilyn; printed on the 1999–2000 and 2004 Auxiliary boards', source: ptj-group-photos}
 links:
 - {link: member of, to: southeastern-pa-chapter, note: An original member, source: ptj-2022-12}

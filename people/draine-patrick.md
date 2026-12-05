@@ -10,7 +10,7 @@ honors:
 service:
 - {year: 2001, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 2001–2003, source: ptj-board-lists}
 - {year: 2012, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 2012–2015, source: ptj-board-lists}
-- {year: 2016, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 2016–2017, note: In the 2016–2017 board photo, source: ptj-group-photos}
+- {year: 2016, type: PTG Foundation, title: PTG Foundation Board Member, position: ptg-foundation, when: 2016–2017, note: In the 2016–2017 board photo, source: ptj-group-photos}
 links:
 - {link: worked for, to: draine-piano-services, as: Founder, note: Greater Boston area, source: namm-draine-patrick}
 - {link: member of, to: ptg, note: Joined the local chapter in the late 1970s, source: namm-draine-patrick}

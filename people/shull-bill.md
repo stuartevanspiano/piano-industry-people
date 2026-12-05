@@ -5,7 +5,7 @@ initials: BS
 roles: []
 service:
 - {year: 2007, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 2007–2009, source: ptj-board-lists}
-- {year: 2014, type: PTG Foundation, title: PTG Foundation Director, position: ptg-foundation, when: 2014–2015, source: ptj-2014-09}
+- {year: 2014, type: PTG Foundation, title: PTG Foundation Board Member, position: ptg-foundation, when: 2014–2015, source: ptj-2014-09}
 editor_notes:
 - 'No bio, awards or roles in Notion.'
 photos:

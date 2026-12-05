@@ -9,9 +9,8 @@ roles: [Manufacturer]
 honors:
 - {year: 2004, type: Other, title: 'Lifetime Achievement Award (Mason & Hamlin)', source: ptj-2004-02}
 service:
-- {type: PTG Foundation, title: PTG Foundation Director, position: ptg-foundation, note: No years given, source: ptj-2016-10}
-- {year: 1999, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 1999–2000, note: 'Printed "PTGF Board Members" in the 1999–2000 photo', source: ptj-group-photos}
-- {year: 2014, type: PTG Foundation, title: PTG Foundation Director Emeritus, position: ptg-foundation, when: 2014–2015, note: Listed as Emeritus, source: ptj-2014-09}
+- {type: PTG Foundation, title: PTG Foundation Board Member, position: ptg-foundation, note: No years given, source: ptj-2016-10}
+- {year: 1999, type: PTG Foundation, title: PTG Foundation Board Member, position: ptg-foundation, when: 1999–2000, note: 'Printed "PTGF Board Members" in the 1999–2000 photo', source: ptj-group-photos}
 links:
 - {link: worked for, to: mason-hamlin, as: Quality Control Consultant, note: 56 years by 2004; started right after World War II (1946 per NAMM 2013), source: ptj-2004-02}
 - {link: member of, to: ptg, source: ptj-2016-10}
