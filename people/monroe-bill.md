@@ -3,6 +3,10 @@ name: William R. “Bill” Monroe
 sort: Monroe, William R. “Bill”
 initials: BM
 roles: [Technician]
+service:
+- {year: 2018, type: Other, title: 'PTJ Contributing Editor, 2018 to 2019', position: ptj-editorial, when: 2018 to 2019, note: Printed as Journal Contributing Editor, source: ptj-staff-lists}
+- {year: 2019, type: Other, title: 'PTJ Editorial Staff, 2019 to 2022', position: ptj-editorial, when: 2019 to 2022, source: ptj-staff-lists}
+- {year: 2022, type: Other, title: PTJ Technical Consultant, position: ptj-editorial, when: from 2022, source: ptj-staff-lists}
 links:
 - {link: studied at, to: yamaha, note: Little Red School House, source: ptj-2023-09}
 - {link: studied at, to: steinway, note: 'Steinway & Sons Technical Academy', source: ptj-2023-09}

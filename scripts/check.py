@@ -88,6 +88,8 @@ for p in g.people.values():
                     err(where, 'PTG honors need an award file (only non-PTG awards of type Other go without one)')
             elif row.get(ref) not in getattr(g, folder):
                 err(where, f'{ref} "{row.get(ref)}" has no file in {folder}/')
+            if key == 'service' and g.row_role(row) and g.row_role(row) not in g.positions[row['position']]['roles']:
+                err(where, f'role "{g.row_role(row)}" is not in the roles list of positions/{row["position"]}.md')
             if 'year' in row and not year_ok(row['year']):
                 err(where, 'year must be a four-digit year (leave it out if unknown)')
             for k in ('org', 'at'):

@@ -13,7 +13,8 @@ honors:
 service:
 - {year: 1963, type: PTG Board, title: West Coastal Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1963 to 1964, source: ptj-board-lists}
 - {year: 1964, approx: true, type: Other, title: PTG Executive Secretary, position: executive-secretary, note: Chosen under President Chuck Burbach, source: ptj-1991-03}
-- {year: 1964, approx: true, type: Other, title: PTJ Editor, position: ptj-editor, note: Came with the Executive Secretary job, source: ptj-1991-03}
+- {year: 1965, type: Other, title: 'PTJ Managing Editor, 1965 to 1972', position: ptj-editorial, when: 1965 to 1972, source: ptj-staff-lists}
+- {year: 1973, type: Other, title: 'PTJ Editor, 1973 to 1977', position: ptj-editorial, when: 1973 to 1977, source: ptj-staff-lists}
 links:
 - {link: worked for, to: burton-piano-shop, as: Co-founder, note: With his brother Bob; Jack Caskey joined in 1951, source: ptj-1991-03}
 - {link: worked with, to: burton-robert, note: Brother; Burton Piano Shop, source: ptj-1991-03}
@@ -23,6 +24,7 @@ editor_notes:
 - 'Organized one of the first independent chapter seminars, the Seattle Chapter Seminar (later the Northwest Conference); no year.'
 - 'Brother "Bob": the eulogy names Bob as his rebuilding partner, and Robert A. Burton''s 1987 obituary lists a brother James Burton of Cle Elum, WA. Linked as brothers; please confirm they are the same people.'
 - 'Not linked to the Seattle Chapter: the eulogy only says he organized its seminar.'
+- 'Editor title: his March 1991 PTJ bio says the editorship came with the Executive Secretary job (about 1964); the staff list prints him as Managing Editor 1965 to 1972 and Editor 1973 to 1977.'
 photos:
   portrait: {file: media/burton-james/portrait.jpg, focus: [50, 35]}
 ---

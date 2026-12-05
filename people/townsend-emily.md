@@ -6,6 +6,8 @@ roles: []
 honors:
 - {year: 2021, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2026, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: award-lines}
+service:
+- {year: 2008, type: Other, title: PTJ Contributing Editor, position: ptj-editorial, source: ptj-staff-lists}
 editor_notes:
 - 'No bio or roles in Notion: kept for the award line.'
 photos:

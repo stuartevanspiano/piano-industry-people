@@ -4,6 +4,11 @@ sort: Grassi, Jeannie
 initials: JG
 roles: [Technician]
 country: USA
+service:
+- {year: 1998, type: Other, title: PTJ Editorial Assistant, position: ptj-editorial, source: ptj-staff-lists}
+- {year: 1999, type: Other, title: 'PTJ Assistant Editor, 1999 to 2001', position: ptj-editorial, when: 1999 to 2001, source: ptj-staff-lists}
+- {year: 2001, type: Other, title: 'PTJ Associate Editor, 2001 to 2004', position: ptj-editorial, when: 2001 to 2004, source: ptj-staff-lists}
+- {year: 2004, type: Other, title: 'PTJ Assistant Editor, 2004 to 2006', position: ptj-editorial, when: 2004 to 2006, source: ptj-staff-lists}
 editor_notes:
 - No bio in Notion.
 photos:

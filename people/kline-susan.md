@@ -7,6 +7,8 @@ died: 2025
 died_on: {date: '2025-02-08', source: ptj-2025-05}
 roles: [Author, Technician]
 country: USA
+service:
+- {year: 1998, type: Other, title: 'PTJ Feature Writer, 1998 to 1999', position: ptj-editorial, when: 1998 to 1999, source: ptj-staff-lists}
 links:
 - {link: trained under, to: sambell-ted, note: Two-year course in piano tuning and repair, source: ptj-2025-05}
 - {link: member of, to: eugene-chapter, source: ptj-2025-05}

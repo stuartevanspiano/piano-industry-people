@@ -4,6 +4,10 @@ sort: Smith, Mary Cushing
 initials: MS
 roles: [Technician]
 country: USA
+service:
+- {year: 2004, type: Other, title: 'PTJ Contributing Editor, 2004 to 2005', position: ptj-editorial, when: 2004 to 2005, source: ptj-staff-lists}
+- {year: 2005, type: Other, title: 'PTJ Assistant Editor, 2005 to 2006', position: ptj-editorial, when: 2005 to 2006, source: ptj-staff-lists}
+- {year: 2006, type: Other, title: 'PTJ Editor, 2006 to 2007', position: ptj-editorial, when: 2006 to 2007, source: ptj-staff-lists}
 links:
 - {link: worked for, to: hubbard-harpsichords, note: 'Two years; Waltham, MA', source: scrc-2004}
 - {link: worked for, to: falcone-piano-company, note: Apprenticed during development of the Falcone grand, source: scrc-2004}

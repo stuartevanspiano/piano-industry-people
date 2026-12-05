@@ -4,6 +4,7 @@
     g = load()
     g.people['cunningham'], g.awards['golden-hammer'], g.recipients('golden-hammer') ...
 """
+import re
 import yaml
 from pirlib import ROOT, split_front_matter, parse_body
 
@@ -21,7 +22,7 @@ WORK_ROLES = ['Technician', 'Educator', 'Author', 'Manufacturer', 'Sales / Execu
 HONOR_GROUPS = ['Golden Hammer', 'Hall of Fame', 'Member of Note', 'Examiner of the Year', 'Presidential Citation',
                 'Jack Greenfield', 'PTG Foundation award', 'Other honors']
 SERVICE_GROUPS = ['PTG President', 'PTG Vice President', 'PTG Regional Vice President', 'National Institute Director',
-                  'PTG Secretary-Treasurer', 'PTG Technical Editor', 'Chapter office', 'PTG Foundation', 'PTG Auxiliary', 'Pre-PTG', 'Other service']
+                  'PTG Secretary-Treasurer', 'PTJ Editorial', 'Chapter office', 'PTG Foundation', 'PTG Auxiliary', 'Pre-PTG', 'Other service']
 
 
 class Entry(dict):
@@ -116,6 +117,18 @@ class Graph:
 
     def child_orgs(self, org_id):
         return [o for o in self.organizations.values() if o.get('part_of') == org_id]
+
+    # --- roles inside a grouped position (PTJ Editorial, Stuart 12/5) ------------
+    def row_role(self, row):
+        """The specific role a service row holds when its position lists `roles`; else None."""
+        pos = self.positions.get(row.get('position') or '', {})
+        if not pos.get('roles'):
+            return None
+        return row.get('role') or re.sub(r', (\d{4}|from \d{4}).*$', '', str(row.get('title', '')))
+
+    def row_label(self, row):
+        """What a service row is called: its role in a grouped position, else the position's name."""
+        return self.row_role(row) or self.positions[row['position']]['name']
 
     # --- grouping for the "What they did" filter -------------------------------
     def honor_group(self, row):

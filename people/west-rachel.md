@@ -3,6 +3,8 @@ name: Rachel West
 sort: West, Rachel
 initials: RW
 roles: [Author]
+service:
+- {year: 2015, type: Other, title: 'PTJ Contributing Editor, 2015 to 2016', position: ptj-editorial, when: 2015 to 2016, source: ptj-staff-lists}
 editor_notes:
 - No bio or awards in Notion.
 photos:
