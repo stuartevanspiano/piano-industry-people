@@ -17,7 +17,6 @@ links:
 - {link: trained under, to: sloane-kenneth, source: scrc-2025}
 editor_notes:
 - 'Also studied with John Cavanaugh, Robert Murphy, Jessica Masse, Kent Webb, Dan Harteau, Thomas Malone, Justin Holcombe and Kathie Stewart.'
-- 'Board row runs to 2027: the board lists end at 2026; the 2026–27 board photo caption (PTJ group photos) shows the same seat.'
 photos:
   portrait: {file: media/sturch-corbin/portrait.jpg, focus: [50, 35]}
   gallery:

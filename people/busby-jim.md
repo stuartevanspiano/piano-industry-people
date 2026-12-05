@@ -14,7 +14,6 @@ links:
 - {link: worked for, to: snow-college, as: Piano technician, note: 'Ephraim, Utah', source: westpac-2012}
 editor_notes:
 - 'Has his own rebuilding shop (not named).'
-- 'Board row runs to 2027: the board lists end at 2026; the 2026–27 board photo caption (PTJ group photos) shows the same seat.'
 photos:
   portrait: {file: media/busby-jim/portrait.jpg, focus: [50, 35]}
   gallery:

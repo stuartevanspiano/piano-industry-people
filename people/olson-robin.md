@@ -13,8 +13,6 @@ links:
 - {link: worked with, to: eaton-wendell, note: '"Wendel Eaton", consultant at Jordan Kitts', source: serc-2027}
 - {link: held, to: chapter-president, note: Several times, source: serc-2027}
 - {link: held, to: assistant-institute-director, when: '2019', note: Printed Assistant, source: ptj-group-photos}
-editor_notes:
-- 'Board row runs to 2027: the board lists end at 2026; the 2026–27 board photo caption (PTJ group photos) shows the same seat.'
 photos:
   portrait: {file: media/olson-robin/portrait.jpg, focus: [50, 35]}
 ---

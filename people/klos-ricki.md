@@ -17,8 +17,6 @@ links:
 - {link: held, to: chapter-president, at: fort-worth-chapter, note: President in 2014, source: scrc-2014}
 - {link: held, to: council-delegate, note: For three different chapters, source: scrc-2014}
 - {link: held, to: chapter-officer, note: All chapter offices, source: scrc-2014}
-editor_notes:
-- 'Board row runs to 2027: the board lists end at 2026; the 2026–27 board photo caption (PTJ group photos) shows the same seat.'
 photos:
   portrait: {file: media/klos-ricki/portrait.jpg, focus: [50, 35]}
   gallery:

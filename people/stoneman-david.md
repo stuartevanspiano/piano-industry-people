@@ -19,8 +19,6 @@ links:
 - {link: worked with, to: edwards-laroy, note: Taught at his first regional convention, source: ptj-2025-10}
 - {link: studied at, to: university-of-southern-california, note: Master's in vocal performance, source: ptj-2025-10}
 - {link: worked with, to: andersen-david, note: Presented at his first chapter meeting, source: ptj-2025-10}
-editor_notes:
-- 'Board row runs to 2027: the board lists end at 2026; the 2026–27 board photo caption (PTJ group photos) shows the same seat.'
 photos:
   portrait: {file: media/stoneman-david/portrait.jpg, focus: [50, 35]}
   gallery:

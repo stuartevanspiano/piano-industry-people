@@ -10,7 +10,6 @@ links:
 - {link: member of, to: ptg, source: ptj-2018-10}
 editor_notes:
 - 'Runs a tuning and service business in Chicago (not named). DePaul University (oboe performance) is a general school: no link.'
-- 'Board row runs to 2027: the board lists end at 2026; the 2026–27 board photo caption (PTJ group photos) shows the same seat.'
 photos:
   portrait: {file: media/byrley-anika/portrait.jpg, focus: [50, 35]}
   gallery:
