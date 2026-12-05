@@ -5,7 +5,7 @@ initials: AO
 roles: [Technician]
 service:
 - {type: Pre-PTG, title: NAPT President, position: napt-president, note: Past president, source: notion-overdorff-anson}
-- {year: 1944, type: Pre-PTG, title: Editor of The Tuners' Journal, position: tuners-journal-editor, when: 1944 to 1948, source: notion-overdorff-anson}
+- {year: 1944, type: Pre-PTG, title: Editor of The Tuners' Journal, position: tuners-journal-editor, when: 1944–1948, source: notion-overdorff-anson}
 links:
 - {link: member of, to: napt, source: notion-overdorff-anson}
 editor_notes:

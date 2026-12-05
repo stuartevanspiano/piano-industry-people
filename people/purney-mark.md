@@ -6,7 +6,7 @@ roles: []
 honors:
 - {year: 2023, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
-- {year: 2015, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 2015 to 2019, source: ptj-board-lists}
+- {year: 2015, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 2015–2019, source: ptj-board-lists}
 editor_notes:
 - 'No bio or roles in Notion: kept for the award line.'
 photos:

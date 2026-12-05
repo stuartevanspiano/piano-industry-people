@@ -7,7 +7,7 @@ country: USA
 links:
 - {link: member of, to: ptg, when: from 1976, source: scrc-2016}
 - {link: worked for, to: baldwin, as: Plant Manager, when: from 1988, note: 'Quality control at Prattwin (Juarez), then the Conway, AR grand plant from 1989', source: scrc-2016}
-- {link: worked for, to: mason-hamlin, as: Director of Engineering, when: 2000 to 2012, note: 'Also plant manager, Haverhill, MA', source: scrc-2016}
+- {link: worked for, to: mason-hamlin, as: Director of Engineering, when: 2000–2012, note: 'Also plant manager, Haverhill, MA', source: scrc-2016}
 - {link: member of, to: central-oklahoma-chapter, source: scrc-2016}
 - {link: held, to: chapter-secretary, at: central-oklahoma-chapter, note: In 2016, source: scrc-2016}
 photos:

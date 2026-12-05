@@ -13,8 +13,8 @@ honors:
 - {type: Other, title: Community Organization of Handicapped Volunteers Award, note: No year given, source: ptj-2024-04}
 - {type: Other, title: Bill Young Award, note: Piano Hospital alumni; no year given, source: ptj-2024-04}
 links:
-- {link: studied at, to: emil-fries-piano-hospital, when: 1949 to 1950, note: First graduating class, source: ptj-2024-04}
-- {link: worked for, to: emil-fries-piano-hospital, as: Manager and instructor, when: 1962 to 2001, source: ptj-2024-04}
+- {link: studied at, to: emil-fries-piano-hospital, when: 1949–1950, note: First graduating class, source: ptj-2024-04}
+- {link: worked for, to: emil-fries-piano-hospital, as: Manager and instructor, when: 1962–2001, source: ptj-2024-04}
 - {link: trained under, to: fries-emil, source: ptj-2024-04}
 - {link: member of, to: ptg, when: from 1961, source: ptj-2024-04}
 - {link: member of, to: portland-or-chapter, source: ptj-2024-04}

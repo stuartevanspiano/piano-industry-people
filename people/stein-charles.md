@@ -12,7 +12,7 @@ honors:
 - {year: 1957, type: Other, title: Man of the Year, award: man-of-the-year, note: In Philadelphia (PTJ May 1968), source: award-lines}
 links:
 - {link: worked for, to: kimball, note: As a teenager, source: ptj-1965-08}
-- {link: worked for, to: charles-frederick-stein-piano-company, as: Founder, when: 1922 to 1944, source: ptj-1968-05}
+- {link: worked for, to: charles-frederick-stein-piano-company, as: Founder, when: 1922–1944, source: ptj-1968-05}
 - {link: worked for, to: pratt-read-company, as: Consultant and vice president, when: from 1944, source: ptj-1968-05}
 - {link: member of, to: aspt, note: Charter member, source: ptj-1968-05}
 - {link: member of, to: chicago-chapter, source: ptj-1968-05}

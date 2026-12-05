@@ -9,9 +9,9 @@ honors:
 - {year: 1973, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 - {year: 1976, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1958, type: Other, title: 'PTG Executive Secretary, 1958 to 1964', position: ptg-staff, when: 1958 to 1964, source: ptj-staff-lists}
-- {year: 1965, type: Other, title: 'PTG Chapter Programming Department, 1965 to 1966', position: ptg-staff, when: 1965 to 1966, note: Houston, source: ptj-staff-lists}
-- {year: 1967, type: Other, title: 'PTG Chapter Program Department Project Administrator, 1967 to 1970', position: ptg-staff, when: 1967 to 1970, note: Houston, source: ptj-staff-lists}
+- {year: 1958, type: Other, title: 'PTG Executive Secretary, 1958–1964', position: ptg-staff, when: 1958–1964, source: ptj-staff-lists}
+- {year: 1965, type: Other, title: 'PTG Chapter Programming Department, 1965–1966', position: ptg-staff, when: 1965–1966, note: Houston, source: ptj-staff-lists}
+- {year: 1967, type: Other, title: 'PTG Chapter Program Department Project Administrator, 1967–1970', position: ptg-staff, when: 1967–1970, note: Houston, source: ptj-staff-lists}
 links:
 - {link: worked with, to: pollard-ruth, note: His wife, source: ptj-1993-12}
 editor_notes:

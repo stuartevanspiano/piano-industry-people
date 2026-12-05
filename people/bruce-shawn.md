@@ -6,8 +6,8 @@ roles: []
 service:
 - {year: 2002, type: Other, title: 'PTG Advertising/Promotions & Electronic Services Coordinator', position: ptg-staff, source: ptj-staff-lists}
 - {year: 2002, type: Other, title: PTG Advertising/Promotions Director, position: ptg-staff, source: ptj-staff-lists}
-- {year: 2002, type: Other, title: 'PTG Advertising/Promotions Manager, 2002 to 2003', position: ptg-staff, when: 2002 to 2003, source: ptj-staff-lists}
-- {year: 2003, type: Other, title: 'PTG Marketing Manager, 2003 to 2019', position: ptg-staff, when: 2003 to 2019, source: ptj-staff-lists}
+- {year: 2002, type: Other, title: 'PTG Advertising/Promotions Manager, 2002–2003', position: ptg-staff, when: 2002–2003, source: ptj-staff-lists}
+- {year: 2003, type: Other, title: 'PTG Marketing Manager, 2003–2019', position: ptg-staff, when: 2003–2019, source: ptj-staff-lists}
 - {year: 2020, type: Other, title: PTG Marketing, position: ptg-staff, when: from 2020, source: ptj-staff-lists}
 - {year: 2023, type: Other, title: PTG Sales and Marketing, position: ptg-staff, when: '2023', source: ptj-group-photos}
 links:

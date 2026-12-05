@@ -5,9 +5,9 @@ initials: CS
 roles: [Educator, Technician]
 country: USA
 service:
-- {year: 2007, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 2007 to 2009, source: ptj-board-lists, note: Two years; the award line has no year}
-- {year: 2009, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 2009 to 2011, source: ptj-board-lists, note: Second term current in 2010}
-- {year: 2011, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2011 to 2012, source: ptj-board-lists}
+- {year: 2007, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 2007–2009, source: ptj-board-lists, note: Two years; the award line has no year}
+- {year: 2009, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 2009–2011, source: ptj-board-lists, note: Second term current in 2010}
+- {year: 2011, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2011–2012, source: ptj-board-lists}
 links:
 - {link: worked for, to: c-solliday-piano-service, as: Owner, note: 'Lehigh Valley, PA; over 35 years', source: scrc-2010}
 - {link: studied at, to: steinway, note: Factory training, source: scrc-2010}

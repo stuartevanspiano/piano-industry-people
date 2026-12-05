@@ -19,7 +19,7 @@ links:
 - {link: worked with, to: busby-jim, note: Taught voicing classes together, source: scrc-2022}
 editor_notes:
 - 'Also trained under Willard Sims, Brian DeTar, Eric Schandall and Terri Otake, and apprenticed with Lynn Hanson (1974).'
-- 'The bios differ on dates: Kawai training 2004 (WESTPAC 2011) or 2010 (SCRC 2022); Steinway 1992 or 1993 to 2002.'
+- 'The bios differ on dates: Kawai training 2004 (WESTPAC 2011) or 2010 (SCRC 2022); Steinway 1992 or 1993–2002.'
 - 'Region not in Notion: no country.'
 photos:
   portrait: {file: media/mrykalo-vince/portrait.jpg, focus: [50, 35]}

@@ -11,11 +11,11 @@ honors:
 - {year: 2006, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award, note: 'Her My.ptg list calls it "Special Service Award, PTGF"', source: myptg-olsen-laura}
 - {year: 2011, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1994, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1994 to 1996, source: myptg-olsen-laura}
+- {year: 1994, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1994–1996, source: myptg-olsen-laura}
 - {year: 2001, type: Institute Director, title: Institute Director, position: national-institute-director, source: myptg-olsen-laura}
 - {year: 2004, type: PTG Foundation, title: PTG Foundation President, position: ptg-foundation, source: ptj-photo-captions}
 - {year: 1995, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: from 1995, note: 'President, vice president or director most years', source: myptg-olsen-laura}
-- {year: 2014, type: PTG Foundation, title: PTG Foundation Vice President, position: ptg-foundation, when: 2014 to 2015, source: ptj-2014-09}
+- {year: 2014, type: PTG Foundation, title: PTG Foundation Vice President, position: ptg-foundation, when: 2014–2015, source: ptj-2014-09}
 links:
 - {link: worked for, to: a-joyful-sound, as: Owner, when: from 1985, source: myptg-olsen-laura}
 - {link: taught at, to: chicago-school-for-piano-technology, source: myptg-olsen-laura}

@@ -5,9 +5,9 @@ initials: DB
 roles: [Concert Technician, Educator, Technician]
 country: USA
 links:
-- {link: worked for, to: ut-austin-school-of-music, when: 1996 to 2006, as: Piano technician staff, source: scrc-2016}
+- {link: worked for, to: ut-austin-school-of-music, when: 1996–2006, as: Piano technician staff, source: scrc-2016}
 - {link: worked for, to: steinway, as: Concert and artist technician, note: In Austin, source: scrc-2016}
-- {link: worked for, to: arizona-state-university, when: 2006 to 2010, as: Piano technician staff, source: scrc-2016}
+- {link: worked for, to: arizona-state-university, when: 2006–2010, as: Piano technician staff, source: scrc-2016}
 - {link: worked for, to: southern-methodist-university, as: Head piano technician, note: Current (as of 2016), source: scrc-2016}
 - {link: studied at, to: steinway, note: New York, source: scrc-2016}
 - {link: studied at, to: yamaha, note: Yamaha USA, Los Angeles, source: scrc-2016}

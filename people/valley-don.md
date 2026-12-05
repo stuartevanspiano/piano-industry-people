@@ -5,7 +5,7 @@ initials: DV
 roles: [Technician]
 country: USA
 service:
-- {year: 1989, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1989 to 1992, source: ptj-board-lists, note: Elected July 1989}
+- {year: 1989, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1989–1992, source: ptj-board-lists, note: Elected July 1989}
 links:
 - {link: studied at, to: oberlin-conservatory, note: Advanced graduate work at Oberlin College, source: ptj-1990-01}
 editor_notes:

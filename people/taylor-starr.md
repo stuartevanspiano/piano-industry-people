@@ -8,10 +8,10 @@ links:
 - {link: member of, to: ptg, when: from 1988, source: westpac-2011}
 - {link: member of, to: southwest-florida-chapter, note: 'Chapter #337', source: serc-2027}
 - {link: held, to: chapter-president, at: southwest-florida-chapter, note: Current in 2027; has held all chapter offices, source: serc-2027}
-- {link: worked with, to: negron-ray, note: 'Taught together, 2008 to 2018', source: serc-2027}
+- {link: worked with, to: negron-ray, note: 'Taught together, 2008–2018', source: serc-2027}
 - {link: studied at, to: steinway, note: Classes in New York, source: serc-2027}
 editor_notes:
-- 'Studied aural tuning with Andrew Snowden, 1985 to 1987 (no page).'
+- 'Studied aural tuning with Andrew Snowden, 1985–1987 (no page).'
 - 'The bios differ on when he joined PTG: 1988 (WESTPAC 2011, SERC 2027) or 1987 (PTJ March 2022).'
 photos:
   portrait: {file: media/taylor-starr/portrait.jpg, focus: [50, 35]}

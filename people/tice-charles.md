@@ -8,7 +8,7 @@ country: USA
 links:
 - {link: worked for, to: pearson-piano-company, note: Indianapolis, source: ptj-1973-09}
 - {link: worked for, to: aeolian-american, note: Aeolian Company of St. Louis, source: ptj-1973-09}
-- {link: worked for, to: st-louis-symphony-orchestra, as: Concert tuner, when: 1939 to 1964, source: ptj-1973-09}
+- {link: worked for, to: st-louis-symphony-orchestra, as: Concert tuner, when: 1939–1964, source: ptj-1973-09}
 editor_notes:
 - Died March 31 (PTJ September 1973); Notion gives 1973.
 ---

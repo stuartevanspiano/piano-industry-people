@@ -5,10 +5,10 @@ initials: RB
 roles: [Technician]
 country: USA
 service:
-- {year: 1990, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1990 to 1993, source: ptj-board-lists, note: 'Elected in Dallas, summer 1990; award line 1991'}
-- {year: 1999, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 1999 to 2000, source: ptj-board-lists}
-- {year: 2000, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2000 to 2001, source: ptj-board-lists}
-- {year: 2004, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 2004 to 2013, source: ptj-board-lists}
+- {year: 1990, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1990–1993, source: ptj-board-lists, note: 'Elected in Dallas, summer 1990; award line 1991'}
+- {year: 1999, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 1999–2000, source: ptj-board-lists}
+- {year: 2000, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2000–2001, source: ptj-board-lists}
+- {year: 2004, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 2004–2013, source: ptj-board-lists}
 honors:
 - {year: 1999, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 links:
@@ -19,7 +19,7 @@ links:
 timeline:
 - {year: 1976, text: Begins tuning full-time, source: ptj-1991-03}
 editor_notes:
-- 'CERVP: PTJ March 1991 says he was elected in Dallas "last summer" (1990); the award line says 1991. Both kept as one term, 1990 to 1991 (Sean 11/28: RVP terms run more than one year).'
+- 'CERVP: PTJ March 1991 says he was elected in Dallas "last summer" (1990); the award line says 1991. Both kept as one term, 1990–1991 (Sean 11/28: RVP terms run more than one year).'
 - 'Chapter president: the article mentions "his last chapter president''s message"; chapter not named, recorded at Detroit-Windsor, his chapter.'
 - 'Learned by rebuilding uprights with a teacher in Detroit (not named) for a year and a half. Teaching certificate from the Detroit Institute of Musical Art (music school): no link.'
 - 'He went to the 1990 Dallas convention "with intentions of working as a CTE": not recorded as a CTE, since it does not say he held the role.'

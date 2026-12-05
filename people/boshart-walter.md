@@ -7,7 +7,7 @@ died_on: {date: '2009-02-27', source: ptj-2009-06}
 roles: [Technician]
 country: USA
 service:
-- {year: 1962, type: PTG Board, title: Central Regional Vice President, position: ptg-regional-vice-president, org: central-region, when: 1962 to 1966, source: ptj-board-lists}
+- {year: 1962, type: PTG Board, title: Central Regional Vice President, position: ptg-regional-vice-president, org: central-region, when: 1962–1966, source: ptj-board-lists}
 links:
 - {link: member of, to: aspt, source: ptj-2009-06}
 - {link: member of, to: indiana-chapter, note: Helped organize the original Indiana Chapter of ASPT, source: ptj-2009-06}

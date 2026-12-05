@@ -13,7 +13,7 @@ links:
 - {link: worked for, to: san-francisco-state-university, as: Piano technician, note: Six years in 2011, source: westpac-2011}
 - {link: worked for, to: mason-hamlin, note: 'Regulating and voicing new grands, Haverhill', source: westpac-2011}
 - {link: member of, to: boston-chapter, note: Set up its technical testing program in 1989, source: westpac-2011}
-- {link: held, to: technical-examiner, at: ptg, when: 2004 to 2009, note: Directed the Technical Exam program, source: westpac-2011}
+- {link: held, to: technical-examiner, at: ptg, when: 2004–2009, note: Directed the Technical Exam program, source: westpac-2011}
 - {link: member of, to: ptg, note: RPT, source: westpac-2011}
 editor_notes:
 - Primary Boston-area Steinway concert technician for the Steinway dealership (not named).

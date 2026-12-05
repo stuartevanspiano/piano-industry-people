@@ -12,10 +12,10 @@ honors:
 - {year: 1972, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 - {year: 1977, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1958, type: PTG Board, title: PTG Recording Secretary, position: ptg-recording-secretary, when: 1958 to 1961, source: ptj-board-lists}
-- {year: 1961, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1961 to 1963, source: ptj-board-lists}
-- {year: 1965, type: PTG President, title: 'PTG President, 1965 to 1967', position: ptg-president, when: 1965 to 1967, source: ptj-board-lists}
-- {year: 1967, type: PTG Board, title: PTG Director (Officer Seat), position: ptg-director-seat, when: 1967 to 1968, source: ptj-board-lists}
+- {year: 1958, type: PTG Board, title: PTG Recording Secretary, position: ptg-recording-secretary, when: 1958–1961, source: ptj-board-lists}
+- {year: 1961, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1961–1963, source: ptj-board-lists}
+- {year: 1965, type: PTG President, title: 'PTG President, 1965–1967', position: ptg-president, when: 1965–1967, source: ptj-board-lists}
+- {year: 1967, type: PTG Board, title: PTG Board Director, position: ptg-director-seat, when: 1967–1968, source: ptj-board-lists}
 links:
 - {link: member of, to: aspt, note: Instrumental in the merger that created PTG, source: ptj-2012-08}
 - {link: member of, to: ptg, source: ptj-2012-08}

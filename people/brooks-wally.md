@@ -11,7 +11,7 @@ honors:
 links:
 - {link: member of, to: ptg, when: from 1959, note: Joined as an apprentice at 16, source: ptj-2006-09}
 - {link: member of, to: connecticut-chapter, note: Over 50 years (as of 2013), source: westpac-2013}
-- {link: worked for, to: brooks-ltd, when: 1980 to 2008, as: Founder and co-owner, note: With Vivian Brooks, source: westpac-2013}
+- {link: worked for, to: brooks-ltd, when: 1980–2008, as: Founder and co-owner, note: With Vivian Brooks, source: westpac-2013}
 - {link: worked with, to: brooks-vivian, note: Wife and business partner, source: ptj-2006-09}
 editor_notes:
 - 'Joined PTG: 1959 in his own Golden Hammer speech (PTJ 2006), 1958 in the NAMM bio. 1959 used.'

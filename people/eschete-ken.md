@@ -7,12 +7,12 @@ country: USA
 links:
 - {link: studied at, to: north-bennet-street-school, source: ptj-2024-03}
 - {link: trained under, to: mohr-franz, note: At Steinway, source: ptj-2024-03}
-- {link: member of, to: ptg, when: 1976 to 2012, note: RPT member, source: westpac-2015}
+- {link: member of, to: ptg, when: 1976–2012, note: RPT member, source: westpac-2015}
 - {link: worked for, to: northwestern-university, as: Director of Keyboard Maintenance, note: Also primary concert tuner, source: westpac-2015}
 - {link: worked for, to: auckland-philharmonia-orchestra, as: Concert tuner, source: westpac-2015}
 - {link: worked for, to: bentside-arts, as: Owner, note: 'Spokane, WA', source: ptj-2024-03}
 editor_notes:
-- Also studied with Andre Svitchlichny at Baldwin (no page for him); member of Australasian Piano Technicians 2011 to 2013 (not recorded).
+- Also studied with Andre Svitchlichny at Baldwin (no page for him); member of Australasian Piano Technicians 2011–2013 (not recorded).
 - Principal concert tuner in New Orleans for 20 years with his own restoration business (not named).
 photos:
   portrait: {file: media/eschete-ken/portrait.jpg, focus: [50, 35]}

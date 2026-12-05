@@ -8,7 +8,7 @@ died_on: {date: '2002-02-01', source: ptj-2002-08}
 roles: [Sales / Executive]
 country: USA
 links:
-- {link: worked for, to: american-piano-supply, as: Co-owner, when: 1954 to 2000, source: ptj-2002-08}
+- {link: worked for, to: american-piano-supply, as: Co-owner, when: 1954–2000, source: ptj-2002-08}
 - {link: worked with, to: schadler-edward-sr, note: His brother, source: ptj-2002-08}
 - {link: worked with, to: schadler-john-sr, note: His father, source: ptj-1974-03}
 - {link: worked for, to: john-schadler-and-sons, note: Co-owner with his brother Ed, source: ptj-2018-08}

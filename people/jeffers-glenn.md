@@ -7,8 +7,8 @@ died_on: {date: '1970-11-30', source: ptj-1971-01}
 roles: [Technician]
 country: USA
 service:
-- {year: 1958, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1958 to 1959, source: ptj-board-lists}
-- {year: 1960, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1960 to 1961, source: ptj-board-lists}
+- {year: 1958, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1958–1959, source: ptj-board-lists}
+- {year: 1960, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1960–1961, source: ptj-board-lists}
 links:
 - {link: member of, to: napt, source: ptj-1971-01}
 - {link: member of, to: ptg, source: ptj-1971-01}

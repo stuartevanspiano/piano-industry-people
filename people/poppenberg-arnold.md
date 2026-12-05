@@ -6,7 +6,7 @@ born: 1933
 died: 2025
 roles: [Sales / Executive]
 links:
-- {link: worked for, to: winter-piano-company, as: Traveling salesman, when: 1959 to 1969, source: namm-poppenberg-arnold}
+- {link: worked for, to: winter-piano-company, as: Traveling salesman, when: 1959–1969, source: namm-poppenberg-arnold}
 - {link: member of, to: national-piano-travelers-association, source: namm-poppenberg-arnold}
 photos:
   portrait: {file: media/poppenberg-arnold/portrait.jpg, focus: [50, 35]}

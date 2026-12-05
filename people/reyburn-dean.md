@@ -9,7 +9,7 @@ honors:
 - {year: 2018, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 links:
 - {link: worked for, to: reyburn-cybertuner, as: Lead engineer, source: mrco-2026}
-- {link: studied at, to: moody-bible-institute, when: 1976 to 1978, note: Majored in electronics; learned piano technology, source: mrco-2026}
+- {link: studied at, to: moody-bible-institute, when: 1976–1978, note: Majored in electronics; learned piano technology, source: mrco-2026}
 - {link: trained under, to: smith-virgil, source: mrco-2026}
 - {link: member of, to: ptg, note: RPT 1978, source: mrco-2026}
 - {link: held, to: certified-tuning-examiner, at: ptg, when: from 1990, source: mrco-2026}

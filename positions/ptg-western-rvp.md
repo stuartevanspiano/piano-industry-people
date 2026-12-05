@@ -1,5 +1,5 @@
 ---
-name: Western Regional Vice President
+name: PTG Western Regional Vice President
 group: Service
 type: PTG Board
 level: regional

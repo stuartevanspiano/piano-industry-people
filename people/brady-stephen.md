@@ -10,8 +10,8 @@ honors:
 - {year: 2012, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: ptj-2016-10}
 - {year: 2016, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: ptj-2016-10}
 service:
-- {year: 1989, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, when: 1989 to 1992, source: ptj-board-lists, note: Elected at the Portland convention}
-- {year: 1995, type: Other, title: 'PTJ Editor, 1995 to 2001', position: ptj-editorial, when: 1995 to 2001, note: Printed as Journal Editor in the later years, source: ptj-staff-lists}
+- {year: 1989, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, when: 1989–1992, source: ptj-board-lists, note: Elected at the Portland convention}
+- {year: 1995, type: Other, title: 'PTJ Editor, 1995–2001', position: ptj-editorial, when: 1995–2001, note: Printed as Journal Editor in the later years, source: ptj-staff-lists}
 - {type: Institute Director, title: Institute Director, position: national-institute-director, note: One of three years on the Institute committee, source: ptj-2016-10}
 links:
 - {link: studied at, to: brigham-young-university, note: Degree in piano technology, source: ptj-1990-05}
@@ -21,13 +21,13 @@ links:
 - {link: held, to: chapter-president, at: phoenix-chapter, note: Two terms, source: ptj-1990-05}
 - {link: held, to: chapter-president, at: seattle-chapter, note: Two terms, source: ptj-1990-05}
 - {link: held, to: regional-conference-president, source: ptj-2016-10}
-- {link: worked for, to: university-of-washington, when: 1978 to 2003, as: Head piano technician, note: About 5,000 concerts and recitals, source: westpac-2011}
+- {link: worked for, to: university-of-washington, when: 1978–2003, as: Head piano technician, note: About 5,000 concerts and recitals, source: westpac-2011}
 - {link: worked for, to: aspen-music-festival, as: Head piano technician, note: Five years (as of 2016), source: ptj-2016-10}
 timeline:
 - {year: 1999, text: 'PTG publishes his first book, A Piano Technician''s Guide to Field Repairs (second edition 2008)', source: ptj-2016-10}
 - {year: 2008, text: 'Publishes Under the Lid: The Art and Craft of the Concert Piano Technician', source: westpac-2011}
 editor_notes:
-- 'Journal editor: 1995 to 2000 in PTJ October 2016, 1995 to 2001 ("six years") in WESTPAC 2011. Recorded as 1995 to 2001.'
+- 'Journal editor: 1995–2000 in PTJ October 2016, 1995–2001 ("six years") in WESTPAC 2011. Recorded as 1995–2001.'
 - 'Institute Director: no year.'
 - 'Regional conference (president) not named.'
 - 'Five years in Arizona working for a technician, then owned that business for three years (not named).'

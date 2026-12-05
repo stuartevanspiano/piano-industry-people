@@ -14,7 +14,7 @@ links:
 - {link: worked for, to: the-piano-bench, as: Owner, note: 'Retail store, Albuquerque; Young Chang dealer in the 1980s', source: ptj-2026-01}
 - {link: held, to: certified-tuning-examiner, at: ptg, when: from early 1980s, source: ptj-2026-01}
 editor_notes:
-- 'Minneapolis 1986 to 1996, where he toured as Lorie Line''s piano technician; then worked with the Albuquerque Steinway and Yamaha dealers (not named). Retired 2020.'
+- 'Minneapolis 1986–1996, where he toured as Lorie Line''s piano technician; then worked with the Albuquerque Steinway and Yamaha dealers (not named). Retired 2020.'
 ---
 
 ## Bios

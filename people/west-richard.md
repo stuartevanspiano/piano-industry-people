@@ -7,7 +7,7 @@ country: USA
 honors:
 - {year: 2013, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
-- {year: 2000, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 2000 to 2005, source: ptj-board-lists}
+- {year: 2000, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 2000–2005, source: ptj-board-lists}
 links:
 - {link: worked for, to: university-of-nebraska, as: Staff piano technician, note: 31 years, source: ptj-2021-04}
 - {link: member of, to: ptg, note: RPT, source: ptj-2021-04}

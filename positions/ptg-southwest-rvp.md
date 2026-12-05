@@ -1,5 +1,5 @@
 ---
-name: Southwest Regional Vice President
+name: PTG Southwest Regional Vice President
 group: Service
 type: PTG Board
 level: regional

@@ -45,7 +45,7 @@ links:
 - {link: trained under, to: garlick-bill, at: north-bennet-street-school, when: from 1981, source: scrc-2019}
 - {link: trained under, to: betts-david, at: north-bennet-street-school, when: from 1981, source: scrc-2019}
 - {link: trained alongside, to: baldassin-rick, at: steinway, when: '1986', note: At the Steinway factory, source: ptj-2024-10}
-- {link: taught at, to: north-bennet-street-school, when: 1986 to 2015, source: serc-2027, note: 'Taught tuning, repairs and regulation (SCRC 2019, which gives 29 years)'}
+- {link: taught at, to: north-bennet-street-school, when: 1986–2015, source: serc-2027, note: 'Taught tuning, repairs and regulation (SCRC 2019, which gives 29 years)'}
 - {link: trained under, to: garlick-bill, at: steinway, when: '1986', source: ptj-2024-10}
 - {link: held, to: chapter-president, note: Chapter not named, source: scrc-2019}
 - {link: held, to: nominating-committee, at: ptg, source: scrc-2019}

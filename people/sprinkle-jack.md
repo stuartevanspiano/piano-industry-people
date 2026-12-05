@@ -11,7 +11,7 @@ honors:
 - {year: 1981, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 1988, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1975, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1975 to 1977, source: ptj-board-lists, note: Two years; the award line has no year}
+- {year: 1975, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1975–1977, source: ptj-board-lists, note: Two years; the award line has no year}
 links:
 - {link: member of, to: ptg, note: Charter member, source: ptj-1995-03}
 - {link: member of, to: washington-dc-chapter, source: ptj-1995-03}

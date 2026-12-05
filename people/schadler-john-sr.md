@@ -7,7 +7,7 @@ roles: [Sales / Executive]
 country: USA
 links:
 - {link: worked for, to: alfred-dolge-and-son, as: Stock boy, when: from 1896, source: ptj-1974-03}
-- {link: worked for, to: hammacher-schlemmer, as: Manager of the piano material department, when: 1927 to 1929, note: Also a director, source: ptj-1974-03}
+- {link: worked for, to: hammacher-schlemmer, as: Manager of the piano material department, when: 1927–1929, note: Also a director, source: ptj-1974-03}
 - {link: worked for, to: john-schadler-and-sons, as: Founder, when: from 1929, source: ptj-1974-03}
 - {link: worked for, to: american-piano-supply, when: to 1973, source: ptj-1974-03}
 editor_notes:

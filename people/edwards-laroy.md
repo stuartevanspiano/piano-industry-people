@@ -13,8 +13,8 @@ honors:
 - {year: 1997, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 1999, type: Other, title: Yamaha Lifetime Achievement Award, note: First given to an individual employed by Yamaha, source: ptj-1999-09}
 service:
-- {year: 1965, type: PTG Board, title: PTG Recording Secretary, position: ptg-recording-secretary, when: 1965 to 1966, source: ptj-board-lists}
-- {year: 1991, type: Other, title: 'PTG Journal On Tape Reader, 1991 to 1993', position: ptg-staff, when: 1991 to 1993, note: Confirmed January 1991, source: ptj-staff-lists}
+- {year: 1965, type: PTG Board, title: PTG Recording Secretary, position: ptg-recording-secretary, when: 1965–1966, source: ptj-board-lists}
+- {year: 1991, type: Other, title: 'PTG Journal On Tape Reader, 1991–1993', position: ptg-staff, when: 1991–1993, note: Confirmed January 1991, source: ptj-staff-lists}
 links:
 - {link: member of, to: aspt, source: ptj-2022-11}
 - {link: member of, to: ptg, note: Founding member, source: ptj-2022-11}

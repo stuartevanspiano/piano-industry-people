@@ -7,7 +7,7 @@ died_on: {date: '2002-11-20', source: ptj-2003-03}
 roles: [Author, Educator, Technician]
 country: USA
 service:
-- {year: 1996, type: Other, title: 'PTJ Contributing Editor, 1996 to 1998', position: ptj-editorial, when: 1996 to 1998, source: ptj-staff-lists}
+- {year: 1996, type: Other, title: 'PTJ Contributing Editor, 1996–1998', position: ptj-editorial, when: 1996–1998, source: ptj-staff-lists}
 links:
 - {link: studied at, to: emil-fries-piano-hospital, source: ptj-2003-03}
 - {link: member of, to: new-york-chapter, when: from 1965, source: ptj-2003-03}

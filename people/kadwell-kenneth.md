@@ -8,9 +8,9 @@ died_on: {date: '2003-03-17', source: ptj-2003-05}
 roles: [Technician]
 country: USA
 service:
-- {year: 1970, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1970 to 1973, source: ptj-board-lists, note: No year given}
-- {year: 1973, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1973 to 1975, source: ptj-board-lists, note: No year given}
-- {year: 1975, type: PTG President, title: 'PTG President, 1975 to 1977', position: ptg-president, when: 1975 to 1977, source: ptj-board-lists}
+- {year: 1970, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1970–1973, source: ptj-board-lists, note: No year given}
+- {year: 1973, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1973–1975, source: ptj-board-lists, note: No year given}
+- {year: 1975, type: PTG President, title: 'PTG President, 1975–1977', position: ptg-president, when: 1975–1977, source: ptj-board-lists}
 links:
 - {link: trained under, to: burton-robert, note: Mentor; joined his shop in Palo Alto in 1964, source: ptj-2003-05}
 - {link: member of, to: ptg, when: from 1964, source: ptj-2003-05}

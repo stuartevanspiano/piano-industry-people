@@ -25,7 +25,7 @@ roles: [PTG Leader, Technician]
 honors:
 - {year: 1977, type: Hall of Fame, title: Hall of Fame}
 service:
-- {year: 1970, type: PTG President, title: 'PTG President, 1970 to 1972'}
+- {year: 1970, type: PTG President, title: 'PTG President, 1970–1972'}
 ---
 ```
 

@@ -8,9 +8,9 @@ died_on: {date: '1974-10-17', source: ptj-1975-04}
 roles: [Manufacturer, Sales / Executive]
 country: USA
 service:
-- {year: 1940, type: Other, title: National Piano Manufacturers of America President, position: npma-president, when: 1940 to 1941, source: ptj-1975-04}
+- {year: 1940, type: Other, title: National Piano Manufacturers of America President, position: npma-president, when: 1940–1941, source: ptj-1975-04}
 links:
-- {link: worked for, to: wurlitzer, as: 'General manager, later board chairman', when: 1934 to 1974, source: ptj-1975-04}
+- {link: worked for, to: wurlitzer, as: 'General manager, later board chairman', when: 1934–1974, source: ptj-1975-04}
 editor_notes:
 - 'Attended the University of Wisconsin (campus not given; not linked). Earlier president of the Oliver Farm Equipment Company. Hired Hugh Stewart to run Wurlitzer pianos (1935) and Don Arsem, who succeeded him as chairman (no pages).'
 ---

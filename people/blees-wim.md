@@ -8,16 +8,16 @@ honors:
 - {year: 2004, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: ptj-photo-captions}
 - {year: 2021, type: Member of Note, title: Member of Note, award: member-of-note, source: scrc-2025}
 service:
-- {year: 1984, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 1984 to 1986, note: Confirmed Oct 1984, source: ptj-board-lists}
+- {year: 1984, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 1984–1986, note: Confirmed Oct 1984, source: ptj-board-lists}
 - {type: PTG Foundation, title: PTG Foundation Director, position: ptg-foundation, note: Two years, source: scrc-2019}
-- {year: 2014, type: PTG Foundation, title: PTG Foundation Director, position: ptg-foundation, when: 2014 to 2015, source: ptj-2014-09}
-- {year: 2016, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 2016 to 2017, note: In the 2016–2017 board photo; printed Willem Blees, source: ptj-group-photos}
+- {year: 2014, type: PTG Foundation, title: PTG Foundation Director, position: ptg-foundation, when: 2014–2015, source: ptj-2014-09}
+- {year: 2016, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 2016–2017, note: In the 2016–2017 board photo; printed Willem Blees, source: ptj-group-photos}
 links:
 - {link: member of, to: ptg, source: scrc-2019}
 - {link: member of, to: central-florida-chapter, source: scrc-2025}
 - {link: held, to: chapter-president, at: central-florida-chapter, source: scrc-2025}
 - {link: held, to: certified-tuning-examiner, note: Many years, source: scrc-2019}
-- {link: worked for, to: university-of-alabama, when: 2001 to 2007, as: Piano technician, source: ptj-2022-08}
+- {link: worked for, to: university-of-alabama, when: 2001–2007, as: Piano technician, source: ptj-2022-08}
 timeline:
 - {year: 1977, text: 'Starts his full-time piano service business in St. Louis, Missouri, after six years teaching band and chorus', source: scrc-2019}
 - {year: 2007, text: Moves to Hawaii and works there, source: scrc-2019}

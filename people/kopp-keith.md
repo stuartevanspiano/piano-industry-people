@@ -9,7 +9,7 @@ honors:
 - {year: 2017, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 2021, type: Examiner of the Year, title: Examiner of the Year, award: examiner-of-the-year, source: award-lines}
 service:
-- {year: 1999, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, when: 1999 to 2005, source: ptj-board-lists}
+- {year: 1999, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, when: 1999–2005, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, source: westpac-2012}
 - {link: held, to: chapter-officer, note: 'Many chapter, regional and national offices', source: westpac-2012}

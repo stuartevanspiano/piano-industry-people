@@ -7,18 +7,18 @@ country: USA
 honors:
 - {year: 2014, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
-- {year: 1991, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1991 to 1994, source: ptj-board-lists}
-- {year: 1995, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 1995 to 1997, source: ptj-board-lists}
-- {year: 1997, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1997 to 1999, source: ptj-board-lists}
-- {year: 2004, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 2004 to 2007, source: ptj-board-lists}
-- {year: 2007, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 2007 to 2009, source: ptj-board-lists}
-- {year: 2009, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2009 to 2011, source: ptj-board-lists, note: '"Currently the Vice President" in WESTPAC 2011'}
-- {year: 2011, type: PTG President, title: 'PTG President, 2011 to 2013', position: ptg-president, when: 2011 to 2013, source: ptj-board-lists}
-- {year: 2019, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 2019 to 2021, source: ptj-board-lists}
+- {year: 1991, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1991–1994, source: ptj-board-lists}
+- {year: 1995, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 1995–1997, source: ptj-board-lists}
+- {year: 1997, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1997–1999, source: ptj-board-lists}
+- {year: 2004, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 2004–2007, source: ptj-board-lists}
+- {year: 2007, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 2007–2009, source: ptj-board-lists}
+- {year: 2009, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2009–2011, source: ptj-board-lists, note: '"Currently the Vice President" in WESTPAC 2011'}
+- {year: 2011, type: PTG President, title: 'PTG President, 2011–2013', position: ptg-president, when: 2011–2013, source: ptj-board-lists}
+- {year: 2019, type: PTG Board, title: Central West Regional Vice President, position: ptg-regional-vice-president, org: central-west-region, when: 2019–2021, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, when: from 1975, source: westpac-2011}
-- {link: worked for, to: c-g-conn, as: Quality Control Engineer, when: 1966 to 1968, note: Piano division, source: westpac-2011}
-- {link: worked for, to: pennsylvania-state-university, as: Piano technician, when: 1983 to 1988, source: ptj-1992-02}
+- {link: worked for, to: c-g-conn, as: Quality Control Engineer, when: 1966–1968, note: Piano division, source: westpac-2011}
+- {link: worked for, to: pennsylvania-state-university, as: Piano technician, when: 1983–1988, source: ptj-1992-02}
 - {link: worked for, to: university-of-tennessee, as: Piano technician, when: from 2007, source: westpac-2011}
 - {link: worked for, to: coleman-tools-and-supplies, note: Opened his own tool company, source: namm-coleman-jim-jr}
 - {link: trained under, to: coleman-jim-sr, note: His father taught him to tune at 15, source: westpac-2011}

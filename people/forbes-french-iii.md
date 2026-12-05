@@ -5,7 +5,7 @@ initials: FF
 roles: [Sales / Executive]
 country: USA
 links:
-- {link: worked for, to: forbes-piano-and-organ-company, when: 1988 to 2009, note: Joined full time in 1988; also managed its band department, source: namm-forbes-french-iii}
+- {link: worked for, to: forbes-piano-and-organ-company, when: 1988–2009, note: Joined full time in 1988; also managed its band department, source: namm-forbes-french-iii}
 - {link: worked for, to: forbes-piano-and-organ-company, as: President, note: Until the store closed in 2009, source: namm-forbes-french-ii}
 - {link: worked for, to: yamaha, note: About seven years after 2009, source: namm-forbes-french-iii}
 - {link: worked for, to: steinway, as: Institutional sales, source: namm-forbes-french-iii}

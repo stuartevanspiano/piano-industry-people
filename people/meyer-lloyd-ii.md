@@ -10,7 +10,7 @@ country: USA
 links:
 - {link: worked for, to: steinway, as: President, when: from 1982, source: ptj-1982-11}
 - {link: worked for, to: gulbransen, as: President, when: from 1981, source: ptj-1982-11}
-- {link: worked for, to: chicago-musical-instruments, as: Vice president of sales and marketing, when: 1968 to 1978, note: Norlin's keyboard division, source: ptj-1982-11}
+- {link: worked for, to: chicago-musical-instruments, as: Vice president of sales and marketing, when: 1968–1978, note: Norlin's keyboard division, source: ptj-1982-11}
 - {link: worked for, to: renner-usa, as: Founder, note: 'Lloyd Meyer & Company', source: ptj-2022-06}
 - {link: worked for, to: lowrey-organs, source: namm-meyer-lloyd-ii}
 - {link: worked with, to: meyer-chip, note: His son, source: ptj-2017-03}

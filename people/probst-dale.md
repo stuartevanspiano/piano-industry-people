@@ -14,10 +14,10 @@ honors:
 - {year: 2015, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 service:
 - {year: 2000, type: Institute Director, title: Institute Director, position: national-institute-director, source: ptj-photo-captions}
-- {year: 2001, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 2001 to 2003, source: ptj-board-lists}
-- {year: 2003, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 2003 to 2005, source: ptj-board-lists, note: No year given}
-- {year: 2005, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2005 to 2007, source: ptj-board-lists, note: No year given}
-- {year: 2007, type: PTG President, title: 'PTG President, 2007 to 2009', position: ptg-president, when: 2007 to 2009, source: ptj-board-lists}
+- {year: 2001, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 2001–2003, source: ptj-board-lists}
+- {year: 2003, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 2003–2005, source: ptj-board-lists, note: No year given}
+- {year: 2005, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2005–2007, source: ptj-board-lists, note: No year given}
+- {year: 2007, type: PTG President, title: 'PTG President, 2007–2009', position: ptg-president, when: 2007–2009, source: ptj-board-lists}
 links:
 - {link: trained under, to: gold-jimmy, note: Mentor, source: scrc-2006}
 - {link: worked with, to: ward-elizabeth, note: 'His wife; Ward & Probst Piano & Organ Service', source: namm-probst-dale}

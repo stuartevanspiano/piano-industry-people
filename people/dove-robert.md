@@ -7,15 +7,15 @@ country: USA
 service:
 - {type: Other, title: Piano Manufacturers Association International President, position: pmai-president, note: 'Called "National Piano Manufacturers Association International" in the NAMM bio', source: namm-dove-robert}
 links:
-- {link: worked for, to: yamaha, as: Market Development Manager, when: 1969 to 1980, note: Yamaha International Corp., source: other-dove-robert}
-- {link: worked for, to: everett-piano-company, as: National Sales Manager, when: 1980 to 1982, note: Under Yamaha International Corp., source: other-dove-robert}
-- {link: worked for, to: steinway, as: 'Vice President, Marketing & Sales', when: 1982 to 1984, source: other-dove-robert}
-- {link: worked for, to: young-chang-america, as: Executive Vice President, when: 1984 to 1986, source: other-dove-robert}
-- {link: worked for, to: steinway, as: 'Director, Corporate Planning', when: 1986 to 1988, note: 'Steinway Musical Properties, Inc.', source: other-dove-robert}
-- {link: worked for, to: steinway, as: 'Vice President, Customer Service', when: 1988 to 1991, source: other-dove-robert}
-- {link: worked for, to: steinway, as: 'President, Boston Piano Co / Exec. VP', when: 1991 to 2003, source: other-dove-robert}
-- {link: worked for, to: steinway, as: 'President, Steinway & Sons Far East', when: 2003 to 2009, source: other-dove-robert}
-- {link: worked for, to: steinway, as: 'Director, Business Development', when: 2010 to 2013, note: 'Steinway Musical Instruments, Inc.', source: other-dove-robert}
+- {link: worked for, to: yamaha, as: Market Development Manager, when: 1969–1980, note: Yamaha International Corp., source: other-dove-robert}
+- {link: worked for, to: everett-piano-company, as: National Sales Manager, when: 1980–1982, note: Under Yamaha International Corp., source: other-dove-robert}
+- {link: worked for, to: steinway, as: 'Vice President, Marketing & Sales', when: 1982–1984, source: other-dove-robert}
+- {link: worked for, to: young-chang-america, as: Executive Vice President, when: 1984–1986, source: other-dove-robert}
+- {link: worked for, to: steinway, as: 'Director, Corporate Planning', when: 1986–1988, note: 'Steinway Musical Properties, Inc.', source: other-dove-robert}
+- {link: worked for, to: steinway, as: 'Vice President, Customer Service', when: 1988–1991, source: other-dove-robert}
+- {link: worked for, to: steinway, as: 'President, Boston Piano Co / Exec. VP', when: 1991–2003, source: other-dove-robert}
+- {link: worked for, to: steinway, as: 'President, Steinway & Sons Far East', when: 2003–2009, source: other-dove-robert}
+- {link: worked for, to: steinway, as: 'Director, Business Development', when: 2010–2013, note: 'Steinway Musical Instruments, Inc.', source: other-dove-robert}
 editor_notes:
 - 'PMAI president: no year.'
 - 'The second bio is labelled "Other" in Notion (a list of positions).'

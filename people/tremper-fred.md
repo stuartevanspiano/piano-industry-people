@@ -6,7 +6,7 @@ roles: []
 honors:
 - {year: 1998, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
-- {year: 1999, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 1999 to 2000, note: 'Printed "PTGF Board Members" in the 1999–2000 photo', source: ptj-group-photos}
+- {year: 1999, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 1999–2000, note: 'Printed "PTGF Board Members" in the 1999–2000 photo', source: ptj-group-photos}
 links:
 - {link: worked with, to: tremper-phyllis, note: His wife, source: ptj-1992-10}
 editor_notes:

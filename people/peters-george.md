@@ -8,7 +8,7 @@ died_on: {date: '1982-04-22', source: ptj-1982-06}
 roles: []
 country: USA
 service:
-- {year: 1978, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1978 to 1982, source: ptj-board-lists, note: '"For the past four years" (PTJ June 1982); the award line has no year'}
+- {year: 1978, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1978–1982, source: ptj-board-lists, note: '"For the past four years" (PTJ June 1982); the award line has no year'}
 links:
 - {link: held, to: chapter-president, note: Also secretary; local chapter not named, source: ptj-1982-06}
 - {link: member of, to: detroit-windsor-chapter, note: A few years, source: ptj-1982-06}

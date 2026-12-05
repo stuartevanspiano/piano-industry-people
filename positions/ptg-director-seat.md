@@ -1,5 +1,7 @@
 ---
-name: PTG Director (Officer Seat)
+name: PTG Board Director
+other_names:
+- PTG Director (Officer Seat)
 group: Service
 level: national
 part_of: ptg

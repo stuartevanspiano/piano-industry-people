@@ -11,16 +11,16 @@ honors:
 - {year: 1984, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 - {year: 1990, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
-- {year: 1975, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1975 to 1977, source: ptj-board-lists}
-- {year: 1977, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1977 to 1979, source: ptj-board-lists}
-- {year: 1979, type: PTG President, title: 'PTG President, 1979 to 1981', position: ptg-president, when: 1979 to 1981, source: ptj-board-lists}
+- {year: 1975, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1975–1977, source: ptj-board-lists}
+- {year: 1977, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1977–1979, source: ptj-board-lists}
+- {year: 1979, type: PTG President, title: 'PTG President, 1979–1981', position: ptg-president, when: 1979–1981, source: ptj-board-lists}
 - {type: Institute Director, title: Institute Director, position: national-institute-director, note: Convention Institute Director (PTJ March 1988)}
 links:
 - {link: member of, to: ptg, when: from 1968, source: ptj-1988-03}
 - {link: member of, to: cleveland-chapter, source: ptj-1982-05}
 - {link: member of, to: erie-chapter, source: ptj-1988-03}
-- {link: held, to: chapter-president, at: cleveland-chapter, when: 1969 to 1970, source: ptj-1982-05}
-- {link: held, to: chapter-vice-president, at: cleveland-chapter, when: 1967 to 1969, note: Again 1972 to 1973, source: ptj-1982-05}
+- {link: held, to: chapter-president, at: cleveland-chapter, when: 1969–1970, source: ptj-1982-05}
+- {link: held, to: chapter-vice-president, at: cleveland-chapter, when: 1967–1969, note: Again 1972–1973, source: ptj-1982-05}
 - {link: studied at, to: cleveland-institute-of-music, source: ptj-1982-05}
 - {link: studied at, to: perkins-school-of-piano-technology, note: Per Robert Perkins's obituary, source: ptj-1993-05}
 - {link: worked with, to: russell-robert-jr, note: His son, source: ptj-1988-03}

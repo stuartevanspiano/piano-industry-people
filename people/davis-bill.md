@@ -7,8 +7,8 @@ country: USA
 honors:
 - {year: 2023, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
-- {year: 2003, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 2003 to 2005, source: ptj-board-lists, note: '"Current South Central Regional Vice President" in SCRC 2004; the award line has no year'}
-- {year: 2015, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 2015 to 2021, source: ptj-board-lists}
+- {year: 2003, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 2003–2005, source: ptj-board-lists, note: '"Current South Central Regional Vice President" in SCRC 2004; the award line has no year'}
+- {year: 2015, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 2015–2021, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, when: from 1977, note: Joined as a Student/Apprentice, source: scrc-2004}
 - {link: member of, to: heart-of-texas-chapter, source: scrc-2004}

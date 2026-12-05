@@ -55,7 +55,7 @@ Each row has a `year` (leave it out if the source gives none; the checker will f
 
 ### Titles
 
-- Format: the award name, with the year in `year`. Ranges use the start year, and the range goes in the title ("PTG President, 1970 to 1972").
+- Format: the award name, with the year in `year`. Ranges use the start year, and the range goes in the title ("PTG President, 1970–1972").
 - Drop "Crowl-Travis" and "PTG" prefixes: "Member of Note", "Hall of Fame", "Presidential Citation". Jack Greenfield awards read "Jack Greenfield Award". Golden Hammer reads "Golden Hammer Award".
 - Spell out "PTG Foundation" and "PTG Auxiliary"; never "PTGF".
 - Regional awards named in bios are kept with the region in brackets: "Outstanding Leadership Award (Pacific Northwest Region)", type Other.

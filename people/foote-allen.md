@@ -10,7 +10,7 @@ honors:
 - {year: 1988, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 1968, type: Other, title: Man of the Year, award: man-of-the-year, note: Named at the PTG annual convention as a generous sponsor, source: award-lines}
 links:
-- {link: worked for, to: dampp-chaser, as: Founder and inventor, when: 1947 to 1986, source: ptj-2001-02}
+- {link: worked for, to: dampp-chaser, as: Founder and inventor, when: 1947–1986, source: ptj-2001-02}
 - {link: worked with, to: harmon-clayton, note: Tested the Dampp-Chaser, source: ptj-2001-02}
 - {link: worked with, to: eaton-wendell, note: Helped perfect the Humidifier, source: ptj-2001-02}
 editor_notes:

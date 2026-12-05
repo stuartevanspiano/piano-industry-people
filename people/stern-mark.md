@@ -13,7 +13,7 @@ links:
 - {link: worked with, to: forrest-kayoko, note: Weekly in Richard Davenport's shop for over 30 years, source: ptj-2023-11}
 - {link: worked with, to: eder-alan, note: 'American Grand documentary, 2013', source: ptj-2023-11}
 editor_notes:
-- Prepped pianos for Keyboard Concepts and Pierre's Fine Pianos (no pages). Aerospace engineer 1951 to 1989.
+- Prepped pianos for Keyboard Concepts and Pierre's Fine Pianos (no pages). Aerospace engineer 1951–1989.
 photos:
   portrait: {file: media/stern-mark/portrait.jpg, focus: [50, 35]}
   gallery:

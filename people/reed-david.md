@@ -5,7 +5,7 @@ initials: DR
 roles: [Sales / Executive, Technician]
 country: USA
 links:
-- {link: worked for, to: yamaha, as: National Service Manager, when: 2005 to 2010, source: westpac-2015}
+- {link: worked for, to: yamaha, as: National Service Manager, when: 2005–2010, source: westpac-2015}
 - {link: worked for, to: pearl-river-piano-group, as: National Service Manager, note: Briefly, source: westpac-2015}
 - {link: worked for, to: kawai-america, as: National Service Manager, when: from 2011, source: westpac-2015}
 - {link: member of, to: ptg, note: RPT from 1989, source: westpac-2015}

@@ -12,9 +12,9 @@ honors:
 - {year: 2002, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: ptj-2014-11}
 - {year: 2003, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: ptj-2014-11}
 service:
-- {year: 1978, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1978 to 1979, source: ptj-board-lists}
-- {year: 1979, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1979 to 1981, source: ptj-board-lists}
-- {year: 1981, type: PTG President, title: 'PTG President, 1981 to 1982', position: ptg-president, when: 1981 to 1982, source: ptj-board-lists}
+- {year: 1978, type: PTG Board, title: Western Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1978–1979, source: ptj-board-lists}
+- {year: 1979, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1979–1981, source: ptj-board-lists}
+- {year: 1981, type: PTG President, title: 'PTG President, 1981–1982', position: ptg-president, when: 1981–1982, source: ptj-board-lists}
 facts:
 - Earned a Bronze Star in World War II, later graduated from Berkeley Baptist Divinity School (1951) and became a minister.
 - Elected Western Region vice president in June 1978, and PTG president in 1981.
@@ -37,10 +37,10 @@ photos:
 links:
 - {link: member of, to: ptg, when: '1965', source: ptj-1981-10}
 - {link: member of, to: golden-gate-chapter, source: ptj-2014-11}
-- {link: held, to: conference-and-seminar-committee, at: ptg, year: 1977, when: 1977 to 1981, approx: true, as: Chairman, source: ptj-1981-10}
-- {link: held, to: membership-promotion-committee, at: ptg, year: 1977, when: 1977 to 1981, approx: true, as: Chairman, source: ptj-1981-10}
-- {link: held, to: time-and-place-committee, at: ptg, year: 1977, when: 1977 to 1981, approx: true, as: Member, source: ptj-1981-10}
-- {link: held, to: trade-relations-committee, at: ptg, year: 1977, when: 1977 to 1981, approx: true, as: Member, source: ptj-1981-10}
+- {link: held, to: conference-and-seminar-committee, at: ptg, year: 1977, when: 1977–1981, approx: true, as: Chairman, source: ptj-1981-10}
+- {link: held, to: membership-promotion-committee, at: ptg, year: 1977, when: 1977–1981, approx: true, as: Chairman, source: ptj-1981-10}
+- {link: held, to: time-and-place-committee, at: ptg, year: 1977, when: 1977–1981, approx: true, as: Member, source: ptj-1981-10}
+- {link: held, to: trade-relations-committee, at: ptg, year: 1977, when: 1977–1981, approx: true, as: Member, source: ptj-1981-10}
 - {link: held, to: chapter-officer, at: golden-gate-chapter, as: President or vice president, note: 25 years, source: ptj-2014-11}
 - {link: held, to: council-delegate, at: golden-gate-chapter, note: A regular delegate, source: ptj-2014-11}
 - {link: held, to: certified-tuning-examiner, at: ptg, note: One of the first, source: ptj-2014-11}

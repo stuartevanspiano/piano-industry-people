@@ -13,18 +13,18 @@ honors:
 - {type: Other, title: James H. Burton Award, award: james-h-burton-award, note: Pacific Northwest Region; no year given, source: ptj-2012-10}
 links:
 - {link: worked for, to: heintzman, as: Piano technician, source: ptj-2012-10}
-- {link: worked for, to: western-university, as: Piano technician, when: 1965 to 1977, source: ptj-2012-10}
-- {link: taught at, to: george-brown-college, when: 1977 to 1990, note: Started and headed the piano technician program, source: ptj-2012-10}
-- {link: worked for, to: banff-centre, as: Head Technician, when: 1990 to 1996, note: Banff Festival of the Arts from 1978, source: ptj-2012-10}
+- {link: worked for, to: western-university, as: Piano technician, when: 1965–1977, source: ptj-2012-10}
+- {link: taught at, to: george-brown-college, when: 1977–1990, note: Started and headed the piano technician program, source: ptj-2012-10}
+- {link: worked for, to: banff-centre, as: Head Technician, when: 1990–1996, note: Banff Festival of the Arts from 1978, source: ptj-2012-10}
 - {link: member of, to: ptg, when: from 1953, source: ptj-2012-10}
 - {link: member of, to: aspt, when: from 1953, source: ptj-2018-03}
 - {link: member of, to: calgary-chapter, source: ptj-2012-10}
-- {link: held, to: chapter-president, at: calgary-chapter, when: 1996 to 2001, source: ptj-2012-10}
+- {link: held, to: chapter-president, at: calgary-chapter, when: 1996–2001, source: ptj-2012-10}
 - {link: member of, to: iapbt, source: ptj-2012-10}
 - {link: studied at, to: northern-polytechnic-institute, when: '1938', note: Scholarship; piano technology course, source: ptj-2012-10}
 editor_notes:
-- Worked with Glenn Gould at the Stratford Festival 1953 to 1969 (PTJ October 2012).
-- 'The bios differ on Western: 1965 to 1977 (PTJ 2012 and 2018) or hired in 1968 (PTJ 2018). George Brown from 1977 (PTJ 2012) or 1978 (PTJ 2018). PTJ 1998 says he started at the university in 1951 and went full time in 1972. Banff Head Technician to 1996 (PTJ 2012) or retired from Banff in 2001 (PTJ 2018).'
+- Worked with Glenn Gould at the Stratford Festival 1953–1969 (PTJ October 2012).
+- 'The bios differ on Western: 1965–1977 (PTJ 2012 and 2018) or hired in 1968 (PTJ 2018). George Brown from 1977 (PTJ 2012) or 1978 (PTJ 2018). PTJ 1998 says he started at the university in 1951 and went full time in 1972. Banff Head Technician to 1996 (PTJ 2012) or retired from Banff in 2001 (PTJ 2018).'
 photos:
   portrait: {file: media/sambell-ted/portrait.jpg, focus: [50, 35]}
   gallery:

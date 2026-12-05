@@ -9,7 +9,7 @@ honors:
 links:
 - {link: studied at, to: north-bennet-street-school, when: '1976', note: Graduate of the Piano Technology program, source: ptj-2023-10}
 editor_notes:
-- 'Author of The Piano Book (four editions, 1987 to 2001) and publisher of Acoustic & Digital Piano Buyer (2009 to 2022).'
+- 'Author of The Piano Book (four editions, 1987–2001) and publisher of Acoustic & Digital Piano Buyer (2009–2022).'
 photos:
   portrait: {file: media/fine-larry/portrait.jpg, focus: [50, 35]}
   gallery:

@@ -12,7 +12,7 @@ honors:
 - {year: 1983, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 - {year: 1992, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, note: 'Given jointly with his wife, Mimi (per her obituary, PTJ February 2000)', source: award-lines}
 links:
-- {link: worked for, to: steinway, as: Master piano builder, when: 1922 to 1976, note: Then an advisor; 75-year service pin, source: ptj-2003-10}
+- {link: worked for, to: steinway, as: Master piano builder, when: 1922–1976, note: Then an advisor; 75-year service pin, source: ptj-2003-10}
 - {link: member of, to: ptg, source: ptj-2003-10}
 editor_notes:
 - 'Start at Steinway: his obituary says 1922; Mimi''s obituary implies 1923 (eight years before their 1931 marriage).'

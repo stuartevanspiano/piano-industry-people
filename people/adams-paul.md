@@ -7,10 +7,10 @@ country: USA
 honors:
 - {year: 2022, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
-- {year: 2009, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 2009 to 2012, source: ptj-board-lists, note: Called the current Northeast Regional Vice-President in the SCRC 2010 bio}
-- {year: 2015, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 2015 to 2017, source: ptj-board-lists}
-- {year: 2017, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2017 to 2019, source: ptj-board-lists, note: Two terms}
-- {year: 2019, type: PTG President, title: 'PTG President, 2019 to 2021', position: ptg-president, when: 2019 to 2021, source: ptj-board-lists}
+- {year: 2009, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 2009–2012, source: ptj-board-lists, note: Called the current Northeast Regional Vice-President in the SCRC 2010 bio}
+- {year: 2015, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 2015–2017, source: ptj-board-lists}
+- {year: 2017, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2017–2019, source: ptj-board-lists, note: Two terms}
+- {year: 2019, type: PTG President, title: 'PTG President, 2019–2021', position: ptg-president, when: 2019–2021, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, source: namm-adams-paul}
 - {link: member of, to: southeastern-pa-chapter, source: scrc-2010}

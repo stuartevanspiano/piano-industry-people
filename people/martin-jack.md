@@ -7,7 +7,7 @@ died: 2019
 roles: [Sales / Executive]
 country: USA
 links:
-- {link: worked for, to: wurlitzer, as: Sales representative, when: 1959 to 1963, source: namm-martin-jack}
+- {link: worked for, to: wurlitzer, as: Sales representative, when: 1959–1963, source: namm-martin-jack}
 - {link: worked for, to: aeolian-american, note: 'East Rochester, NY', source: namm-martin-jack}
 - {link: worked for, to: hammond-organ-company, source: namm-martin-jack}
 photos:

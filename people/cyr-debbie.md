@@ -10,17 +10,17 @@ honors:
 links:
 - {link: member of, to: ptg, when: from 1994, source: cyr-website}
 - {link: member of, to: boston-chapter, source: cyr-website}
-- {link: held, to: chapter-president, at: boston-chapter, when: 1997 to 1999, source: cyr-website}
+- {link: held, to: chapter-president, at: boston-chapter, when: 1997–1999, source: cyr-website}
 - {link: held, to: technical-examiner, when: from 2005, source: cyr-website}
 - {link: held, to: certified-tuning-examiner, when: from 2014, source: cyr-website}
-- {link: studied at, to: north-bennet-street-school, when: 1992 to 1993, note: Piano Rebuilding program, source: cyr-website}
+- {link: studied at, to: north-bennet-street-school, when: 1992–1993, note: Piano Rebuilding program, source: cyr-website}
 - {link: taught at, to: north-bennet-street-school, when: from 1997, note: Instructor of Piano Technology and Department Head, source: cyr-website}
-- {link: worked with, to: betts-david, as: Piano rebuilder, when: 1993 to 2014, note: Worked for him, source: cyr-website}
+- {link: worked with, to: betts-david, as: Piano rebuilder, when: 1993–2014, note: Worked for him, source: cyr-website}
 - {link: worked for, to: brandeis-university, as: Piano technician, when: from 2004, source: cyr-website}
 editor_notes:
 - 'The second bio is labelled "Website Bio" with no site named: recorded as "Website bio".'
 - The link on her page says she retired after 30+ years at NBSS; that page has not been read.
-- 'Not recorded: apprenticeship with Brian Catell in Bangor, ME (1990; he has no page) and her own business, Debbie''s Piano Service (1992 to present).'
+- 'Not recorded: apprenticeship with Brian Catell in Bangor, ME (1990; he has no page) and her own business, Debbie''s Piano Service (1992–present).'
 photos:
   portrait: {file: media/cyr-debbie/portrait.jpg, focus: [50, 35]}
   gallery:

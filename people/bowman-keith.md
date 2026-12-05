@@ -8,7 +8,7 @@ honors:
 - {year: 1996, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2021, type: Presidential Citation, title: Presidential Citation, award: presidential-citation, source: award-lines}
 service:
-- {year: 2020, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 2020 to 2022, source: ptj-board-lists}
+- {year: 2020, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 2020–2022, source: ptj-board-lists}
 links:
 - {link: member of, to: ptg, when: from 1982, source: westpac-2011}
 - {link: held, to: technical-examiner, note: Examiner for the RPT exams for 20 years (as of 2011), source: westpac-2011}

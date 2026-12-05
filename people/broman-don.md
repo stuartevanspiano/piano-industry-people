@@ -6,8 +6,8 @@ born: 1915
 died: 2011
 roles: [Sales / Executive]
 links:
-- {link: worked for, to: lyon-healy, when: 1937 to 1975, source: namm-broman-don}
-- {link: worked for, to: baldwin, when: 1975 to 1984, as: Vice President, source: namm-broman-don}
+- {link: worked for, to: lyon-healy, when: 1937–1975, source: namm-broman-don}
+- {link: worked for, to: baldwin, when: 1975–1984, as: Vice President, source: namm-broman-don}
 photos:
   portrait: {file: media/broman-don/portrait.jpg, focus: [50, 35]}
 ---

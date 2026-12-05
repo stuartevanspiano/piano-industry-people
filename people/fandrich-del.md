@@ -10,13 +10,13 @@ honors:
 - {year: 2023, type: Golden Hammer, title: Golden Hammer Award, award: golden-hammer, source: award-lines}
 - {year: 2004, type: Other, title: James H. Burton Award (Pacific Northwest), award: james-h-burton-award, source: ptj-2023-10}
 service:
-- {year: 1995, type: Other, title: 'PTJ Contributing Editor, 1995 to 1998', position: ptj-editorial, when: 1995 to 1998, source: ptj-staff-lists}
+- {year: 1995, type: Other, title: 'PTJ Contributing Editor, 1995–1998', position: ptj-editorial, when: 1995–1998, source: ptj-staff-lists}
 links:
 - {link: member of, to: ptg, when: from 1972, note: Joined as a Registered Piano Technician, source: ptj-2023-10}
 - {link: held, to: chapter-officer, note: 'President, vice president, secretary and newsletter editor of two chapters (not named)', source: ptj-2023-10}
 - {link: worked for, to: baldwin, as: Director of Research and Development, when: from 1985, source: scrc-2006}
 - {link: worked for, to: walter-piano-company, note: Designed the Walter 190 cm grand and built the first prototypes (from 1990), source: scrc-2006}
-- {link: worked for, to: young-chang, as: Design and manufacturing consultant, when: 2008 to 2012, source: ptj-2023-10}
+- {link: worked for, to: young-chang, as: Design and manufacturing consultant, when: 2008–2012, source: ptj-2023-10}
 - {link: worked for, to: wertheim, as: Designer of the WF series, when: from 2015, source: ptj-2023-10}
 - {link: worked for, to: oregon-symphony, as: Piano technician, note: Clients also included the Portland Civic Auditorium, source: scrc-2006}
 - {link: worked with, to: fandrich-darrell, note: His older brother; worked with him before opening his own shop, source: namm-fandrich-del}
