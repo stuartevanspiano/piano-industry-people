@@ -9,7 +9,6 @@ service:
 - {year: 2021, type: PTG Board, title: PTG Secretary-Treasurer, position: ptg-secretary-treasurer, when: 2021 to 2023, source: ptj-board-lists}
 - {year: 2023, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 2023 to 2025, source: ptj-board-lists}
 - {year: 2025, type: PTG President, title: 'PTG President, 2025 to 2027', position: ptg-president, when: 2025 to 2027, source: ptj-board-lists}
-- {type: PTG Board, title: PTG Board of Directors, position: ptg-board-member, note: Before his election as president (2025), source: ptj-2025-10}
 links:
 - {link: member of, to: ptg, note: RPT, source: ptj-2025-10}
 - {link: held, to: chapter-secretary, source: ptj-2025-10}

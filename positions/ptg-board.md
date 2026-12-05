@@ -5,7 +5,7 @@ type: PTG Board
 level: national
 part_of: ptg
 board_years: true
-seats: [ptg-president, ptg-vice-president, ptg-secretary-treasurer, ptg-regional-vice-president, ptg-recording-secretary, ptg-treasurer, ptg-director-seat, ptg-board-member]
+seats: [ptg-president, ptg-vice-president, ptg-secretary-treasurer, ptg-regional-vice-president, ptg-recording-secretary, ptg-treasurer, ptg-director-seat]
 other_names:
 - PTG Board
 photos:

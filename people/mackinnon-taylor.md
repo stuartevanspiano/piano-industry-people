@@ -11,7 +11,6 @@ service:
 - {year: 1998, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, when: 1998 to 1999, source: ptj-board-lists}
 - {year: 1999, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1999 to 2000, source: ptj-board-lists}
 - {year: 2000, type: PTG President, title: 'PTG President, 2000 to 2001', position: ptg-president, when: 2000 to 2001, source: ptj-board-lists}
-- {type: PTG Board, title: PTG Board of Directors, position: ptg-board-member, note: Before becoming president; no years given, source: namm-mackinnon-taylor}
 editor_notes:
 - Learned piano work from his father and uncle; began in Oregon in 1974.
 photos:

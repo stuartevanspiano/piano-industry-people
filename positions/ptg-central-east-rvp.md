@@ -1,5 +1,5 @@
 ---
-name: Central East Regional Vice President
+name: PTG Central East Regional Vice President
 group: Service
 type: PTG Board
 level: regional

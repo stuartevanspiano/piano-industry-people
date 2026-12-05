@@ -11,7 +11,7 @@ service:
 - {year: 1958, type: PTG Board, title: West Coastal Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1958 to 1959, source: ptj-board-lists}
 - {year: 1959, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1959 to 1961, source: ptj-board-lists}
 - {year: 1961, type: PTG President, title: 'PTG President, 1961 to 1963', position: ptg-president, when: 1961 to 1963, source: ptj-board-lists}
-- {year: 1963, type: PTG Board, title: PTG Director (Officer Seat), position: ptg-director-seat, when: 1963 to 1964, source: ptj-board-lists}
+- {year: 1963, type: PTG Board, title: PTG Board Director, position: ptg-director-seat, when: 1963 to 1964, source: ptj-board-lists}
 - {year: 1977, type: PTG President, title: 'PTG President, 1977 to 1979', position: ptg-president, when: 1977 to 1979, source: ptj-board-lists}
 links:
 - {link: worked for, to: pacific-piano-supply, as: Founder, when: from 1946, source: westpac-2015}

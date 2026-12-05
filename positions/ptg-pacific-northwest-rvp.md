@@ -1,5 +1,5 @@
 ---
-name: Pacific Northwest Regional Vice President
+name: PTG Pacific Northwest Regional Vice President
 group: Service
 type: PTG Board
 level: regional
