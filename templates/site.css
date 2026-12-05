@@ -48,6 +48,8 @@ table.list tr:hover td{background:var(--hover)}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
 .gal figure{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .gal img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--callout)}
+.gal.wide{grid-template-columns:repeat(auto-fill,minmax(340px,1fr))}
+.gal.wide img{aspect-ratio:auto;object-fit:contain;background:#fff}
 .gal figcaption{padding:8px 10px;font-size:13px;color:var(--mute);min-height:34px}
 .n-awards{background:var(--hon-bg);color:var(--hon)}.n-positions{background:var(--svc-bg);color:var(--svc)}.n-organizations{background:var(--org-bg);color:var(--org)}.n-people{background:var(--per-bg);color:var(--ink)}.n-events{background:var(--evt-bg);color:var(--evt)}
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--mute)}

@@ -5,7 +5,7 @@ initials: WP
 roles: [Technician]
 country: USA
 service:
-- {year: 2026, type: Institute Director, title: Institute Director, position: national-institute-director, when: 2026, note: 'Printed "2026 Institute Director" and "Institute leader"', source: ptj-group-photos}
+- {year: 2026, type: Institute Director, title: Institute Director, position: national-institute-director, when: '2026', note: 'Printed "2026 Institute Director" and "Institute leader"', source: ptj-group-photos}
 links:
 - {link: studied at, to: north-bennet-street-school, source: ptj-2018-08}
 - {link: worked for, to: tanglewood, as: Apprentice technician, source: ptj-2018-08}

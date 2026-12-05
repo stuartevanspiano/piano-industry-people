@@ -491,6 +491,16 @@ def award_page(a):
     (SITE / 'awards' / f'{a["id"]}.html').write_text(page(a['name'], body, d, 'awards'), encoding='utf-8')
 
 
+def group_photos(ent, d):
+    """Captioned group photos on a position or organization page (Notion group photos, Stuart 12/5): newest first, never cropped."""
+    gal = sorted((ent.get('photos') or {}).get('gallery') or [], key=lambda x: -(x.get('year') or 0))
+    if not gal:
+        return ''
+    figs = ''.join(f'<figure><img loading="lazy" alt="{e(x.get("caption") or ent["name"])}" src="{"../" * d}{e(x["file"])}">'
+                   f'<figcaption><b>{e(x.get("label") or x.get("year") or "")}</b> {e(x.get("caption") or "")} {chip(x.get("source"))}</figcaption></figure>' for x in gal)
+    return f'<section id="photos"><h2>Photos</h2><div class="gal wide">{figs}</div></section>'
+
+
 def position_page(pos):
     d = 1
     def table_rows(holders):
@@ -510,14 +520,14 @@ def position_page(pos):
         body = f'''<div style="display:flex;flex-direction:column;gap:10px"><a class="back" href="index.html">← Positions</a>
 <span class="tags"><span class="tag svc">{e(pos.get("group", "Service"))}</span><span class="tag">{e(pos.get("level", "").capitalize())} level</span></span>
 <h1>{e(pos["name"])}</h1><p class="lede">{e(pos.get("body", ""))}{f' Part of {link("organizations", pos["part_of"], d)}.' if pos.get('part_of') else ''}</p>
-<p class="small">{jump}</p></div>{secs}'''
+<p class="small">{jump}</p></div>{secs}{group_photos(pos, d)}'''
         (SITE / 'positions' / f'{pos["id"]}.html').write_text(page(pos['name'], body, d, 'positions'), encoding='utf-8')
         return
     part = f' Part of {link("organizations", pos["part_of"], d)}.' if pos.get('part_of') else ''
     body = f'''<div style="display:flex;flex-direction:column;gap:10px"><a class="back" href="index.html">← Positions</a>
 <span class="tags"><span class="tag svc">{e(pos.get("group", "Service"))}</span><span class="tag">{e(pos.get("level", "").capitalize())} level</span></span>
 <h1>{e(pos["name"])}</h1><p class="lede">{e(pos.get("body", ""))}{part}</p></div>
-<section><h2>Who held it</h2><div class="scroll"><table class="list"><thead><tr><th>Years</th><th>Person</th><th>Region or chapter</th><th>Source</th></tr></thead><tbody>{rows or '<tr><td colspan=4 class="faint">No one in the register yet</td></tr>'}</tbody></table></div></section>'''
+<section><h2>Who held it</h2><div class="scroll"><table class="list"><thead><tr><th>Years</th><th>Person</th><th>Region or chapter</th><th>Source</th></tr></thead><tbody>{rows or '<tr><td colspan=4 class="faint">No one in the register yet</td></tr>'}</tbody></table></div></section>{group_photos(pos, d)}'''
     (SITE / 'positions' / f'{pos["id"]}.html').write_text(page(pos['name'], body, d, 'positions'), encoding='utf-8')
 
 
@@ -556,7 +566,7 @@ def org_page(o):
 {f'<section><h2>Within it</h2><p>{kids_html}</p></section>' if kids else ''}
 {f'<section><h2>Positions</h2><p>{", ".join(link("positions", p["id"], d) for p in pos)}</p></section>' if pos else ''}
 {f'<section><h2>Awards it gives</h2><p>{", ".join(link("awards", a["id"], d) for a in given)}</p></section>' if given else ''}
-{f'<section><h2>Events</h2><p>{", ".join(link("events", ev["id"], d) for ev in evs)}</p></section>' if evs else ''}'''
+{f'<section><h2>Events</h2><p>{", ".join(link("events", ev["id"], d) for ev in evs)}</p></section>' if evs else ''}{group_photos(o, d)}'''
     (SITE / 'organizations' / f'{o["id"]}.html').write_text(page(o['name'], body, d, 'organizations'), encoding='utf-8')
 
 
