@@ -50,18 +50,18 @@ Training:
 
 Work:
 
-- 1993–2014 - work for David Betts as piano rebuilder
-- 1997–present - Instructor of Piano Technology at NBSS
-- 1997–present - Department Head, Piano Technology Dept, North Bennet St. School
-- 1992–present - Debbie's Piano Service, servicing large private clientele in Boston/Metrowest, doing piano tuning, action regulation, repairs,
-- 2004–present - Piano Technician at Brandeis University
+- 1993 to 2014 - work for David Betts as piano rebuilder
+- 1997 to present - Instructor of Piano Technology at NBSS
+- 1997 to present - Department Head, Piano Technology Dept, North Bennet St. School
+- 1992 to present - Debbie's Piano Service, servicing large private clientele in Boston/Metrowest, doing piano tuning, action regulation, repairs,
+- 2004 to present - Piano Technician at Brandeis University
 
 Service:
 
 - 1997-99 - Boston Chapter PTG President
-- 1996–present - Instructor at local, regional and national PTG conferences
-- 2005–present - Certified Technical Examiner
-- 2014–present - Certified Tuning Examiner Examiner
+- 1996 to present - Instructor at local, regional and national PTG conferences
+- 2005 to present - Certified Technical Examiner
+- 2014 to present - Certified Tuning Examiner Examiner
 
 Continuing Education:
 

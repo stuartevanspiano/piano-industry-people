@@ -8,4 +8,4 @@ part_of: ptg
 parent: ptg-board
 ---
 
-A fifth officer seat printed on the PTG board lists from 1963 to 1971. Not the same as the Institute Director.
+A fifth officer seat printed on the PTG board lists, 1963–1971. Not the same as the Institute Director.
