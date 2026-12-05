@@ -11,6 +11,7 @@ honors:
 service:
 - {year: 1988, type: PTG Board, title: Central East Regional Vice President, position: ptg-regional-vice-president, org: central-east-region, when: 1988 to 1990, source: ptj-board-lists, note: Still in office in June 1990 (PTJ)}
 - {year: 1990, type: PTG Board, title: PTG Vice President, position: ptg-vice-president, when: 1990 to 1991, source: ptj-board-lists}
+- {year: 2014, type: PTG Foundation, title: PTG Foundation President, position: ptg-foundation-president, when: 2014 to 2015, source: ptj-2014-09}
 links:
 - {link: member of, to: ptg, source: ptj-1990-06}
 - {link: member of, to: waukegan-chapter, when: from 1982, note: One of the first members of the newly chartered chapter, source: ptj-1990-06}

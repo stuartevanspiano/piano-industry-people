@@ -11,6 +11,9 @@ service:
 - {year: 2007, type: Other, title: 'PTJ Associate Editor, 2007 to 2016', position: ptj-editorial, when: 2007 to 2016, source: ptj-staff-lists}
 - {year: 2015, type: Other, title: PTJ Interim Co-Editor, position: ptj-editorial, note: With John Parham, source: ptj-staff-lists}
 - {year: 2016, type: Other, title: 'PTJ Editorial Staff, 2016 to 2022', position: ptj-editorial, when: 2016 to 2022, source: ptj-staff-lists}
+- {year: 2023, type: PTG Foundation, title: PTG Foundation Vice President, position: ptg-foundation-director, when: 2023 to 2024, source: ptj-group-photos}
+- {year: 2024, type: PTG Foundation, title: PTG Foundation President, position: ptg-foundation-president, when: 2024 to 2025, source: ptj-group-photos}
+- {year: 2026, type: PTG Foundation, title: PTG Foundation Secretary-Treasurer, position: ptg-foundation-director, when: 2026 to 2027, source: ptj-group-photos}
 links:
 - {link: held, to: chapter-officer, note: Chapter not named, source: ptj-2023-09}
 editor_notes:

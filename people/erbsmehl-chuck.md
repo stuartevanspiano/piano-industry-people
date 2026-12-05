@@ -11,6 +11,7 @@ honors:
 - {year: 2023, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
 service:
 - {year: 1994, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 1994 to 1996, source: ptj-board-lists}
+- {year: 2014, type: PTG Foundation, title: PTG Foundation Director Emeritus, position: ptg-foundation-director, when: 2014 to 2015, note: Listed as Emeritus, source: ptj-2014-09}
 links:
 - {link: member of, to: ptg, source: ptj-2025-07}
 - {link: member of, to: buffalo-chapter, source: ptj-2025-07}

@@ -30,8 +30,10 @@ links:
 - {link: trained under, to: edwards-laroy, note: Little Red Schoolhouse, source: ptj-2015-10}
 - {link: worked with, to: gilreath-allan, note: Institute and executive board, source: ptj-2015-10}
 - {link: worked with, to: nichols-guy, source: ptj-2015-10}
+- {link: held, to: assistant-institute-director, when: '1999', note: Kansas City; printed Assistant Director, source: ptj-group-photos}
 editor_notes:
 - Nine years in national leadership (PTJ April 2017). Member of the Music Instrument Technicians Association.
+- 'A 2002 Institute Committee caption calls him "2001 Institute Director"; the 2001 caption names Laura Olsen as 2001 Institute Director, so his row stays at 2000.'
 photos:
   portrait: {file: media/probst-dale/portrait.jpg, focus: [50, 35]}
   gallery:

@@ -16,6 +16,7 @@ service:
 - {year: 1995, type: PTG Board, title: Pacific Northwest Regional Vice President, position: ptg-regional-vice-president, org: pacific-northwest-region, when: 1995 to 1998, source: ptj-board-lists}
 - {year: 2009, type: Institute Director, title: Institute Director, position: national-institute-director, note: Grand Rapids, source: ptj-photo-captions}
 - {year: 2012, type: Institute Director, title: Institute Director, position: national-institute-director, note: Seattle, source: westpac-2012}
+- {year: 2025, type: Institute Director, title: Institute Director, position: national-institute-director, when: 2025, note: 'Printed "2025 Institute Director"', source: ptj-group-photos}
 links:
 - {link: member of, to: ptg, when: from 1974, source: westpac-2012}
 - {link: member of, to: montana-chapter, source: ptj-1996-03}

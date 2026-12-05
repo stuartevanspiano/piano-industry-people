@@ -24,6 +24,8 @@ roles:
 - PTG Meetings and Convention Manager
 - PTG Membership/Convention Director
 - PTG Membership/Convention Manager
+- PTG Member Services and Convention Coordinator
+- PTG Education/Certification and Project Development
 - PTG Development/Merchandise Director
 - PTG Development/Merchandise Manager
 - PTG Advertising/Promotions & Electronic Services Coordinator
@@ -31,6 +33,7 @@ roles:
 - PTG Advertising/Promotions Manager
 - PTG Marketing Manager
 - PTG Marketing
+- PTG Sales and Marketing
 - PTG Subscriptions/Advertising
 - PTG Subscriptions
 - PTG Technical Service Manager

@@ -15,6 +15,7 @@ service:
 links:
 - {link: worked for, to: c-bechstein, as: 'Service Consultant, Bechstein America', note: Nine years, source: serc-2027}
 - {link: worked for, to: baldwin, note: Factory internship, source: serc-2027}
+- {link: held, to: assistant-institute-director, when: '1999', note: Kansas City; printed Assistant Director, source: ptj-group-photos}
 photos:
   portrait: {file: media/gilreath-allan/portrait.jpg, focus: [50, 35]}
   gallery:

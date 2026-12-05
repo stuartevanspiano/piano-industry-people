@@ -15,11 +15,13 @@ service:
 - {year: 2001, type: Institute Director, title: Institute Director, position: national-institute-director, source: myptg-olsen-laura}
 - {year: 2004, type: PTG Foundation, title: PTG Foundation President, position: ptg-foundation-president, source: ptj-photo-captions}
 - {year: 1995, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation-director, when: from 1995, note: 'President, vice president or director most years', source: myptg-olsen-laura}
+- {year: 2014, type: PTG Foundation, title: PTG Foundation Vice President, position: ptg-foundation-director, when: 2014 to 2015, source: ptj-2014-09}
 links:
 - {link: worked for, to: a-joyful-sound, as: Owner, when: from 1985, source: myptg-olsen-laura}
 - {link: taught at, to: chicago-school-for-piano-technology, source: myptg-olsen-laura}
 - {link: member of, to: north-shore-chapter, note: Chapter board, source: myptg-olsen-laura}
 - {link: member of, to: chicago-chapter, note: Chapter board, source: myptg-olsen-laura}
+- {link: held, to: assistant-institute-director, when: '1999', note: Kansas City; printed Assistant Director, source: ptj-group-photos}
 editor_notes:
 - 'Her own list (My.ptg) agrees with the award lines. Chicago Chapter Certificates of Appreciation (2004, 2005) are chapter-level: not recorded.'
 - 'Laura Kunsky''s bio also names "A Joyful Sound".'

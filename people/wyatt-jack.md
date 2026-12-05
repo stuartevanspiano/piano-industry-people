@@ -16,6 +16,8 @@ service:
 - {year: 1995, type: PTG Board, title: Regional Vice President, position: ptg-regional-vice-president, note: Elected 1995, source: ptj-1996-06}
 - {year: 1995, type: PTG Board, title: South Central Regional Vice President, position: ptg-regional-vice-president, org: south-central-region, when: 1995 to 2001, source: ptj-board-lists}
 - {type: Other, title: Texas State Association President, position: state-association-president, note: Two years; also vice president, source: ptj-1996-06}
+- {year: 1999, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation-director, when: 1999 to 2000, note: 'Printed "PTGF Board Members" in the 1999–2000 photo', source: ptj-group-photos}
+- {year: 2014, type: PTG Foundation, title: PTG Foundation Director, position: ptg-foundation-director, when: 2014 to 2015, source: ptj-2014-09}
 links:
 - {link: member of, to: texas-state-association, source: ptj-1996-06}
 - {link: member of, to: dallas-chapter, source: ptj-1996-06}

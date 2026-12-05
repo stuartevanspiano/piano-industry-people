@@ -11,6 +11,9 @@ honors:
 - {year: 2015, type: PTG Foundation, title: PTG Foundation Award, award: ptg-foundation-award, source: ptj-photo-captions}
 - {year: 2016, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 - {year: 2025, type: Hall of Fame, title: Hall of Fame, award: hall-of-fame, source: award-lines}
+service:
+- {year: 2016, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation-director, when: 2016 to 2017, note: In the 2016–2017 board photo, source: ptj-group-photos}
+- {year: 2023, type: PTG Foundation, title: PTG Foundation President, position: ptg-foundation-president, when: 2023 to 2024, source: ptj-group-photos}
 links:
 - {link: worked for, to: university-of-new-mexico, as: Piano technician, note: Over 25 years in 2012, source: westpac-2012}
 - {link: studied at, to: steinway, source: westpac-2012}
