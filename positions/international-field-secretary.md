@@ -1,5 +1,7 @@
 ---
-name: International Field Secretary
+name: PTG International Field Secretary
+other_names:
+- International Field Secretary
 group: Service
 type: Other
 level: national

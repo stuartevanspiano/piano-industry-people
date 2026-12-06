@@ -1,5 +1,7 @@
 ---
-name: PTG Central Regional Vice President
+name: PTG Central RVP
+other_names:
+- PTG Central Regional Vice President
 group: Service
 type: PTG Board
 level: regional

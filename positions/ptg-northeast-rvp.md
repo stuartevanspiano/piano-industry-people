@@ -1,5 +1,7 @@
 ---
-name: PTG Northeast Regional Vice President
+name: PTG Region 1 Northeast RVP
+other_names:
+- PTG Northeast Regional Vice President
 group: Service
 type: PTG Board
 level: regional

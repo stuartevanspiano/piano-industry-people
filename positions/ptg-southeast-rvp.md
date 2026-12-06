@@ -1,5 +1,7 @@
 ---
-name: PTG Southeast Regional Vice President
+name: PTG Region 2 Southeast RVP
+other_names:
+- PTG Southeast Regional Vice President
 group: Service
 type: PTG Board
 level: regional

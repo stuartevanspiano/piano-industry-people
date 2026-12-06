@@ -1,5 +1,7 @@
 ---
-name: PTG South Central Regional Vice President
+name: PTG Region 3 South Central RVP
+other_names:
+- PTG South Central Regional Vice President
 group: Service
 type: PTG Board
 level: regional
