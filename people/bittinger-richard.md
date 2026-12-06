@@ -14,7 +14,7 @@ honors:
 service:
 - {year: 1978, type: PTG Board, title: Northeast Regional Vice President, position: ptg-regional-vice-president, org: northeast-region, when: 1978–1981, source: ptj-board-lists}
 - {type: Institute Director, title: Institute Director, position: national-institute-director, note: Three annual conventions, source: ptj-2010-02}
-- {type: PTG Foundation, title: PTG Foundation Director, position: ptg-foundation, note: Three years, source: ptj-2010-02}
+- {type: PTG Foundation, title: PTG Foundation Board Member, position: ptg-foundation, note: Three years, source: ptj-2010-02}
 links:
 - {link: member of, to: ptg, when: from 1968, source: ptj-2010-02}
 - {link: member of, to: reading-lancaster-chapter, when: from 1968, source: ptj-2010-02}

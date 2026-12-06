@@ -1,5 +1,7 @@
 ---
-name: PTG Western Regional Vice President
+name: PTG Region 6 Western RVP
+other_names:
+- PTG Western Regional Vice President
 group: Service
 type: PTG Board
 level: regional

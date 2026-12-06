@@ -8,7 +8,7 @@ country: USA
 honors:
 - {year: 1972, type: Member of Note, title: Member of Note, award: member-of-note, source: award-lines}
 service:
-- {year: 1970, type: Other, title: PTG Field Secretary, position: ptg-staff, note: 'Upland, California', source: ptj-staff-lists}
+- {year: 1970, type: Other, title: PTG Field Secretary, position: international-field-secretary, note: 'Upland, California', source: ptj-staff-lists}
 links:
 - {link: member of, to: connecticut-chapter, source: obit-mason-merle}
 - {link: member of, to: pomona-valley-chapter, source: obit-mason-merle}

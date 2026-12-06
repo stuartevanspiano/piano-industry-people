@@ -17,10 +17,8 @@ service:
 - {year: 1990, type: PTG President, title: 'PTG President, 1990–1992', position: ptg-president, when: 1990–1992, source: ptj-board-lists}
 - {year: 2001, type: PTG President, title: 'PTG President, 2001–2003', position: ptg-president, when: 2001–2003, source: ptj-board-lists}
 - {type: Other, title: IAPBT President, position: iapbt-president, note: In 2005, source: ptj-2005-09}
-- {type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, source: ptj-2005-09}
-- {type: PTG Foundation, title: PTG Foundation Director Emeritus, position: ptg-foundation, source: ptj-2022-12}
-- {year: 1999, type: PTG Foundation, title: PTG Foundation Board, position: ptg-foundation, when: 1999–2000, note: 'Printed "PTGF Board Members" in the 1999–2000 photo', source: ptj-group-photos}
-- {year: 2014, type: PTG Foundation, title: PTG Foundation Director Emeritus, position: ptg-foundation, when: 2014–2015, note: Listed as Emeritus, source: ptj-2014-09}
+- {type: PTG Foundation, title: PTG Foundation Board Member, position: ptg-foundation, source: ptj-2005-09}
+- {year: 1999, type: PTG Foundation, title: PTG Foundation Board Member, position: ptg-foundation, when: 1999–2000, note: 'Printed "PTGF Board Members" in the 1999–2000 photo', source: ptj-group-photos}
 links:
 - {link: member of, to: iapbt, source: ptj-2005-09}
 - {link: member of, to: ptg, when: from 1975, source: ptj-1990-08}

@@ -16,7 +16,6 @@ roles:
 - PTG Publisher/Executive Director
 - PTG Interim Director of Operations
 - PTG Finance and Administration Manager
-- PTG Field Secretary
 - PTG Chapter Programming Department
 - PTG Chapter Program Department Project Administrator
 - PTG Director of Member Services
@@ -46,8 +45,8 @@ roles:
 - PTG Audio Recorder for the Visually Impaired
 photos:
   gallery:
-  - {caption: 'Cindy Stephens, Kayoko Forrest, Kathy Maxwell, Sandy Roady, Dawn Dan-Irabor. Not shown: Shawn Bruce, Danni Altman-Newell.', file: media/ptg-staff/staff-2026.jpg, label: 'Home office staff, 2026', source: ptj-group-photos, year: 2026}
-  - {caption: 'Barb Cassaday, PTG Executive Director; Kathy Overhoff, seasonal employee; Kayoko Forrest; Sandy Roady, Member Services and Convention Coordinator. Missing: Kathy Maxwell, Education/Certification and Project Development; Shawn Bruce, Sales and Marketing.', file: media/ptg-staff/staff-2023.jpg, label: 'Home office staff, 2023', source: ptj-group-photos, year: 2023}
+  - {caption: 'Left to right: Cindy Stephens, Kayoko Forrest, RPT, Kathy Maxwell, Sandy Roady, and Dawn Dan-Irabor. (Not shown: Shawn Bruce, Danni Altman-Newell.)', file: media/ptg-staff/staff-2026.jpg, label: '2026', source: ptj-group-photos, year: 2026}
+  - {caption: 'Behind the scenes, the Home Office staff helped everything run smoothly. Back, from left to right: Barb Cassaday, PTG Executive Director; Kathy Overhoff, seasonal employee; Kayoko Forest, RPT. Front: Sandy Roady, Member Services and Convention Coordinator. Missing from the photo are Kathy Maxwell, Education/Certification and Project Development, and Shawn Bruce, Sales and Marketing.', file: media/ptg-staff/staff-2023.jpg, label: '2023', source: ptj-group-photos, year: 2023}
 ---
 
 The staff of the Piano Technicians Guild's headquarters, grouped by the title printed in the Journal's staff box and masthead.

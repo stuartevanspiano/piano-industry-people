@@ -567,7 +567,7 @@ def board_years_html(pos, d):
                 key = into.get(sid, sid if sid in main else ('rvp' if k.get('region') else 'other'))
                 label = link('people', p['id'], d)
                 if key == 'rvp':
-                    label = f'<span class="mute">{e(re.sub(r"^PTG | Regional Vice President$", "", k["name"]))}:</span> {label}'
+                    label = f'<span class="mute">{e(re.sub(r"^PTG (Region \d )?| (Regional Vice President|RVP)$", "", k["name"]))}:</span> {label}'
                 elif sid in into:
                     label = f'<span class="mute">{e(k["name"].replace("PTG ", ""))}:</span> {label}'
                 elif key == 'other':
