@@ -16,7 +16,6 @@ roles:
 - PTG Publisher/Executive Director
 - PTG Interim Director of Operations
 - PTG Finance and Administration Manager
-- PTG Field Secretary
 - PTG Chapter Programming Department
 - PTG Chapter Program Department Project Administrator
 - PTG Director of Member Services

@@ -12,7 +12,7 @@ honors:
 service:
 - {year: 1965, type: PTG Board, title: Southeast Regional Vice President, position: ptg-regional-vice-president, org: southeast-region, when: 1965–1966, source: ptj-board-lists}
 - {type: Other, title: International Field Secretary, position: international-field-secretary, note: Traveled all 50 states and Canada, source: ptj-1981-04}
-- {year: 1967, type: Other, title: 'PTG Field Secretary, 1967–1968', position: ptg-staff, when: 1967–1968, note: 'Orlando, Florida', source: ptj-staff-lists}
+- {year: 1967, type: Other, title: 'PTG Field Secretary, 1967–1968', position: international-field-secretary, when: 1967–1968, note: 'Orlando, Florida', source: ptj-staff-lists}
 links:
 - {link: worked with, to: cunningham, note: Wrote a tribute, source: ptj-1981-04}
 - {link: worked for, to: aubrey-willis-school, as: Director and founder, note: 'Orlando, Florida', source: ptj-1981-04}
