@@ -13,7 +13,7 @@ honors:
 service:
 - {year: 1963, type: PTG Board, title: West Coastal Regional Vice President, position: ptg-regional-vice-president, org: western-region, when: 1963–1964, source: ptj-board-lists}
 - {year: 1965, type: Other, title: 'PTG Executive Secretary, 1965–1970', position: ptg-staff, when: 1965–1970, note: Confirmed September to October 1968, source: ptj-staff-lists}
-- {year: 1975, type: Other, title: PTG Executive Director/Editor, position: ptg-staff, note: As printed in September 1975; the date of the title change is not found, source: ptj-staff-lists}
+- {year: 1975, type: Other, title: PTG Executive Director, position: ptg-staff, note: Printed as Executive Director/Editor in September 1975 (his Editor title is the PTJ Editor row); the date of the title change is not found, source: ptj-staff-lists}
 - {year: 1965, type: Other, title: 'PTJ Managing Editor, 1965–1972', position: ptj-editorial, when: 1965–1972, source: ptj-staff-lists}
 - {year: 1973, type: Other, title: 'PTJ Editor, 1973–1977', position: ptj-editorial, when: 1973–1977, source: ptj-staff-lists}
 links:
