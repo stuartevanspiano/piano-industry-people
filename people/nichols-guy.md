@@ -26,7 +26,7 @@ Guy is based in Southern New Mexico. He is a second-generation piano technician,
 
 ### PTJ April 2006
 
-Guy William Nichols, 49, passed away at his home in Anthony, NM on Tuesday, February 21, 2006. In lieu of flowers, the family requests donations to the PTG Foundation or the NMSU Piano Scholarships Fund (ATTN Greg Fant, Box 30001, MSC 3F, Las Cruces, NM 88001).
+Guy William Nichols, 49, passed away at his home in Anthony, NM on Tuesday, February 21, 2006. In lieu of flowers, the family requests donations to the PTG Foundation or the NMSU Piano Scholarships Fund in Las Cruces, NM.
 
 Guy, the son of William G. "Nick" and Margaret Nichols, was born at the U.S. Army Hospital in Heidelberg, Germany. He first came to live in the Las Cruces area as an infant and called it home throughout his life, though he often lived away temporarily during his father's military career. He graduated from Mayfield High in 1974 where he played tuba in the band and attended North Texas State University on a music scholarship. While at NTSU he fell in love with his wife of 30 years, Karen Nichols.
 

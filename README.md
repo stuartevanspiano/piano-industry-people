@@ -27,7 +27,7 @@ templates/  scripts/  tools/
 
 ## The rules
 
-1. **Bios are word for word.** Allowed fixes only: close up line-break hyphens, drop stray dividers and repeated paragraphs, Notion toggle tags, "Mason - Hamlin" → "Mason & Hamlin", and `**bold**`/`*italics*` where the source has them. A bio heading labelled "PTG" is a typo for "PTJ", "NBBS" for "NBSS". Unlabelled Notion lines go under `### Notion note`. Other articles are cited and linked, not copied in.
+1. **Bios are word for word.** Allowed fixes only: close up line-break hyphens, drop stray dividers and repeated paragraphs, Notion toggle tags, "Mason - Hamlin" → "Mason & Hamlin", and `**bold**`/`*italics*` where the source has them. A bio heading labelled "PTG" is a typo for "PTJ", "NBBS" for "NBSS". Unlabelled Notion lines go under `### Notion note`. Other articles are cited and linked, not copied in. Street addresses, PO boxes, phone numbers and email addresses are left out of bios (Stuart, 2026-12-07); keep the city and state, and smooth the sentence minimally. Business and institutional locations of historical interest (a factory, a store, PTG headquarters) may stay.
 2. **Do not guess.** A fact not in a source stays out: born and died years, country, status. Years from bios are allowed when Notion has none; a technician's own website wins on dates.
 3. **Every row has a source** (a `source:` id from `data/sources.yml`, or the bio heading). A row with no source is a checker warning and the page notes the missing source.
 4. **Flag, don't fix quietly.** When sources disagree, keep the better-supported version and add a line to `editor_notes` (hidden from the public page).

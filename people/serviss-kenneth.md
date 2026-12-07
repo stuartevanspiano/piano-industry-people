@@ -40,7 +40,7 @@ In 2001, Ken was given the Instructor of the Year Award by the Accrediting Commi
 
 Ken retired from the school in 2001, but he continued to mentor students from the school. Ken had a strong belief in giving the same personal value and dignity to others that he had found in his own career as a piano tuner.
 
-Donations can be made in Ken's name to the School for the Blind Pacific Foundation for Blind Children, 2214 East 13th St, Vancouver, WA.
+Donations can be made in Ken's name to the School for the Blind Pacific Foundation for Blind Children, Vancouver, WA.
 
 *Don Mitchell, RPT, a proud student of Ken Serviss, for the Portland OR Chapter*
 

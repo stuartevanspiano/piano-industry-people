@@ -32,6 +32,6 @@ George's organizational activities go back some 25 years. He served many years i
 
 In his academic background, George attended Central Michigan and Michigan State Colleges and, upon graduation, took over the management of a credit bureau with a fiscal institution. During college years, he had a position on the Michigan State Football team because of his speed and size. For a time he was on the Detroit Lions Club.
 
-Members of the Central Michigan and Detroit-Windsor Chapters attended a moving religious ceremony and final leave-taking. George maintained a warm, friendly outlook, blended with quiet dignity, through life. Home will never be the same for his wife and children who now reside at 846 Westchester Road, Saginaw, MI 48603.
+Members of the Central Michigan and Detroit-Windsor Chapters attended a moving religious ceremony and final leave-taking. George maintained a warm, friendly outlook, blended with quiet dignity, through life. Home will never be the same for his wife and children.
 
 ## Links

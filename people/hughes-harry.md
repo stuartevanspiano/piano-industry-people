@@ -26,7 +26,7 @@ By Allan E. Pollard
 
 IN MEMORIAM: Harry W. Hughes
 
-The subdued organ music ceased and for a moment the chapel was very quiet. Then the minister cleared his throat and started the service. "Harry W. Hughes, 410 Harvard St., Houston, Texas," he began, "departed this life at 11 a.m. on Monday, January 20, 1969 . . ."
+The subdued organ music ceased and for a moment the chapel was very quiet. Then the minister cleared his throat and started the service. "Harry W. Hughes, Houston, Texas," he began, "departed this life at 11 a.m. on Monday, January 20, 1969 . . ."
 
 Eleven, Monday, I thought, already 48 hours ago! Time stops for no man. We had arrived at the chapel 15 minutes early and found it already full to overflowing. The night before Katherine had asked us to sit with her in the family room. Here, too, the seats were completely filled. Besides Katherine and Harry's sisters and other relatives, the members of the Houston Chapter were there and Jess Cunningham, PTG Southwest Region vice president. In the chapel sat Harry's Masonic brothers and also his remaining comrades of Barracks Hand of the Veterans of Foreign Wars and a host of personal friends.
 

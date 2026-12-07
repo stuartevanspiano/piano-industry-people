@@ -22,6 +22,6 @@ He also worked closely with the Forest Products Laboratory, conducting research 
 
 He was an active church member and chairman of the building committee for the recently completed Bethlehem Lutheran Church in DeKalb. Memorials may be sent to his widow for the Leukemia Fund or for the Bell Tower Fund at Bethlehem.
 
-Roy is survived by his widow, Grace; and his son, Robert, at 315 Hillcrest, DeKalb, Illinois 60115.
+Roy is survived by his widow, Grace; and his son, Robert.
 
 ## Links

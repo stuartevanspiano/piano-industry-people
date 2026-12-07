@@ -27,6 +27,6 @@ Better known to all tuners as "Jeff," he was elected to the board of directors o
 
 A hard worker from the beginning, he possessed a high moral and ethical character and helped form many important decisions of the board.
 
-He is survived by his widow, Ruth, of 308 South Street, South Charleston, West Virginia 25303; and by a son, Arnold.
+He is survived by his widow, Ruth; and by a son, Arnold.
 
 ## Links

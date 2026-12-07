@@ -28,6 +28,6 @@ Survivors include his wife, Laurie F. Johnson (nee Fuhrman), who he married July
 
 He was preceded in death by his father, Robert Emery Johnson.
 
-Memorials were suggested to Congregational Summer Assembly, 2128 Pilgrim Highway, Frankfort, MI 49635.
+Memorials were suggested to Congregational Summer Assembly, Frankfort, MI.
 
 ## Links

@@ -53,6 +53,6 @@ Around 1964, Allen Pollard, then the Executive Secretary, was leaving his post, 
 
 The rest is history, and I can testify that there was never a more devoted man to his very difficult job. He spent untold hours on the job thinking, worrying, and just carrying out the endless needs of the Guild. His was definitely not an eight-to-five day. He never lost track of the purpose of his work — the needs of the technician, the dream of providing the means for us all to be better at our craft and for raising our status professionally. He was truly the sweetest man I have ever had the privilege of knowing. The many of us in or out of the Guild who rubbed shoulders with him through the years will now miss him greatly. So we salute you, good buddy — yours was a life well lived, and we are all better for it.
 
-James H. Burton is survived by Lois, his wife of 55 years, a brother, and four sisters. Memorials in his name are suggested to the Emil Fries Piano Hospital And Training Center at 2510 E. Evergreen Blvd., Vancouver, WA 98661. Jim served as a member of the school's Board of Directors until his death.
+James H. Burton is survived by Lois, his wife of 55 years, a brother, and four sisters. Memorials in his name are suggested to the Emil Fries Piano Hospital And Training Center in Vancouver, WA. Jim served as a member of the school's Board of Directors until his death.
 
 ## Links
