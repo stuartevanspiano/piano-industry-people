@@ -33,8 +33,8 @@ During the last year of his life, Mr. Smith was an avid fund-raiser and particip
 
 He is survived by his wife and business partner, Linda McCormick of Berkeley; his mother, Grace Parson of Arroyo Grande; his daughter, Jennifer Smith of Mountain View; his son, Kenneth Smith of South San Francisco; and two grandchildren.
 
-Friends, colleagues, and fellow musicians were invited to attend a "piano party" in his memory on August 22 at his Berkeley workshop, 2220 McGee Avenue.
+Friends, colleagues, and fellow musicians were invited to attend a "piano party" in his memory on August 22 at his Berkeley workshop.
 
-Contributions in his memory may be made to Fix Our Ferals, P.O. Box 13083, Berkeley, CA 94712-4083.
+Contributions in his memory may be made to Fix Our Ferals, Berkeley, CA.
 
 ## Links

@@ -35,6 +35,4 @@ Young Chang America, Inc., has appointed Ray Chandler to the post of national se
 
 Chandler, a Guild member, formerly operated his own piano rebuilding and servicing business in Salt Lake City, Utah, where he served as technician for the Utah Symphony. He also has been an instructor at Piano Technicians Guild seminars.
 
-Chandler may be reached at 675 West Victoria St., Compton, Calif. 90220, telephone (213) 637-1411.
-
 ## Links

@@ -32,7 +32,7 @@ At the age of 17 he played clarinet with the Nashville Symphony and later the do
 
 A memorial service was held in East Rochester June 9. Dr. Malcolm Bilson, head of the Music Department of Cornell University, and a personal friend of Len and Mildred, performed a beautiful musical tribute on the piano. This service was taped and replayed for the funeral service in Springfield. Len's niece, Arlene West, played the organ at the Springfield service and there was ensemble music by a great-niece, Frieda, and nephews Freddie and Kenny Fuller.
 
-Len leaves his wife Mildred; a daughter, Carrie Lynne; a brother and two sisters, and several nieces and nephews. Mrs. West and Carrie Lynne are going to make their home together in Milwaukee, after September 1, at 773 N. Prospect, #106, Milwaukee, Wis. 53202. Mrs. West would like everyone to know her deep appreciation of the love and sympathy that has been extended to the family.
+Len leaves his wife Mildred; a daughter, Carrie Lynne; a brother and two sisters, and several nieces and nephews. Mrs. West and Carrie Lynne are going to make their home together in Milwaukee after September 1. Mrs. West would like everyone to know her deep appreciation of the love and sympathy that has been extended to the family.
 
 By Aubrey Willis
 

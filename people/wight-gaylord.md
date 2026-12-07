@@ -41,6 +41,6 @@ GAYLORD C. WIGHT was president of the Saskatchewan Chapter, PTG, at the time of 
 
 He was many things during an active life — farmer, teacher, grain buyer, and for the past 30 years a piano technician. He was an honorary member of the Northwest Mounted Police in Regina; a past master of Lang Masonic Lodge; a 32nd degree Scottish Rite member; a past grand lodge organist and board member. He was on the board of Knox-Metropolitan Church and president of the Old-timers' Association.
 
-He is survived by his widow, Joyce, Ste. 411, 2305 Victoria Ave., Regina, Saskatchewan, Canada; three daughters, Madeline, Evelyn and Eileen, and 12 grandchildren.
+He is survived by his widow, Joyce; three daughters, Madeline, Evelyn and Eileen, and 12 grandchildren.
 
 ## Links

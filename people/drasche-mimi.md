@@ -35,6 +35,6 @@ In 1992 when the awards committee went to President Nolan Zeringue and asked him
 
 Their last appearance at a National PTG Convention was in Orlando in 1997. How important it was for them to be at the Steinway booth for one more time. Fred's tools were auctioned off under the watchful eye of Mimi. And Fred was overwhelmed at how much his tools brought for a donation to the PTG Foundation.
 
-Each of us has favorite memories of this special lady, Mimi Drasche. But those memories are most bittersweet to her companion of more than 68 years, her dear Fred as he marks time on the wrist watch he wears to this day that she gave him for an engagement gift. We can do no greater honor to the memory of Mimi that to remember Fred with notes, cards and visits to: 3 Glen Way Apt 204, Holly Hill, FL 32117 or phone calls to him at 904-226-9517.
+Each of us has favorite memories of this special lady, Mimi Drasche. But those memories are most bittersweet to her companion of more than 68 years, her dear Fred as he marks time on the wrist watch he wears to this day that she gave him for an engagement gift. We can do no greater honor to the memory of Mimi that to remember Fred with notes, cards, visits and phone calls.
 
 ## Links

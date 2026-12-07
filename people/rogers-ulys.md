@@ -24,7 +24,7 @@ editor_notes:
 
 ### PTJ November 1977
 
-ULYS S. ROGERS, craftsman member of Northern Virginia Chapter, died September 24, 1977. Elected to the PTG Hall of Fame July 1977; past president PTG, 1959–1961. He is survived by his widow, Helene, 3410 Groveton, Alexandria, Virginia 22306; a son, Richard; two daughters, Marjorie and Joan; ten grandchildren and two great-grandchildren.
+ULYS S. ROGERS, craftsman member of Northern Virginia Chapter, died September 24, 1977. Elected to the PTG Hall of Fame July 1977; past president PTG, 1959–1961. He is survived by his widow, Helene; a son, Richard; two daughters, Marjorie and Joan; ten grandchildren and two great-grandchildren.
 
 **ULYS S. ROGERS**
 

@@ -33,7 +33,7 @@ photos:
 
 ### PTJ October 1977
 
-STEPHEN S. JELLEN, craftsman member of Connecticut Chapter, PTG, died August 21, 1977. He is survived by his widow, Jeannette, and children, Box 257, West Stafford Road, West Stafford Springs, Connecticut 06076.
+STEPHEN S. JELLEN, craftsman member of Connecticut Chapter, PTG, died August 21, 1977. He is survived by his widow, Jeannette, and children.
 
 ---
 

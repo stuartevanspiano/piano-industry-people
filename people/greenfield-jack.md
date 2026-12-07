@@ -36,6 +36,6 @@ During his time in the service, at a dance, he met his wife Hannah. They were ma
 
 Jack passed away at his home in suburban Chicago September 4. He was 90 years of age and had been afflicted with Parkinson's in his later years. He had twice before been given 48 hours, but had been strong enough to keep going.
 
-At the graveside ceremony on a beautiful September afternoon, the rabbi led the mourners in prayer. The family has asked that in lieu of flowers contributions be made to the Parkinson's Disease Foundation, 800-457-6676.
+At the graveside ceremony on a beautiful September afternoon, the rabbi led the mourners in prayer. The family has asked that in lieu of flowers contributions be made to the Parkinson's Disease Foundation.
 
 ## Links

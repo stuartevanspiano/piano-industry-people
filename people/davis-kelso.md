@@ -30,7 +30,7 @@ Davis raised five children in Ivoryton, where he worked for the Pratt Read Compa
 
 He had an incredible number of friends, and was very devoted to them. His ashes were interred beside St. Mary's By the Sea in Fenwick, where he summered most of his life.
 
-Contributions in his name may be made to the Connecticut River Museum, Main Street, Essex, CT 06426; to the Middlesex Hospital, 28 Crescent St., Middletown, CT 06457; or the Oxford Academy, 239 Boston Post Road, Westbrook, CT 06498.
+Contributions in his name may be made to the Connecticut River Museum, Essex, CT; to the Middlesex Hospital, Middletown, CT; or the Oxford Academy, Westbrook, CT.
 
 ### PTJ January 1958
 

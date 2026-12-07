@@ -46,7 +46,7 @@ Moving to California during the depression, he went to work for the Birkel Music
 
 He was a great man and we shall miss him.
 
-He is survived by his daughter Sara, Mrs. Cleo Griffee, at 504 Paseo de la Playa, Redondo Beach, California 90277.
+He is survived by his daughter Sara, Mrs. Cleo Griffee.
 
 ### Posterboard Bio
 

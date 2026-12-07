@@ -38,7 +38,7 @@ Willard's loyalty to his company was legendary. He was a kind, dependable, and d
 
 He was a 50-year member and Past Master of N.C. Harmony Lodge #2, Past President of the Masonic Temple Company in Cincinnati, Past President of the First Masonic District Officers Association, and a member of the Ancient Accepted Scottish Rite.
 
-He is survived by his wife, Virginia; four children, Willard Jr., John H., Carol, and Lois; and three grandchildren. Memorial contributions can be made to N.C. Harmony Lodge #2 Scholarship Fund, 317 East 5th St., Cincinnati, Ohio 45202, or to the American Diabetes Association, Cincinnati Chapter, 2805 W. McMicken Ave., Cincinnati, Ohio 45225.
+He is survived by his wife, Virginia; four children, Willard Jr., John H., Carol, and Lois; and three grandchildren. Memorial contributions can be made to N.C. Harmony Lodge #2 Scholarship Fund, Cincinnati, Ohio, or to the American Diabetes Association, Cincinnati Chapter.
 
 — Ben McKlveen, RPT
 

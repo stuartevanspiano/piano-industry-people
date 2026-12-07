@@ -39,7 +39,7 @@ He loved Chopin études, traveling around the world, photography, running, gadge
 
 He leaves behind his wife Barbara, three daughters, Jean Lin, Sarah Hong, and Martha Sidhu;, son-in-law Harmail Sidhu, two sisters, Marian Yu of Hong Kong and Lily Cheung of Toronto, Canada , as well as several nieces and nephews in California, Toronto, Vancouver, and Hong Kong.
 
-A Celebration of Life service will be held Saturday February 21st, 2026 at 10:30am at Unity of Kalamazoo, 1204 Whites Road, Kalamazoo, Michigan 49008. Lunch reception to follow.
+A Celebration of Life service will be held Saturday February 21st, 2026 at 10:30am at Unity of Kalamazoo, Kalamazoo, Michigan. Lunch reception to follow.
 
 ### Feature in Western University’s 2011 Pitch Perfect Magazine
 

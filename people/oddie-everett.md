@@ -31,6 +31,6 @@ He is well known as editor of the *Braille Piano Technician*, which currently ha
 
 It would take much more room than we have here to tell of his accomplishments, his gentle way of encouraging and helping his fellow technicians, and his love of people and pianos.
 
-He is survived by his widow, Eva Gay, and his step-son, Paul Sprinkle, both of 1530 Winston Drive, Macon, GA 31206.
+He is survived by his widow, Eva Gay, and his step-son, Paul Sprinkle.
 
 ## Links

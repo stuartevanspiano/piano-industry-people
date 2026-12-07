@@ -32,7 +32,7 @@ In the building and operation of a "ham" radio station (K6UHH), he qualified him
 
 Those who knew him personally were privileged to know a truly unselfish and giving person, a one-of-a-kind man, that is very hard to find.
 
-He is survived by his wife, Mildred Lent, of 19120 Nordhoff St., #7, Dover, Northridge, Calif.; his daughter, Mary Ellen, and grandson Jeffery.
+He is survived by his wife, Mildred Lent; his daughter, Mary Ellen, and grandson Jeffery.
 
 Letter to the Editor by George A. Defebaugh
 

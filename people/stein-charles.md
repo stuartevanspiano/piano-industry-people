@@ -60,7 +60,7 @@ Mr. Stein lives quietly with his wife in LaGrange, Ill. Aside from his work and 
 
 Obituary
 
-Charles Frederick Stein ended a long and industrious career in the piano industry at the age of 86. He died Thursday, March 14, 1968, in his home at 42 N. Park Road, LaGrange, Ill.
+Charles Frederick Stein ended a long and industrious career in the piano industry at the age of 86. He died Thursday, March 14, 1968, in his home in LaGrange, Ill.
 
 He was born in Chicago on March 25, 1881 and attended Chicago schools.
 

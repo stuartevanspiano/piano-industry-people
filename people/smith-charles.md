@@ -18,6 +18,6 @@ links:
 
 ### PTJ January 1970
 
-CHARLES F. SMITH, life member of the Chicago Chapter, died December 18, 1969, at age 81. He was a past president of the old ASPT in 1947-48 and of the Chicago Chapter. Mr. Smith was a teacher of piano and organ as well as a piano technician. He had a fine workshop and worked tirelessly on a variety of things, among them a spring mechanism to keep the crown on the soundboard. He is survived by his widow, Ethel, at 835 Circle Ave., Forest Park, Illinois 60130; and a son Eugene.
+CHARLES F. SMITH, life member of the Chicago Chapter, died December 18, 1969, at age 81. He was a past president of the old ASPT in 1947-48 and of the Chicago Chapter. Mr. Smith was a teacher of piano and organ as well as a piano technician. He had a fine workshop and worked tirelessly on a variety of things, among them a spring mechanism to keep the crown on the soundboard. He is survived by his widow, Ethel; and a son Eugene.
 
 ## Links
