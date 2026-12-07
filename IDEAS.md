@@ -17,6 +17,7 @@ The register's single to-do list (Stuart, 2026-12-06): what is open, what is nex
 - Don Santy and James Burton: combined "Executive Director/Editor" titles split so the editor title isn't listed twice; Santy is PTG Executive Director and PTJ Executive Editor, both 1978–1983 (PR #25). 2026-12-06.
 - Positions list: the region RVP seats are listed only on the PTG Regional Vice President page (PR #26). 2026-12-06.
 - Larry Goldsmith: his 1987–1991 "Executive Director/Editor" and "Editor/Executive Director" titles split into PTG Executive Director 1987–1991 and PTJ Editor (now one row, 1984–1991). 2026-12-06.
+- Notion board/group photos checked against the register: all 45 photos, captions and office rows are in. Rolf von Walthausen's page renamed from the award-line spelling "Walthusen" to the PTJ board-list and caption spelling. 2026-12-07.
 
 ## Open
 - Journal editors still without a page: 22 (tracked in the "PTJ editors: register tracker" doc).
