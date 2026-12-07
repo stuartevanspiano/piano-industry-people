@@ -1,11 +1,28 @@
 # Ideas for the register
 
-Ideas for expanding the register and improving its information, design and experience (written 2026-11-30, after all people A–Z were added). Nothing here is decided; each item would be its own pull request.
+The register's single to-do list (Stuart, 2026-12-06): what is open, what is next, and ideas for later. Started 2026-11-30 as an ideas list after all people A–Z were added; ideas are not decided until Stuart says so, and each would be its own pull request.
 
 ## Done
 - Merged leftover duplicates (network map externals; the Wulsin page split into father and son). 2026-11-30.
 - Tidied bios (Notion toggle tags removed; bio heading labels settled). 2026-11-30.
 - Award pages only for PTG-related awards; other awards stay on people's pages as plain text. 2026-11-30.
+- PTG board people and board service rows from the PTJ lists, 1958–2026 (PR #17). 2026-12-01.
+- Undated RVP duplicates removed; "PTG Website" source kept only for the awards it covers, other rows cite bios, photo captions or nothing (PR #18). 2026-12-05.
+- Journal editors from the staff lists: one PTJ Editorial position page grouped by role, every Journal title starting "PTJ"; 22 editors given their roles, 13 corrected to the staff-list titles, feature writers recorded, new pages for Don Santy, Jim Harvey and Anita Sullivan (PR #19). 2026-12-05.
+- PTG Staff position page grouped by role, every title starting "PTG"; staff-list titles for the 16 staff with pages; new pages for Larry Goldsmith and Mary Kinman (PR #20). 2026-12-05.
+- Notion group photos on position pages; Foundation, Institute and Auxiliary offices (PR #21). 2026-12-05.
+- PTG Board of Directors hub page with seat pages under it and RVP region sub-pages (PR #22). 2026-12-05.
+- Position pages tidied, year ranges written with a dash, board page menu and photo zoom (PR #23). 2026-12-05.
+- Group photo captions as printed, Notion years as labels (PR #24). 2026-12-06.
+- Don Santy and James Burton: combined "Executive Director/Editor" titles split so the editor title isn't listed twice; Santy is PTG Executive Director and PTJ Executive Editor, both 1978–1983 (PR #25, open). 2026-12-06.
+- Positions list: the region RVP seats are listed only on the PTG Regional Vice President page (PR #26, open). 2026-12-06.
+
+## Open
+- Larry Goldsmith: split his 1987–1991 "Executive Director/Editor" and "Editor/Executive Director" titles into a PTG Executive Director row and a PTJ Editor row, as was done for Santy and Burton. Waiting on Stuart's OK.
+- Journal editors still without a page: 22 (tracked in the "PTJ editors: register tracker" doc).
+- PTG staff still without a page: 33 (same tracker).
+- Kathleen Casey (PTG Executive Assistant, 1975) and Kathleen Bogar (PTG Secretary, 1975): staff titles to add when their pages are made.
+- Staff-list gaps to read from the page images: 1958–1964 staff other than the editors, other associate editors 1971–1977, and 1990–1992 staff.
 
 ## Fix what's already there
 - Decide how readers see the "For editors" notes: show reader-useful ones (e.g. "the bios disagree on the year"), hide housekeeping ones (e.g. "no page for him").
