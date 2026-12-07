@@ -14,7 +14,7 @@ The register's single to-do list (Stuart, 2026-12-06): what is open, what is nex
 - PTG Board of Directors hub page with seat pages under it and RVP region sub-pages (PR #22). 2026-12-05.
 - Position pages tidied, year ranges written with a dash, board page menu and photo zoom (PR #23). 2026-12-05.
 - Group photo captions as printed, Notion years as labels (PR #24). 2026-12-06.
-- Don Santy and James Burton: combined "Executive Director/Editor" titles split so the editor title isn't listed twice; Santy is PTG Executive Director and PTJ Executive Editor, both 1978–1983 (PR #25, open). 2026-12-06.
+- Don Santy and James Burton: combined "Executive Director/Editor" titles split so the editor title isn't listed twice; Santy is PTG Executive Director and PTJ Executive Editor, both 1978–1983 (PR #25). 2026-12-06.
 - Positions list: the region RVP seats are listed only on the PTG Regional Vice President page (PR #26, open). 2026-12-06.
 
 ## Open
