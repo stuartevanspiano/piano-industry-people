@@ -11,7 +11,6 @@ roles:
 - PTG Executive Director Designate
 - PTG Executive Director/Editor
 - PTG Editor/Executive Director
-- PTG Executive Director/Executive Editor
 - PTG Executive Director
 - PTG Publisher/Executive Director
 - PTG Interim Director of Operations
