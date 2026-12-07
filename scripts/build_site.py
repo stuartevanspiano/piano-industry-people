@@ -731,7 +731,7 @@ def main():
     for ev in g.events.values():
         event_page(ev)
     browse_page('awards', 'Awards', g.awards.values(), lambda a: e(a.get('group', '')))
-    browse_page('positions', 'Positions', [x for x in g.positions.values() if not no_page('positions', x)], lambda p: e(p.get('group', '')))
+    browse_page('positions', 'Positions', [x for x in g.positions.values() if not no_page('positions', x) and not x.get('of')], lambda p: e(p.get('group', '')))   # region seats are listed on their parent page only (Stuart 12/6)
     browse_page('organizations', 'Organizations', g.organizations.values(), lambda o: e(o['kind']))
     browse_page('events', 'Events', g.events.values(), lambda ev: e(ev.get('year', '')))
     print(f'built site/ with {len(people)} people, {len(g.awards)} awards, {len(g.positions)} positions, '
