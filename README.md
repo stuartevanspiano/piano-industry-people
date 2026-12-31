@@ -8,10 +8,10 @@ The to-do list is [IDEAS.md](IDEAS.md). This file is the rules. Anyone using an 
 
 - **Check:** `python3 scripts/check.py` (Python 3 and PyYAML). It must show 0 errors.
 - **Build:** `python3 scripts/build_site.py` (Pillow too), then open `site/index.html`. Never hand-edit `site/`: change `templates/` or `scripts/` and rebuild. Every push and pull request runs the check and build on GitHub; a push to `main` publishes the site.
-- **Changes go through pull requests.** Work on a new branch from the latest `main` (Stuart edits on github.com too), never push to `main`. Claude merges its own pull requests once `check.py` and the GitHub checks pass (Stuart, 2026-12-06). With the `gh` CLI, open the PR with `gh api repos/stuartevanspiano/piano-industry-people/pulls -f title=… -f head=… -f base=main -f body=…`. In the PR, name the source of every fact added or changed and flag anything uncertain.
+- **Changes go through pull requests.** Work on a new branch from the latest `main` (Stuart edits on github.com too), never push to `main`. Claude merges its own pull requests once `check.py` and the GitHub checks pass (Stuart, 2026-12-06). Stuart doesn't review them: bring him only judgment calls about the history or data. With the `gh` CLI, open the PR with `gh api repos/stuartevanspiano/piano-industry-people/pulls -f title=… -f head=… -f base=main -f body=…`. In the PR, name the source of every fact added or changed and flag anything uncertain.
 - **Facts from Stuart** are cited to a source in `data/sources.yml` titled "Editor (Sean), <date>" (id `editor-YYYY-MM-DD`).
 - **Source material.** Stuart's Notion export (text and images) is on his own computer; `tools/from_export.py` drafts people files from it and `tools/export_photos.py` brings in photos. The Journal issues (PTJ PDFs, 1958–2026) are in Stuart's PTJ folder.
-- **Bios are quoted** from the Piano Technicians Journal and other publications: add new bio text only when it may be republished.
+- **Bios are quoted** from the Piano Technicians Journal and other publications: add new bio text only when it may be republished. From a copyrighted source such as Grove Music Online, take basic facts only, in your own words, never the text.
 
 ## Files
 
@@ -31,6 +31,23 @@ templates/  scripts/  tools/
 2. **Do not guess.** A fact not in a source stays out: born and died years, country, status. Years from bios are allowed when Notion has none; a technician's own website wins on dates.
 3. **Every row has a source** (a `source:` id from `data/sources.yml`, or the bio heading). A row with no source is a checker warning and the page notes the missing source.
 4. **Flag, don't fix quietly.** When sources disagree, keep the better-supported version and add a line to `editor_notes` (hidden from the public page).
+5. **Living people:** add professional life only.
+
+## Web research for bios
+
+**Nothing found by web search goes into the register until Stuart approves it.**
+
+- **Start with the register,** including what other people's pages say about the person (a city, a business, a relative).
+- **Search each person with simple queries,** one at a time, in this order:
+  1. `"Name" piano technician`; only if that comes up empty, add other terms ("piano tuner", "RPT", the city)
+  2. business name and city
+  3. `"Name" obituary` and city
+  4. `"Name"` and the chapter or employer
+  5. interviews, news and school pages
+- Use the search tool's thorough (extended) mode where there is one: the standard mode tends to return directories and the wrong people.
+- **Read, don't skim:** open every result that matches the name and one more detail, follow leads one step (a child's obituary may name the parents), and follow Wikipedia's sources. Wikipedia alone is low confidence.
+- **Match rule:** it is the same person only if the name and two of piano work, city, chapter and dates agree.
+- **Report** the queries run for each person. Include relevant links even when they add no new facts. List candidate photos with their rights holder; Stuart chooses.
 
 ## A person file
 
