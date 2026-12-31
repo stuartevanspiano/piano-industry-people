@@ -20,10 +20,12 @@ The register's single to-do list (Stuart, 2026-12-06): what is open, what is nex
 - Notion board/group photos checked against the register: all 45 photos, captions and office rows are in. Rolf von Walthausen's page renamed from the award-line spelling "Walthusen" to the PTJ board-list and caption spelling. 2026-12-07.
 
 ## Open
-- Journal editors still without a page: 22 (tracked in the "PTJ editors: register tracker" doc).
-- PTG staff still without a page: 33 (same tracker).
-- Kathleen Casey (PTG Executive Assistant, 1975) and Kathleen Bogar (PTG Secretary, 1975): staff titles to add when their pages are made.
 - Staff-list gaps to read from the page images: 1958–1964 staff other than the editors, other associate editors 1971–1977, and 1990–1992 staff.
+
+## Not needed for now
+Stuart's call: don't suggest these.
+- Pages for the 22 Journal editors and 32 PTG staff who have none (listed in the "PTJ editors: register tracker" doc).
+- Kathleen Casey (PTG Executive Assistant, 1975) and Kathleen Bogar (PTG Secretary, 1975): staff titles to add if their pages are ever made.
 
 ## Fix what's already there
 - Decide how readers see the "For editors" notes: show reader-useful ones (e.g. "the bios disagree on the year"), hide housekeeping ones (e.g. "no page for him").
